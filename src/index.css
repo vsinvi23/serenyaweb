@@ -213,53 +213,6 @@ All colors MUST be HSL.
   backface-visibility: hidden;
 }
 
-/* 🌍 Global Hero Section Adjustments */
-section[class*="hero"], 
-section[class*="Hero"], 
-section[class*="HeroSection"], 
-section[class*="hero-section"], 
-section[class*="hero_"] {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  overflow: hidden;
-  transition: all 0.4s ease;
-}
-
-/* ✅ Responsive fixes for mobile */
-/* 🌍 Universal hero section layout */
-section[class*="hero"],
-section[class*="Hero"],
-section[class*="HeroSection"],
-section[class*="hero-section"],
-section[class*="hero_"] {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  overflow: hidden;
-  transition: all 0.4s ease;
-}
-
-/* ✅ Mobile fixes for hero sections (below 620px) */
-@media (max-width: 620px) {
-  section[class*="hero"],
-  section[class*="Hero"],
-  section[class*="HeroSection"],
-  section[class*="hero-section"],
-  section[class*="hero_"] {
-    /* Account for fixed navbar */
-    padding-top: 35rem; /* pushes content below header */
-    padding-bottom: 33rem;
-    min-height: calc(100vh - 40px);
-    justify-content: flex-start; /* moves content up slightly for better balance */
-  }
-}
-
-
 body {
   scroll-padding-top: 70px; /* matches navbar height */
 }

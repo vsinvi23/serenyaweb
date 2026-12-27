@@ -15,6 +15,17 @@ export default {
     extend: {
       colors: {
         border: "hsl(var(--border))",
+        ivory: "#FAF9F5",
+        charcoal: "#25231F",
+        terracotta: "#D97757",
+        olive: "#788C5D",
+        mutedblue: "#6A9BCC",
+        softgrey: "#E7E3DB",
+        clay: "hsl(var(--clay))",
+        "clay-soft": "hsl(var(--clay-soft))",
+        "ink-soft": "hsl(var(--ink-soft))",
+        cream: "hsl(var(--cream))",
+        "cream-deep": "hsl(var(--cream-deep))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
@@ -59,6 +70,12 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+      },
+      fontFamily: {
+        serif: ["\"Source Serif 4\"", "Georgia", "serif"],
+        sans: ["Inter", "system-ui", "sans-serif"],
+        display: ["var(--font-display)"],
+        body: ["var(--font-body)"],
       },
       backgroundImage: {
         'gradient-hero': 'var(--gradient-hero)',

@@ -7,52 +7,52 @@ import servicesImage from "@/assets/images/attacksrfacemanagement.jpg";
 import { useNavigate } from "react-router-dom";
 
 const fadeInLeft: Variants = {
-    hidden: { opacity: 0, x: -50 },
-    visible: { opacity: 1, x: 0, transition: { duration: 0.8 } }
+    hidden: { opacity: 0, x: -24 },
+    visible: { opacity: 1, x: 0, transition: { duration: 0.6 } }
 };
 
 const fadeInRight: Variants = {
-    hidden: { opacity: 0, x: 50 },
-    visible: { opacity: 1, x: 0, transition: { duration: 0.8 } }
+    hidden: { opacity: 0, x: 24 },
+    visible: { opacity: 1, x: 0, transition: { duration: 0.6 } }
 };
 
 const fadeUp: Variants = {
-    hidden: { opacity: 0, y: 40 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.8 } }
+    hidden: { opacity: 0, y: 16 },
+    visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
 };
 
 const cardHover: Variants = {
     rest: { scale: 1 },
-    hover: { scale: 1.03, transition: { type: "spring", stiffness: 220 } }
+    hover: { scale: 1.01, transition: { type: "spring", stiffness: 220 } }
 };
 
 const features = [
     {
-        icon: <Eye className="h-6 w-6 text-indigo-600" />,
+        icon: <Eye className="h-6 w-6 text-olive" />,
         title: "Detect Hidden Assets and Shadow IT",
         description:
             "Reveal unmanaged and forgotten assets across your digital ecosystem. Gain complete visibility into cloud instances, domains, and endpoints before attackers can exploit them.",
     },
     {
-        icon: <Shield className="h-6 w-6 text-indigo-600" />,
+        icon: <Shield className="h-6 w-6 text-olive" />,
         title: "Minimize Attack Windows Early",
         description:
             "Identify misconfigurations and vulnerabilities before they become entry points. Guided remediation workflows enable faster, more effective response.",
     },
     {
-        icon: <Radar className="h-6 w-6 text-indigo-600" />,
+        icon: <Radar className="h-6 w-6 text-olive" />,
         title: "Comprehensive Security Visibility",
         description:
             "Monitor every layer — from on-prem to multi-cloud — through a unified platform. Track vulnerabilities across networks, APIs, and third-party systems with clarity and precision.",
     },
     {
-        icon: <Cpu className="h-6 w-6 text-indigo-600" />,
+        icon: <Cpu className="h-6 w-6 text-olive" />,
         title: "Focus on What Truly Matters",
         description:
             "Leverage intelligent automation and dynamic risk scoring to eliminate noise and focus your team’s efforts on the highest-impact vulnerabilities.",
     },
     {
-        icon: <Network className="h-6 w-6 text-indigo-600" />,
+        icon: <Network className="h-6 w-6 text-olive" />,
         title: "Advanced Attack Surface Intelligence",
         description:
             "Harness an AI-driven platform that learns from emerging attack patterns to deliver predictive insights, early warnings, and proactive defense strategies.",
@@ -65,7 +65,7 @@ const AttackSurfaceMgmt: React.FC = () => {
       navigate("/contact-us");
     };
     return (
-        <div className="min-h-screen bg-[#0e1220] text-slate-100">
+        <div className="min-h-screen bg-ivory text-charcoal">
             {/* HERO */}
             <section
                 className="relative min-h-[62vh] flex items-center justify-center overflow-hidden pt-40 pb-10 transition-colors duration-500"
@@ -74,11 +74,10 @@ const AttackSurfaceMgmt: React.FC = () => {
                     backgroundSize: "cover",
                     backgroundPosition: "center",
                     backgroundRepeat: "no-repeat",
-                    fontFamily: "'Whyte', sans-serif",
                 }}
             >
-                {/* Optional dark overlay for contrast */}
-                <div className="absolute inset-0 bg-black/60"></div>
+                {/* Light overlay for contrast */}
+                <div className="absolute inset-0 bg-ivory/85"></div>
 
                 {/* Content */}
                 <div className="relative z-10 flex flex-col items-center text-center px-4 sm:px-6">
@@ -91,7 +90,7 @@ const AttackSurfaceMgmt: React.FC = () => {
                     >
                         {/* Header */}
                         <h1
-                            className="font-normal leading-tight text-white whitespace-normal max-w-4xl text-xl sm:text-4xl md:text-5xl lg:text-[55px] md:whitespace-nowrap md:flex md:flex-col md:items-center"
+                            className="font-serif font-normal leading-tight text-charcoal whitespace-normal max-w-4xl text-2xl sm:text-4xl md:text-5xl lg:text-[55px] md:whitespace-nowrap md:flex md:flex-col md:items-center"
                             style={{
                                 fontWeight: 400,
                                 lineHeight: "1.1",
@@ -102,7 +101,7 @@ const AttackSurfaceMgmt: React.FC = () => {
 
                         {/* Paragraph */}
                         <p
-                            className="max-w-4xl mx-auto text-white/90 text-[12px] sm:text-lg md:text-xl lg:text-2xl"
+                            className="max-w-4xl mx-auto font-sans text-charcoal/70 text-sm sm:text-lg md:text-xl lg:text-2xl"
                             style={{
                                 fontWeight: 300,
                                 lineHeight: "1.5",
@@ -114,62 +113,57 @@ const AttackSurfaceMgmt: React.FC = () => {
                         {/* Button */}
                         <motion.button
                             onClick={handleClick}
-                            whileHover={{ scale: 1.05 }}
-                            whileTap={{ scale: 0.97 }}
-                            className="relative flex items-center justify-center gap-3 rounded-full px-5 sm:px-6 py-2.5 sm:py-3 font-semibold text-white text-sm sm:text-base border border-white/50 bg-transparent overflow-hidden group transition-all"
+                            whileHover={{ scale: 1.02 }}
+                            whileTap={{ scale: 0.98 }}
+                            className="relative flex items-center justify-center gap-3 min-h-[44px] rounded-full px-5 sm:px-6 py-2.5 sm:py-3 font-semibold text-ivory text-sm sm:text-base border border-terracotta bg-terracotta overflow-hidden group transition-all"
                         >
-                            <span className="absolute inset-0 bg-[#4483f9] scale-x-0 group-hover:scale-x-100 origin-right transition-transform duration-300 ease-out" />
+                            <span className="absolute inset-0 bg-charcoal scale-x-0 group-hover:scale-x-100 origin-right transition-transform duration-300 ease-out" />
                             <span className="relative z-10">Get In Touch</span>
-                            <div className="relative z-10 bg-[#4483f9] rounded-full p-1.5 transition-transform duration-300 group-hover:scale-110">
-                                <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
+                            <div className="relative z-10 bg-ivory/20 rounded-full p-1.5 transition-transform duration-300 group-hover:scale-110">
+                                <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 text-ivory" />
                             </div>
                         </motion.button>
                     </motion.div>
                 </div>
             </section>
 
-            <section className="w-full bg-[#0B0C20] text-white py-12 sm:py-16 md:py-24">
+            <section className="w-full bg-ivory text-charcoal py-12 sm:py-16 md:py-24">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center gap-8 sm:gap-12">
                     {/* Left - Image */}
                     <div className="w-full md:w-1/2">
                         <img
                             src={cyberImage}
                             alt="Cyber threat visualization"
-                            className="rounded-xl shadow-2xl w-full h-auto"
+                            className="rounded-2xl shadow-sm w-full h-auto"
                         />
                     </div>
 
                     {/* Right - Content */}
                     <div className="w-full md:w-1/2">
-                        <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-4 sm:mb-6">
+                        <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal leading-tight mb-4 sm:mb-6 text-charcoal">
                             Illuminate the Blind Spots in Your Digital Landscape
                         </h2>
-                        <p className="text-gray-300 text-base sm:text-lg leading-relaxed mb-6 sm:mb-8">
+                        <p className="font-sans text-charcoal/80 text-base sm:text-lg leading-relaxed mb-6 sm:mb-8">
                             Where visibility ends, attacks begin. We expose hidden risks across your digital footprint before adversaries can exploit them.
                         </p>
-                        <button onClick={handleClick} className="bg-[#7B5CFA] hover:bg-[#694be0] transition-colors px-4 sm:px-6 py-2 sm:py-3 text-base sm:text-lg font-semibold rounded-lg shadow-md">
+                        <button onClick={handleClick} className="min-h-[44px] bg-terracotta text-ivory hover:bg-charcoal transition-colors px-4 sm:px-6 py-2 sm:py-3 text-base sm:text-lg font-semibold rounded-lg shadow-sm">
                             Explore Free Demo →
                         </button>
                     </div>
                 </div>
             </section>
 
-            <section className="w-full bg-gradient-to-br from-[#0F1B4C] via-[#1B2A6B] to-[#0F1B4C] py-12 sm:py-16 md:py-20 text-white">
+            <section className="w-full bg-cream text-charcoal py-12 sm:py-16 md:py-20">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center">
                     <h2
-                        className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] text-white mb-4"
-                        style={{
-                            fontFamily: "'Whyte', sans-serif",
-                        }}
+                        className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-normal text-charcoal mb-4"
                     >
                         Manage Your Attack Surface <br /> Like a Hacker Would
                     </h2>
                     <p
-                        className="max-w-3xl mx-auto mb-8 sm:mb-12 md:mb-16 text-sm sm:text-base md:text-lg"
+                        className="font-sans max-w-3xl mx-auto mb-8 sm:mb-12 md:mb-16 text-sm sm:text-base md:text-lg text-charcoal/70"
                         style={{
-                            fontFamily: "'Whyte', sans-serif",
                             fontWeight: 400,
-                            color: "#b5c4e3",
                             lineHeight: "1.75",
                         }}
                     >
@@ -181,34 +175,25 @@ const AttackSurfaceMgmt: React.FC = () => {
                         {features.map((feature, index) => (
                             <div
                                 key={index}
-                                className="bg-white/10 backdrop-blur-lg shadow-lg rounded-2xl p-6 sm:p-8 text-left border border-white/20 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300"
+                                className="bg-white shadow-sm rounded-2xl p-6 sm:p-8 text-left border border-softgrey hover:shadow-md hover:-translate-y-0.5 transition-all duration-300"
                             >
                                 {/* Icon and Title in One Line */}
                                 <div className="flex items-center gap-3 sm:gap-4 mb-4">
-                                    <div className="flex items-center justify-center w-10 sm:w-12 h-10 sm:h-12 rounded-xl bg-gradient-to-br from-blue-600 to-cyan-400">
+                                    <div className="flex items-center justify-center w-10 sm:w-12 h-10 sm:h-12 rounded-xl bg-olive/15">
                                         {feature.icon}
                                     </div>
                                     <h3
-                                        style={{
-                                            fontFamily: "'Whyte', sans-serif",
-                                            fontWeight: 500,
-                                            color: "rgb(255, 255, 255)",
-                                            fontSize: "16px",
-                                            sm: { fontSize: "18px" },
-                                        }}
+                                        className="font-serif font-medium text-charcoal text-[16px] sm:text-[18px]"
                                     >
                                         {feature.title}
                                     </h3>
                                 </div>
 
                                 <p
+                                    className="font-sans text-charcoal/70 text-[14px] sm:text-[15px]"
                                     style={{
-                                        fontFamily: "'Whyte', sans-serif",
                                         fontWeight: 400,
                                         fontStyle: "normal",
-                                        fontSize: "14px",
-                                        sm: { fontSize: "15px" },
-                                        color: "#b5c4e3",
                                     }}
                                 >
                                     {feature.description}
@@ -219,46 +204,46 @@ const AttackSurfaceMgmt: React.FC = () => {
                 </div>
             </section>
 
-            <section className="w-full bg-[#0B0C20] text-white py-12 sm:py-16 md:py-24">
+            <section className="w-full bg-ivory text-charcoal py-12 sm:py-16 md:py-24">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6">
                     <motion.div
                         initial="hidden"
                         whileInView="visible"
                         viewport={{ once: true }}
                         variants={fadeUp}
-                        className="bg-[#14152E] border border-gray-700 rounded-2xl p-8 sm:p-12 shadow-md text-center"
+                        className="bg-charcoal border border-charcoal rounded-2xl p-8 sm:p-12 shadow-sm text-center text-ivory"
                     >
                         {/* Icon */}
                         <div className="flex justify-center mb-4 sm:mb-6">
-                            <div className="bg-indigo-600/20 p-3 sm:p-4 rounded-full">
-                                <MessageSquare className="h-6 sm:h-8 w-6 sm:w-8 text-indigo-400" />
+                            <div className="bg-terracotta/20 p-3 sm:p-4 rounded-full">
+                                <MessageSquare className="h-6 sm:h-8 w-6 sm:w-8 text-terracotta" />
                             </div>
                         </div>
 
                         {/* Heading */}
-                        <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
+                        <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-normal mb-4">
                             Ready to Secure Your Web Applications?
                         </h2>
 
                         {/* Subtext */}
-                        <p className="text-gray-300 mb-8 sm:mb-10 text-base sm:text-lg max-w-2xl mx-auto">
+                        <p className="font-sans text-ivory/80 mb-8 sm:mb-10 text-base sm:text-lg max-w-2xl mx-auto">
                             Partner with us for a comprehensive security assessment and stay ahead of evolving cyber threats.
                         </p>
 
                         {/* CTA Button */}
                         <div className="flex justify-center">
                             <button onClick={handleClick}
-                                className="relative flex items-center justify-center gap-3 rounded-full px-6 py-3 font-semibold text-white text-sm sm:text-base border border-white/50 bg-transparent overflow-hidden group transition-all"
+                                className="relative flex items-center justify-center gap-3 min-h-[44px] rounded-full px-6 py-3 font-semibold text-ivory text-sm sm:text-base border border-terracotta bg-terracotta overflow-hidden group transition-all"
                             >
                                 {/* Hover fill animation */}
-                                <span className="absolute inset-0 bg-[#4483f9] scale-x-0 group-hover:scale-x-100 origin-right transition-transform duration-300 ease-out"></span>
+                                <span className="absolute inset-0 bg-ivory scale-x-0 group-hover:scale-x-100 origin-right transition-transform duration-300 ease-out"></span>
 
                                 {/* Text */}
-                                <span className="relative z-10">Get In Touch</span>
+                                <span className="relative z-10 group-hover:text-charcoal transition-colors duration-300">Get In Touch</span>
 
                                 {/* Right circular icon */}
-                                <div className="relative z-10 bg-[#4483f9] rounded-full p-1.5 transition-transform duration-300 group-hover:scale-110">
-                                    <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
+                                <div className="relative z-10 bg-ivory/20 rounded-full p-1.5 transition-transform duration-300 group-hover:scale-110">
+                                    <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 text-ivory group-hover:text-charcoal transition-colors duration-300" />
                                 </div>
                             </button>
                         </div>

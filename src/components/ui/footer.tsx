@@ -1,8 +1,7 @@
-import { Button } from "@/components/ui/button";
-import { Mail, Twitter, Linkedin, Github, ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom"; // ✅ Added for internal navigation
+import { Mail, ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
-import logoTransparent from "@/assets/images/logolight-footer.png";
+import logoLight from "@/assets/images/logolight-footer.png";
 import internet from "@/assets/images/internet.png";
 import AIicon from "@/assets/images/artificial-intelligence.png";
 import networkIcon from "@/assets/images/teamwork.png";
@@ -13,179 +12,183 @@ import asmIcon from "@/assets/images/security-shield.png";
 import redTeamIcon from "@/assets/images/hacker.png";
 import solutionIcon from "@/assets/images/digital-certificate.png";
 
-// ✅ Flattened list of services
-const allServices = [
-  { label: "Web Applications Pentest", icon: internet, to: "/application-security/pentest" },
-  { label: "AI & ML Pentest", icon: AIicon, to: "/ai-ml-penetration-testing" },
-  { label: "Network Pentest", icon: networkIcon, to: "/NetworkPentest/pentest" },
-  { label: "Secure Code Review", icon: codeReviewIcon, to: "/secure-code-review" },
-  { label: "Dynamic Application Security Testing", icon: ApplicationIcon, to: "/dast" },
-  { label: "Cloud Configuration Review", icon: cloudIcon, to: "/cloud-security-review" },
-  { label: "Attack Surface Management", icon: asmIcon, to: "/asm" },
-  { label: "Red Teaming", icon: redTeamIcon, to: "/red-teaming" },
-  { label: "Digital Risk Assessment", icon: internet, to: "/digital-risk-assessment" },
+// Services grouped the same way as the navigation dropdown (same routes)
+const serviceGroups = [
+  {
+    title: "Pentest",
+    links: [
+      { label: "Web Applications Pentest", icon: internet, to: "/application-security/pentest" },
+      { label: "AI & ML Pentest", icon: AIicon, to: "/ai-ml-penetration-testing" },
+      { label: "Network Pentest", icon: networkIcon, to: "/NetworkPentest/pentest" },
+    ],
+  },
+  {
+    title: "App Security",
+    links: [
+      { label: "Secure Code Review", icon: codeReviewIcon, to: "/secure-code-review" },
+      { label: "Dynamic Application Security Testing", icon: ApplicationIcon, to: "/dast" },
+    ],
+  },
+  {
+    title: "Network & Cloud Security",
+    links: [
+      { label: "Cloud Configuration Review", icon: cloudIcon, to: "/cloud-security-review" },
+      { label: "Attack Surface Management", icon: asmIcon, to: "/asm" },
+    ],
+  },
+  {
+    title: "InfoSec & SOC",
+    links: [
+      { label: "Red Teaming", icon: redTeamIcon, to: "/red-teaming" },
+      { label: "Digital Risk Assessment", icon: internet, to: "/digital-risk-assessment" },
+    ],
+  },
 ];
 
-const solutionsDropdown = [
+const solutionLinks = [
   { label: "Xyberguard-CLM", icon: solutionIcon, to: "/CertAxis" },
   { label: "Xyberguard-DLP", icon: asmIcon, to: "/xyberguard-dlp" },
 ];
+
+const companyLinks = [
+  { label: "About Us", to: "/about" },
+  { label: "Contact", to: "/contact-us" },
+];
+
+const legalLinks = [
+  { label: "Privacy Policy", to: "/privacy-policy" },
+  { label: "Terms and Conditions", to: "/terms-and-conditions" },
+];
+
+const headingClass = "text-[11px] font-semibold uppercase tracking-[0.14em] text-white/50";
+const linkClass =
+  "group flex items-center gap-3 text-[15px] text-white/80 transition-colors duration-200 hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay rounded-sm";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="relative overflow-hidden bg-[#0a0a0a] text-white">
-      {/* ✨ Grid background */}
+    <footer
+      className="relative overflow-hidden text-[hsl(48_33%_96%)]"
+      style={{ backgroundColor: "hsl(60 3% 8%)" }}
+    >
+      {/* Faint grid texture */}
       <div
-        className="absolute inset-0"
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 opacity-[0.12]"
         style={{
           backgroundImage: `
             linear-gradient(to right, rgba(255,255,255,0.08) 1px, transparent 1px),
             linear-gradient(to bottom, rgba(255,255,255,0.08) 1px, transparent 1px)
           `,
           backgroundSize: "100px 60px",
-          opacity: 0.25,
         }}
-      ></div>
+      />
 
-      {/* 🌐 Main container */}
-      <div className="container mx-auto px-6 sm:px-8 lg:px-12 py-14 lg:py-20 relative z-10">
-        <div className="grid gap-12 md:gap-10 lg:gap-16 md:grid-cols-2 lg:grid-cols-4">
-          {/* 🧩 Company Info */}
-          <div className="space-y-4 flex flex-col items-start">
+      <div className="relative z-10 mx-auto max-w-7xl px-4 pb-8 pt-16 sm:px-6 lg:px-8 lg:pt-20">
+        <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
+          {/* Brand */}
+          <div className="flex flex-col items-start lg:col-span-4">
             <img
-              src={logoTransparent}
+              src={logoLight}
               alt="SerenyaX Logo"
-              className="h-16 w-auto mb-2 transition-transform duration-500 hover:scale-105"
+              className="h-12 w-auto transition-transform duration-500 hover:scale-[1.03]"
             />
-            <p className="text-white/80 text-sm leading-relaxed max-w-xs mt-1">
+            <p className="mt-6 max-w-sm font-display text-[22px] leading-snug text-[hsl(48_33%_96%)]">
               Transforming security through innovation.
+            </p>
+            <p className="mt-3 max-w-sm text-[15px] leading-relaxed text-white/65">
               Your partner in digital trust and protection.
             </p>
+            <a
+              href="mailto:info@serenyax.com"
+              className="mt-8 inline-flex items-center gap-2.5 rounded-sm text-[15px] text-white/80 transition-colors duration-200 hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay"
+            >
+              <Mail aria-hidden="true" className="h-4 w-4 text-clay" />
+              info@serenyax.com
+            </a>
+          </div>
 
-            {/* Social icons */}
-            <div className="flex space-x-3 mt-3">
-              {[Twitter, Linkedin, Github].map((Icon, i) => (
-                <Button
-                  key={i}
-                  size="icon"
-                  variant="ghost"
-                  className="text-white/70 hover:text-[#b0d0ff] hover:bg-white/10 transition-all duration-300"
-                >
-                  <Icon className="h-5 w-5" />
-                </Button>
+          {/* Services */}
+          <div className="lg:col-span-5">
+            <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2">
+              {serviceGroups.map((group) => (
+                <div key={group.title}>
+                  <h3 className={headingClass}>{group.title}</h3>
+                  <ul className="mt-4 space-y-3">
+                    {group.links.map(({ label, icon, to }) => (
+                      <li key={label}>
+                        <Link to={to} className={linkClass}>
+                          <img
+                            src={icon}
+                            alt=""
+                            className="h-5 w-5 flex-shrink-0 object-contain opacity-80 transition-opacity duration-300 group-hover:opacity-100"
+                          />
+                          <span>{label}</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
             </div>
           </div>
 
-          {/* 🛡 Services */}
-          <div className="flex flex-col items-start">
-            <h4 className="text-lg lg:text-xl font-semibold mb-5">Services</h4>
-            <ul className="space-y-3 w-full">
-              {allServices.map(({ label, to, icon }) => (
-                <li key={label}>
-                  <Link
-                    to={to}
-                    className="flex items-center text-white/80 hover:text-[#b0d0ff] group transition-all duration-300"
-                  >
-                    <img
-                      src={icon}
-                      alt={label}
-                      className="w-6 h-6 mr-3 object-contain opacity-80 group-hover:opacity-100 transition-all duration-300"
-                    />
-                    <span className="text-[15px] flex-1">{label}</span>
-                    <ArrowRight className="h-3 w-3 opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300" />
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* 🏢 Company + Solutions */}
-          <div className="flex flex-col items-start space-y-8">
-            {/* Company */}
+          {/* Solutions + Company */}
+          <div className="grid gap-10 sm:grid-cols-2 lg:col-span-3 lg:grid-cols-1">
             <div>
-              <h4 className="text-lg lg:text-xl font-semibold mb-5">Company</h4>
-              <ul className="space-y-3">
-                {[
-                  { label: "About Us", to: "/about" },
-                  { label: "Contact", to: "/contact-us" },
-                ].map(({ label, to }) => (
+              <h3 className={headingClass}>Solutions</h3>
+              <ul className="mt-4 space-y-3">
+                {solutionLinks.map(({ label, icon, to }) => (
                   <li key={label}>
-                    <Link
-                      to={to}
-                      className="flex items-center text-white/80 hover:text-[#b0d0ff] group transition-all duration-300"
-                    >
-                      <ArrowRight className="h-3 w-3 mr-2 opacity-70 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300" />
-                      <span className="text-[15px]">{label}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Solutions */}
-            <div>
-              <h4 className="text-lg lg:text-xl font-semibold mb-5">Solutions</h4>
-              <ul className="space-y-3">
-                {solutionsDropdown.map(({ label, icon, to }) => (
-                  <li key={label}>
-                    <Link
-                      to={to}
-                      className="flex items-center text-white/80 hover:text-[#b0d0ff] group transition-all duration-300"
-                    >
+                    <Link to={to} className={linkClass}>
                       <img
                         src={icon}
-                        alt={label}
-                        className="w-6 h-6 mr-3 object-contain opacity-80 group-hover:opacity-100 transition-all duration-300"
+                        alt=""
+                        className="h-5 w-5 flex-shrink-0 object-contain opacity-80 transition-opacity duration-300 group-hover:opacity-100"
                       />
-                      <span className="text-[15px]">{label}</span>
-                      <ArrowRight className="h-3 w-3 opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300" />
+                      <span>{label}</span>
                     </Link>
                   </li>
                 ))}
               </ul>
             </div>
-          </div>
 
-          {/* ✉️ Contact */}
-          <div className="flex flex-col items-start">
-            <h4 className="text-lg lg:text-xl font-semibold mb-5">Contact Us</h4>
-            <div className="space-y-4">
-              <div className="flex items-center space-x-3 group cursor-pointer">
-                <Mail className="h-5 w-5 text-[#b0d0ff] group-hover:scale-110 transition-all duration-300" />
-                <span className="text-white/80 text-[15px]">
-                  info@serenyax.com
-                </span>
-              </div>
+            <div>
+              <h3 className={headingClass}>Company</h3>
+              <ul className="mt-4 space-y-3">
+                {companyLinks.map(({ label, to }) => (
+                  <li key={label}>
+                    <Link to={to} className={linkClass}>
+                      <ArrowRight
+                        aria-hidden="true"
+                        className="h-3.5 w-3.5 -ml-0.5 opacity-0 transition-all duration-300 group-hover:translate-x-0.5 group-hover:opacity-100"
+                      />
+                      <span>{label}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>
 
-        {/* Divider */}
-        <hr className="my-10 border-white/20" />
-
-        {/* ⚙️ Bottom Bar */}
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
-          <p className="text-white/80 text-xs sm:text-sm md:text-base">
+        {/* Divider + legal row */}
+        <div className="mt-16 flex flex-col-reverse gap-6 border-t border-white/10 pt-8 md:flex-row md:items-center md:justify-between">
+          <p className="text-[13px] text-white/60">
             © {currentYear} SerenyaX. All rights reserved.
           </p>
-
-          <div className="flex flex-wrap justify-center md:justify-end gap-x-6 gap-y-2">
-            <Link
-              to="/privacy-policy"
-              className="text-white/80 hover:text-[#b0d0ff] text-[15px] transition"
-            >
-              Privacy Policy
-            </Link>
-            <Link
-              to="/terms-and-conditions"
-              className="text-white/80 hover:text-[#b0d0ff] text-[15px] transition"
-            >
-              Terms and Conditions
-            </Link>
-          </div>
+          <nav aria-label="Legal" className="flex flex-wrap gap-x-6 gap-y-2">
+            {legalLinks.map(({ label, to }) => (
+              <Link
+                key={label}
+                to={to}
+                className="rounded-sm text-[13px] text-white/60 transition-colors duration-200 hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay"
+              >
+                {label}
+              </Link>
+            ))}
+          </nav>
         </div>
       </div>
     </footer>

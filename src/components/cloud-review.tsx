@@ -157,7 +157,7 @@ const cloudReview: React.FC = () => {
     navigate("/contact-us");
   };
   return (
-    <div className="min-h-screen bg-[#0e1220] text-slate-100">
+    <div className="min-h-screen bg-ivory text-charcoal overflow-x-hidden">
       {/* HERO */}
       <section
         className="relative min-h-[62vh] flex items-center justify-center overflow-hidden pt-40 pb-10 transition-colors duration-500"
@@ -167,11 +167,10 @@ const cloudReview: React.FC = () => {
           backgroundPosition: "center center",
           backgroundRepeat: "no-repeat",
           backgroundAttachment: "scroll",
-          fontFamily: "'Whyte', sans-serif",
         }}
       >
         {/* Overlay */}
-        <div className="absolute inset-0 bg-black/70"></div>
+        <div className="absolute inset-0 bg-charcoal/60"></div>
 
         {/* Content */}
         <div className="relative z-10 flex flex-col items-center text-center px-2">
@@ -184,19 +183,19 @@ const cloudReview: React.FC = () => {
           >
             {/* Header */}
             <h1
-              className="font-normal leading-tight max-w-4xl text-white text-xl sm:text-5xl md:text-[55px] md:leading-[1.1]"
+              className="font-serif font-normal leading-tight max-w-4xl text-ivory text-xl sm:text-5xl md:text-[55px] md:leading-[1.1]"
               style={{
                 fontWeight: 400,
                 paddingTop: "6rem",
               }}
             >
               Secure Your{" "}
-              <span className="text-white">Cloud Environments</span>
+              <span className="text-ivory">Cloud Environments</span>
             </h1>
 
             {/* Paragraph */}
             <p
-              className="max-w-3xl mx-auto text-white/90 text-base sm:text-lg md:text-[24px] leading-relaxed"
+              className="max-w-3xl mx-auto font-sans text-ivory/90 text-base sm:text-lg md:text-[24px] leading-relaxed"
               style={{ fontWeight: 300 }}
             >
               Fortify your cloud infrastructure against modern threats with deep security testing and real-world attack simulations.
@@ -206,14 +205,14 @@ const cloudReview: React.FC = () => {
             {/* Button */}
             <motion.button
               onClick={handleClick}
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.97 }}
-              className="relative flex items-center justify-center gap-3 rounded-full px-5 sm:px-6 py-2.5 sm:py-3 font-semibold text-white text-sm sm:text-base border border-white/50 bg-transparent overflow-hidden group transition-all"
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+              className="relative flex items-center justify-center gap-3 rounded-full min-h-[44px] px-5 sm:px-6 py-2.5 sm:py-3 font-semibold font-sans text-ivory text-sm sm:text-base bg-terracotta border border-terracotta shadow-sm overflow-hidden group transition-colors"
             >
-              <span className="absolute inset-0 bg-[#4483f9] scale-x-0 group-hover:scale-x-100 origin-right transition-transform duration-300 ease-out" />
+              <span className="absolute inset-0 bg-charcoal scale-x-0 group-hover:scale-x-100 origin-right transition-transform duration-300 ease-out" />
               <span className="relative z-10">Get In Touch</span>
-              <div className="relative z-10 bg-[#4483f9] rounded-full p-1.5 transition-transform duration-300 group-hover:scale-110">
-                <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
+              <div className="relative z-10 bg-ivory/20 rounded-full p-1.5 transition-transform duration-300 group-hover:scale-110">
+                <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 text-ivory" />
               </div>
             </motion.button>
 
@@ -224,8 +223,7 @@ const cloudReview: React.FC = () => {
 
 
       <section
-        className="w-full px-4 py-[2rem] lg:py-20 relative overflow-hidden transition-colors duration-500 
-             bg-[rgb(205,192,177)] dark:bg-[#0f172a]"
+        className="w-full px-4 py-[2rem] lg:py-20 relative overflow-hidden transition-colors duration-500 bg-cream"
       >
         <div className="container mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -239,22 +237,15 @@ const cloudReview: React.FC = () => {
             >
               {/* Small Heading */}
               <div
-                className="text-l font-semibold text-transparent bg-clip-text 
-                     bg-gradient-to-r from-[#4483f9] to-[#1a5de8] mb-4"
-                style={{
-                  fontFamily: "'Whyte', sans-serif",
-                  fontWeight: 600,
-                }}
+                className="text-l font-semibold font-sans text-terracotta mb-4 uppercase tracking-wide"
               >
                 CLOUD SECURITY
               </div>
 
               {/* Main Heading */}
               <h2
-                className="mb-6 text-2xl sm:text-3xl md:text-4xl lg:text-[40px] 
-                     text-[#0b0c1b] dark:text-white"
+                className="mb-6 font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[40px] text-charcoal"
                 style={{
-                  fontFamily: "'Whyte', sans-serif",
                   fontWeight: 300,
                   fontSize: "40px",
                   lineHeight: "43px",
@@ -265,9 +256,8 @@ const cloudReview: React.FC = () => {
 
               {/* Description */}
               <p
-                className="mb-8 text-[#5a5c76] dark:text-gray-300"
+                className="mb-8 font-sans text-charcoal/70"
                 style={{
-                  fontFamily: "'Whyte', sans-serif",
                   fontWeight: 400,
                   fontSize: "18px",
                 }}
@@ -309,14 +299,12 @@ const cloudReview: React.FC = () => {
                     whileInView="visible"
                     viewport={{ once: true }}
                     className="space-y-2"
-                    style={{ fontFamily: "'Whyte', sans-serif" }}
                   >
                     <div className="flex items-center gap-2">
-                      <item.icon className="w-5 h-5 text-[#4483f9]" />
+                      <item.icon className="w-5 h-5 text-olive" />
                       <h3
-                        className="text-[15px] text-[#0b0c1b] dark:text-white"
+                        className="font-serif text-[15px] font-semibold text-charcoal"
                         style={{
-                          fontFamily: "'Whyte', sans-serif",
                           fontWeight: 300,
                         }}
                       >
@@ -325,9 +313,8 @@ const cloudReview: React.FC = () => {
                     </div>
 
                     <p
-                      className="text-[#5a5c76] dark:text-gray-300 text-[15px]"
+                      className="font-sans text-charcoal/70 text-[15px]"
                       style={{
-                        fontFamily: "'Whyte', sans-serif",
                         fontWeight: 400,
                       }}
                     >
@@ -349,7 +336,7 @@ const cloudReview: React.FC = () => {
               <img
                 src={heroProtection}
                 alt="Cloud Security Assessment"
-                className="rounded-2xl w-full"
+                className="rounded-2xl w-full border border-softgrey shadow-sm"
                 style={{ boxShadow: "none", background: "transparent" }}
               />
             </motion.div>
@@ -358,24 +345,19 @@ const cloudReview: React.FC = () => {
       </section>
 
 
-      <section className="w-full bg-gradient-to-br from-[#0F1B4C] via-[#1B2A6B] to-[#0F1B4C] py-[2rem] text-white">
+      <section className="w-full bg-ivory py-[2rem]">
         {/* Header Section */}
         <div className="text-center mb-16 px-6">
-          <p
-            className="text-cyan-400 font-semibold uppercase tracking-wide"
-            style={{ fontFamily: "'Whyte', sans-serif" }}
-          >
+          <p className="text-terracotta font-semibold uppercase tracking-wide">
             Our Services
           </p>
           <h2
-            className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-bold text-white mt-2"
-            style={{ fontFamily: "'Whyte', sans-serif" }}
+            className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-semibold text-charcoal mt-2"
           >
             Types of Cloud Security Testing
           </h2>
           <p
-            className="mt-4 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed"
-            style={{ fontFamily: "'Whyte', sans-serif" }}
+            className="mt-4 font-sans text-charcoal/70 max-w-3xl mx-auto text-lg leading-relaxed"
           >
             Comprehensive cloud security assessments designed to fortify your infrastructure and protect your most critical data.
           </p>
@@ -386,16 +368,15 @@ const cloudReview: React.FC = () => {
           {testingTypes.map(({ icon: Icon, title, description, points }, index) => (
             <div
               key={index}
-              className="bg-white/10 backdrop-blur-lg shadow-lg rounded-2xl p-6 border border-white/20 hover:shadow-2xl transition-all duration-300"
+              className="bg-white shadow-sm rounded-2xl p-6 border border-softgrey hover:shadow-md transition-all duration-300"
             >
               {/* Icon + Title on same line */}
               <div className="flex items-center gap-4 mb-3">
-                <div className="w-10 h-10 bg-gradient-to-br from-blue-600 to-cyan-400 rounded-lg flex items-center justify-center">
-                  <Icon className="text-white w-5 h-5" />
+                <div className="w-10 h-10 bg-olive/15 text-olive rounded-lg flex items-center justify-center">
+                  <Icon className="w-5 h-5" />
                 </div>
                 <h3
-                  className="text-xl font-semibold text-white"
-                  style={{ fontFamily: "'Whyte', sans-serif" }}
+                  className="font-serif text-xl font-semibold text-charcoal"
                 >
                   {title}
                 </h3>
@@ -403,8 +384,7 @@ const cloudReview: React.FC = () => {
 
               {/* Description */}
               <p
-                className="text-gray-300 mb-3 text-sm"
-                style={{ fontFamily: "'Whyte', sans-serif" }}
+                className="font-sans text-charcoal/70 mb-3 text-sm"
               >
                 {description}
               </p>
@@ -413,10 +393,9 @@ const cloudReview: React.FC = () => {
               <ul className="space-y-1 text-sm">
                 {points.map((point, i) => (
                   <li key={i} className="flex items-center gap-2">
-                    <CheckCircle className="text-green-400 w-4 h-4" />
+                    <CheckCircle className="text-olive w-4 h-4 flex-shrink-0" />
                     <span
-                      className="text-cyan-200"
-                      style={{ fontFamily: "'Whyte', sans-serif" }}
+                      className="font-sans text-charcoal"
                     >
                       {point}
                     </span>
@@ -429,39 +408,22 @@ const cloudReview: React.FC = () => {
       </section>
 
       <section
-        className="relative w-full py-[2rem] px-6 overflow-hidden transition-colors duration-500 text-gray-900 dark:text-white"
-        style={{ fontFamily: "'Whyte', sans-serif" }}
+        className="relative w-full py-[2rem] px-6 overflow-hidden transition-colors duration-500 bg-cream text-charcoal"
       >
-        {/* 🌤️ Background */}
-        <div
-          className="absolute inset-0 transition-all duration-500"
-          style={{
-            background:
-              "radial-gradient(circle at 20% 20%, #f5f8ff 0%, #eaf1ff 100%)",
-          }}
-        ></div>
-        <div className="absolute inset-0 dark:bg-[radial-gradient(circle_at_20%_20%,_#0b1124_0%,_#030712_100%)] transition-all duration-500"></div>
-
-        {/* 💫 Glow accents */}
-        <div className="absolute inset-0">
-          <div className="absolute top-10 left-1/4 w-72 h-72 bg-blue-400/20 dark:bg-blue-600/20 rounded-full blur-[100px]" />
-          <div className="absolute bottom-10 right-1/4 w-72 h-72 bg-cyan-300/20 dark:bg-cyan-400/20 rounded-full blur-[120px]" />
-        </div>
-
-        {/* 🧭 Header */}
+        {/* Header */}
         <div className="relative z-10 text-center mb-20">
-          <p className="uppercase tracking-[0.3em] text-cyan-500 dark:text-cyan-400 text-sm font-semibold">
+          <p className="uppercase tracking-[0.3em] text-terracotta text-sm font-semibold">
             Methodology
           </p>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] pb-1 mt-4 leading-tight bg-gradient-to-r from-blue-500 to-cyan-500 dark:from-cyan-300 dark:to-blue-400 bg-clip-text text-transparent drop-shadow-[0_4px_10px_rgba(56,189,248,0.2)]">
+          <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[40px] pb-1 mt-4 leading-tight text-charcoal">
             Our Approach to Cloud Security Testing
           </h2>
-          <p className="max-w-2xl mx-auto mt-3 text-gray-700 dark:text-gray-300 text-base leading-relaxed">
+          <p className="max-w-2xl mx-auto mt-3 font-sans text-charcoal/70 text-base leading-relaxed">
             A structured and detailed methodology that provides a complete, transparent view of your cloud environment’s security posture.
           </p>
         </div>
 
-        {/* 🧩 Step Cards */}
+        {/* Step Cards */}
         <div className="relative z-10 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 justify-items-center">
           {processSteps.map((step) => (
             <MethodologyStep
@@ -473,30 +435,24 @@ const cloudReview: React.FC = () => {
             />
           ))}
         </div>
-
-        {/* ✨ Subtle particle overlay */}
-        <div className="absolute inset-0 pointer-events-none opacity-30 dark:opacity-20 bg-[radial-gradient(circle_at_center,_#ffffff_1px,_transparent_1px)] dark:bg-[radial-gradient(circle_at_center,_#1e293b_1px,_transparent_1px)] bg-[length:24px_24px]" />
       </section>
 
 
-      <section className="w-full bg-gradient-to-br from-[#0F1B4C] via-[#1B2A6B] to-[#0F1B4C] py-[2rem] text-white">
+      <section className="w-full bg-ivory py-[2rem]">
         {/* Header Section */}
         <div className="text-center mb-16 px-6">
           <h4
-            className="text-sm font-semibold uppercase tracking-wide mb-2 text-cyan-400"
-            style={{ fontFamily: "'Whyte', sans-serif" }}
+            className="text-sm font-semibold uppercase tracking-wide mb-2 text-terracotta font-sans"
           >
             Security Insights
           </h4>
           <h2
-            className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-extrabold text-white"
-            style={{ fontFamily: "'Whyte', sans-serif" }}
+            className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-semibold text-charcoal"
           >
             Common Cloud Vulnerabilities
           </h2>
           <p
-            className="mt-4 max-w-2xl mx-auto text-lg leading-relaxed text-gray-300"
-            style={{ fontFamily: "'Whyte', sans-serif" }}
+            className="mt-4 max-w-2xl mx-auto font-sans text-lg leading-relaxed text-charcoal/70"
           >
             Identify prevalent weaknesses in cloud environments and mitigate them early to avoid breaches and service interruptions.
           </p>
@@ -509,16 +465,15 @@ const cloudReview: React.FC = () => {
             return (
               <div
                 key={vuln.id}
-                className="bg-white/10 backdrop-blur-lg shadow-lg rounded-2xl p-6 border border-white/20 hover:shadow-2xl transition-all duration-300"
+                className="bg-white shadow-sm rounded-2xl p-6 border border-softgrey hover:shadow-md transition-all duration-300"
               >
                 {/* Icon + Title on same line */}
                 <div className="flex items-center gap-4 mb-3">
-                  <div className="w-10 h-10 bg-gradient-to-br from-blue-600 to-cyan-400 rounded-lg flex items-center justify-center text-white">
+                  <div className="w-10 h-10 bg-olive/15 text-olive rounded-lg flex items-center justify-center">
                     <Icon size={24} />
                   </div>
                   <h3
-                    className="text-lg font-semibold text-white"
-                    style={{ fontFamily: "'Whyte', sans-serif" }}
+                    className="font-serif text-lg font-semibold text-charcoal"
                   >
                     {vuln.title}
                   </h3>
@@ -526,23 +481,20 @@ const cloudReview: React.FC = () => {
 
                 {/* Description */}
                 <p
-                  className="text-gray-300 mb-3 text-sm leading-relaxed"
-                  style={{ fontFamily: "'Whyte', sans-serif" }}
+                  className="font-sans text-charcoal/70 mb-3 text-sm leading-relaxed"
                 >
                   {vuln.description}
                 </p>
 
                 {/* Alert */}
                 <div
-                  className="text-sm rounded-xl mt-4 p-3 flex items-start gap-2"
-                  style={{ color: "rgb(255, 146, 110)" }}
+                  className="text-sm rounded-xl mt-4 p-3 flex items-start gap-2 bg-terracotta/10 text-terracotta"
                 >
                   <AlertTriangle
                     size={18}
-                    className="mt-0.5 flex-shrink-0"
-                    style={{ color: "rgb(255, 146, 110)" }}
+                    className="mt-0.5 flex-shrink-0 text-terracotta"
                   />
-                  <span style={{ fontFamily: "'Whyte', sans-serif" }}>{vuln.alert}</span>
+                  <span className="font-sans">{vuln.alert}</span>
                 </div>
 
 

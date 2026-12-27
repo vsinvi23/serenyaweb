@@ -1,5 +1,5 @@
 import React from "react";
-import { motion } from "framer-motion";
+import { motion, MotionConfig } from "framer-motion";
 
 const industries = [
   "BFSI",
@@ -11,32 +11,34 @@ const industries = [
 ];
 
 const TrustStrip = () => (
-  <section className="bg-[#f8f7f4] dark:bg-[#0b0c1b] py-6 border-b border-gray-200 dark:border-white/10 transition-colors duration-500">
-    <motion.div
-      initial={{ opacity: 0 }}
-      whileInView={{ opacity: 1 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.6 }}
-      className="container mx-auto px-4 sm:px-6 lg:px-8"
-    >
-      <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
-        <span className="text-gray-400 dark:text-gray-500 text-xs sm:text-sm font-medium tracking-widest uppercase whitespace-nowrap">
-          Trusted in
-        </span>
-        <span className="text-gray-200 dark:text-white/10 select-none hidden sm:inline">|</span>
-        {industries.map((industry, i) => (
-          <React.Fragment key={industry}>
-            <span className="text-gray-600 dark:text-gray-400 text-sm sm:text-[13px] font-medium px-3 py-1 rounded-full border border-gray-200 dark:border-white/10 bg-white dark:bg-white/5 hover:border-[#4483f9]/50 hover:text-[#4483f9] dark:hover:text-[#4483f9] transition-colors duration-200">
-              {industry}
-            </span>
-            {i < industries.length - 1 && (
-              <span className="text-gray-200 dark:text-white/10 select-none hidden lg:inline">·</span>
-            )}
-          </React.Fragment>
-        ))}
-      </div>
-    </motion.div>
-  </section>
+  <MotionConfig reducedMotion="user">
+    <section className="bg-background border-b border-border">
+      <motion.div
+        initial={{ opacity: 0 }}
+        whileInView={{ opacity: 1 }}
+        viewport={{ once: true, amount: 0.5 }}
+        transition={{ duration: 0.6 }}
+        className="container mx-auto px-4 sm:px-6 lg:px-8 py-7"
+      >
+        <div className="flex flex-col items-center gap-4 lg:flex-row lg:justify-between lg:gap-8">
+          <span className="text-muted-foreground text-[11px] font-medium tracking-[0.18em] uppercase whitespace-nowrap">
+            Trusted in
+          </span>
+
+          <ul className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 sm:gap-x-5">
+            {industries.map((industry, i) => (
+              <React.Fragment key={industry}>
+                {i > 0 && <li aria-hidden="true" className="hidden sm:block h-4 w-px bg-border" />}
+                <li className="text-ink-soft text-sm font-medium min-h-11 inline-flex items-center px-2 transition-colors duration-200 hover:text-clay">
+                  {industry}
+                </li>
+              </React.Fragment>
+            ))}
+          </ul>
+        </div>
+      </motion.div>
+    </section>
+  </MotionConfig>
 );
 
 export default TrustStrip;

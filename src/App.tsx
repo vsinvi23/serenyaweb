@@ -2,14 +2,24 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, Outlet } from "react-router-dom";
-import { ThemeProvider } from "next-themes"; // ✅ Add this
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { ThemeProvider } from "next-themes";
 
-import Navigation from "@/components/ui/navigation";
-import Footer from "@/components/ui/footer";
-import About from "./components/ui/about";
-import Index from "./pages/Index";
-import NotFound from "./pages/NotFound";
+import Layout from "./portal/components/Layout";
+import Home from "./portal/pages/Home";
+import XyberSec from "./portal/pages/XyberSec";
+import CertAxis from "./portal/pages/CertAxis";
+import PqcReadiness from "./portal/pages/PqcReadiness";
+import PqcMigrationServices from "./portal/pages/PqcMigrationServices";
+import Dms from "./portal/pages/Dms";
+import MarkX from "./portal/pages/MarkX";
+import Services from "./portal/pages/Services";
+import Industries from "./portal/pages/Industries";
+import Resources from "./portal/pages/Resources";
+import About from "./portal/pages/About";
+import Contact from "./portal/pages/Contact";
+import NotFound from "./portal/pages/NotFound";
+
 import WebAppPentest from "@/components/webAppPentest";
 import WiMlPentest from "@/components/aiMlPentest";
 import NetworkPentestPage from "./components/NetworkPentest";
@@ -22,29 +32,15 @@ import AttackSurfaceMgmt from "./components/AttackSurfaceMgmt";
 import VulnerabilityMgmt from "./components/VulnerabilityMgmt";
 import CyberThreat from "./components/CyberThreat";
 import AttackPatch from "./components/AttackPath";
-import ContactUs from "./components/contact";
 import PrivacyPolicy from "./components/ui/PrivacyPolicy";
 import TermsConditions from "./components/ui/TermsConditions";
 import BreachAttackSimulation from "./components/breachAttackSimulation";
 import ContinuousPenetrationTesting from "./components/continuousPenetrationTesting";
 import Howweworks from "@/components/ui/howweworks";
-import CertAxis from "./components/CertAxis";
-import XyberguardDLP from "./components/XyberguardDLP";
 import PentestChaosSection from "./components/ui/PentestChaosSection";
 import ScrollToTop from "./components/ScrollToTop";
-const queryClient = new QueryClient();
 
-const Layout = () => {
-  return (
-    <div className="min-h-screen flex flex-col bg-background transition-all duration-500">
-      <Navigation />
-      <main className="flex-grow">
-        <Outlet />
-      </main>
-      <Footer />
-    </div>
-  );
-};
+const queryClient = new QueryClient();
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
@@ -53,12 +49,29 @@ const App = () => (
       <Sonner />
       <ThemeProvider attribute="class" defaultTheme="light">
         <BrowserRouter>
-          {/* 👇 Add this here */}
           <ScrollToTop />
-          
           <Routes>
             <Route element={<Layout />}>
-              <Route path="/" element={<Index />} />
+              {/* Primary portal pages */}
+              <Route path="/" element={<Home />} />
+              <Route path="/xybersec" element={<XyberSec />} />
+              <Route path="/certaxis" element={<CertAxis />} />
+              <Route path="/pqc-readiness" element={<PqcReadiness />} />
+              <Route path="/pqc-migration-services" element={<PqcMigrationServices />} />
+              <Route path="/dms" element={<Dms />} />
+              <Route path="/markx" element={<MarkX />} />
+              <Route path="/services" element={<Services />} />
+              <Route path="/industries" element={<Industries />} />
+              <Route path="/resources" element={<Resources />} />
+              <Route path="/about" element={<About />} />
+              <Route path="/contact" element={<Contact />} />
+
+              {/* Redirects from earlier URLs */}
+              <Route path="/CertAxis" element={<Navigate to="/certaxis" replace />} />
+              <Route path="/xyberguard-dlp" element={<Navigate to="/xybersec#dlp" replace />} />
+              <Route path="/contact-us" element={<Navigate to="/contact" replace />} />
+
+              {/* Service and assessment pages kept from the earlier site */}
               <Route path="/application-security/pentest" element={<WebAppPentest />} />
               <Route path="/ai-ml-penetration-testing" element={<WiMlPentest />} />
               <Route path="/NetworkPentest/pentest" element={<NetworkPentestPage />} />
@@ -71,15 +84,11 @@ const App = () => (
               <Route path="/vulnerability-management" element={<VulnerabilityMgmt />} />
               <Route path="/cyber-threat-intelligence" element={<CyberThreat />} />
               <Route path="/attack-path-mapping" element={<AttackPatch />} />
-              <Route path="/contact-us" element={<ContactUs />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
               <Route path="/how-we-work" element={<Howweworks />} />
               <Route path="/terms-and-conditions" element={<TermsConditions />} />
               <Route path="/breach-attack-simulation" element={<BreachAttackSimulation />} />
               <Route path="/continuous-penetration-testing" element={<ContinuousPenetrationTesting />} />
-              <Route path="/CertAxis" element={<CertAxis />} />
-              <Route path="/xyberguard-dlp" element={<XyberguardDLP />} />
-              <Route path="/about" element={<About />} />
               <Route path="/pentest-chaos-section" element={<PentestChaosSection />} />
               <Route path="*" element={<NotFound />} />
             </Route>

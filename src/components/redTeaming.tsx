@@ -1,5 +1,5 @@
 import { ArrowRight, Globe, Server, Wifi, CheckCircle, Database, KeyRound } from "lucide-react";
-import { motion, Variants } from "framer-motion";
+import { motion, MotionConfig, Variants } from "framer-motion";
 import heroProtection from '../assets/images/redteaming.png';
 import React from "react";
 import { Shield, Lock, FileCheck, Activity } from "lucide-react";
@@ -62,24 +62,24 @@ const vulnerabilities = [
 ];
 
 const fadeInLeft: Variants = {
-  hidden: { opacity: 0, x: -50 },
+  hidden: { opacity: 0, x: -24 },
 
-  visible: { opacity: 1, x: 0, transition: { duration: 0.8 } }
+  visible: { opacity: 1, x: 0, transition: { duration: 0.6 } }
 };
 
 const fadeInRight: Variants = {
-  hidden: { opacity: 0, x: 50 },
-  visible: { opacity: 1, x: 0, transition: { duration: 0.8 } }
+  hidden: { opacity: 0, x: 24 },
+  visible: { opacity: 1, x: 0, transition: { duration: 0.6 } }
 };
 
 const fadeUp: Variants = {
-  hidden: { opacity: 0, y: 40 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.8 } }
+  hidden: { opacity: 0, y: 20 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
 };
 
 const cardHover: Variants = {
   rest: { scale: 1 },
-  hover: { scale: 1.03, transition: { type: "spring", stiffness: 220 } }
+  hover: { scale: 1.02, transition: { type: "spring", stiffness: 220 } }
 };
 
 
@@ -157,7 +157,8 @@ const redTeaming: React.FC = () => {
     navigate("/contact-us");
   };
   return (
-    <div className="min-h-screen bg-[#0e1220] text-slate-100">
+    <MotionConfig reducedMotion="user">
+    <div className="min-h-screen bg-ivory text-charcoal font-sans">
       {/* HERO */}
       <section
         className="relative min-h-[62vh] flex items-center justify-center overflow-hidden pt-40 pb-10 transition-colors duration-500"
@@ -166,11 +167,10 @@ const redTeaming: React.FC = () => {
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
-          fontFamily: "'Whyte', sans-serif",
         }}
       >
         {/* Overlay */}
-        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="absolute inset-0 bg-ivory/85"></div>
 
         {/* Content */}
         <div className="relative z-10 flex flex-col items-center text-center px-6">
@@ -183,16 +183,16 @@ const redTeaming: React.FC = () => {
           >
             {/* Header */}
             <h1
-              className="font-normal leading-tight max-w-3xl text-white text-2xl sm:text-5xl md:text-[55px] md:leading-[1.1]"
+              className="font-serif font-normal leading-tight max-w-3xl text-charcoal text-2xl sm:text-5xl md:text-[55px] md:leading-[1.1]"
               style={{ fontWeight: 400 }}
             >
               Red Teaming{" "}
-              <span className="text-white">Assessment</span>
+              <span className="text-terracotta">Assessment</span>
             </h1>
 
             {/* Paragraph */}
             <p
-              className="max-w-xl mx-auto text-white/90 text-base sm:text-lg md:text-[24px] leading-relaxed"
+              className="max-w-xl mx-auto text-charcoal/70 font-sans text-base sm:text-lg md:text-[24px] leading-relaxed"
               style={{ fontWeight: 300 }}
             >
               Simulate real-world attacks to test and improve your detection and response capabilities.
@@ -203,11 +203,11 @@ const redTeaming: React.FC = () => {
               onClick={handleClick}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.97 }}
-              className="relative flex items-center justify-center gap-3 rounded-full px-5 sm:px-6 py-2.5 sm:py-3 font-semibold text-white text-sm sm:text-base border border-white/50 bg-transparent overflow-hidden group transition-all"
+              className="relative flex items-center justify-center gap-3 rounded-full min-h-[44px] px-5 sm:px-6 py-2.5 sm:py-3 font-semibold text-white text-sm sm:text-base bg-terracotta overflow-hidden group transition-colors"
             >
-              <span className="absolute inset-0 bg-[#4483f9] scale-x-0 group-hover:scale-x-100 origin-right transition-transform duration-300 ease-out" />
+              <span className="absolute inset-0 bg-charcoal scale-x-0 group-hover:scale-x-100 origin-right transition-transform duration-300 ease-out" />
               <span className="relative z-10">Get In Touch</span>
-              <div className="relative z-10 bg-[#4483f9] rounded-full p-1.5 transition-transform duration-300 group-hover:scale-110">
+              <div className="relative z-10 bg-white/20 rounded-full p-1.5 transition-transform duration-300 group-hover:scale-110">
                 <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
               </div>
             </motion.button>
@@ -218,8 +218,7 @@ const redTeaming: React.FC = () => {
       </section>
 
       <section
-        className="w-full px-4 py-[2rem] lg:py-20 relative overflow-hidden transition-colors duration-500 
-             bg-[rgb(205,192,177)] dark:bg-[#0f172a]"
+        className="w-full px-4 py-[2rem] lg:py-20 relative overflow-hidden transition-colors duration-500 bg-cream"
       >
         <div className="container mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -233,10 +232,8 @@ const redTeaming: React.FC = () => {
             >
               {/* TOP SMALL HEADING */}
               <div
-                className="text-l font-semibold text-transparent bg-clip-text 
-                     bg-gradient-to-r from-[#4483f9] to-[#1a5de8] mb-4"
+                className="font-sans font-semibold text-terracotta uppercase tracking-wide mb-4"
                 style={{
-                  fontFamily: "'Whyte', sans-serif",
                   fontWeight: 600,
                 }}
               >
@@ -245,10 +242,8 @@ const redTeaming: React.FC = () => {
 
               {/* MAIN TITLE */}
               <h2
-                className="mb-6 text-2xl sm:text-3xl md:text-4xl lg:text-[40px] 
-                     text-[#0b0c1b] dark:text-white"
+                className="mb-6 font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[40px] text-charcoal"
                 style={{
-                  fontFamily: "'Whyte', sans-serif",
                   fontWeight: 300,
                   lineHeight: "43px",
                 }}
@@ -258,9 +253,8 @@ const redTeaming: React.FC = () => {
 
               {/* SUBTEXT */}
               <p
-                className="mb-8 text-[#5a5c76] dark:text-gray-300"
+                className="mb-8 text-charcoal/70 font-sans"
                 style={{
-                  fontFamily: "'Whyte', sans-serif",
                   fontWeight: 400,
                   fontSize: "18px",
                 }}
@@ -269,11 +263,10 @@ const redTeaming: React.FC = () => {
                 respond to advanced threats.
               </p>
 
-              {/* SMALL BLUE SUBHEADING */}
+              {/* SMALL SUBHEADING */}
               <div
-                className="text-[#4483f9]"
+                className="text-olive font-sans"
                 style={{
-                  fontFamily: "'Whyte', sans-serif",
                   fontWeight: 600,
                 }}
               >
@@ -282,9 +275,8 @@ const redTeaming: React.FC = () => {
 
               {/* PARAGRAPH */}
               <p
-                className="mt-4 text-[#5a5c76] dark:text-gray-300"
+                className="mt-4 text-charcoal/70 font-sans"
                 style={{
-                  fontFamily: "'Whyte', sans-serif",
                   fontWeight: 400,
                   fontSize: "16px",
                 }}
@@ -307,13 +299,12 @@ const redTeaming: React.FC = () => {
                   whileInView="visible"
                   viewport={{ once: true }}
                   className="space-y-2"
-                  style={{ fontFamily: "'Whyte', sans-serif" }}
                 >
                   <div className="flex items-center gap-2">
-                    <Shield className="w-5 h-5 text-[#4483f9]" />
-                    <h3 className="font-medium text-[#4483f9] text-[16px]">Proactive Defense</h3>
+                    <Shield className="w-5 h-5 text-olive flex-shrink-0" />
+                    <h3 className="font-serif font-medium text-charcoal text-[16px]">Proactive Defense</h3>
                   </div>
-                  <p className="text-[#5a5c76] dark:text-gray-300 text-[15px]">
+                  <p className="text-charcoal/70 font-sans text-[15px]">
                     Uncover and resolve system flaws before they can be taken advantage of.
                   </p>
                 </motion.div>
@@ -325,13 +316,12 @@ const redTeaming: React.FC = () => {
                   whileInView="visible"
                   viewport={{ once: true }}
                   className="space-y-2"
-                  style={{ fontFamily: "'Whyte', sans-serif" }}
                 >
                   <div className="flex items-center gap-2">
-                    <FileCheck className="w-5 h-5 text-[#4483f9]" />
-                    <h3 className="font-medium text-[#4483f9] text-[16px]">Regulatory Alignment</h3>
+                    <FileCheck className="w-5 h-5 text-olive flex-shrink-0" />
+                    <h3 className="font-serif font-medium text-charcoal text-[16px]">Regulatory Alignment</h3>
                   </div>
-                  <p className="text-[#5a5c76] dark:text-gray-300 text-[15px]">
+                  <p className="text-charcoal/70 font-sans text-[15px]">
                     Meet key compliance frameworks such as ISO 27001 and uphold best practices.
                   </p>
                 </motion.div>
@@ -343,13 +333,12 @@ const redTeaming: React.FC = () => {
                   whileInView="visible"
                   viewport={{ once: true }}
                   className="space-y-2"
-                  style={{ fontFamily: "'Whyte', sans-serif" }}
                 >
                   <div className="flex items-center gap-2">
-                    <Lock className="w-5 h-5 text-[#4483f9]" />
-                    <h3 className="font-medium text-[#4483f9] text-[16px]">Data Safeguarding</h3>
+                    <Lock className="w-5 h-5 text-olive flex-shrink-0" />
+                    <h3 className="font-serif font-medium text-charcoal text-[16px]">Data Safeguarding</h3>
                   </div>
-                  <p className="text-[#5a5c76] dark:text-gray-300 text-[15px]">
+                  <p className="text-charcoal/70 font-sans text-[15px]">
                     Secure critical information assets and reinforce customer confidence.
                   </p>
                 </motion.div>
@@ -361,13 +350,12 @@ const redTeaming: React.FC = () => {
                   whileInView="visible"
                   viewport={{ once: true }}
                   className="space-y-2"
-                  style={{ fontFamily: "'Whyte', sans-serif" }}
                 >
                   <div className="flex items-center gap-2">
-                    <Activity className="w-5 h-5 text-[#4483f9]" />
-                    <h3 className="font-medium text-[#4483f9] text-[16px]">Business Resilience</h3>
+                    <Activity className="w-5 h-5 text-olive flex-shrink-0" />
+                    <h3 className="font-serif font-medium text-charcoal text-[16px]">Business Resilience</h3>
                   </div>
-                  <p className="text-[#5a5c76] dark:text-gray-300 text-[15px]">
+                  <p className="text-charcoal/70 font-sans text-[15px]">
                     Limit disruptions and ensure continuous business functionality.
                   </p>
                 </motion.div>
@@ -390,9 +378,9 @@ const redTeaming: React.FC = () => {
                 style={{ boxShadow: "none", background: "transparent" }}
               />
 
-              <div className="absolute bottom-6 left-6 bg-white dark:bg-gray-800 rounded-xl shadow-lg px-4 py-2 flex items-center gap-2">
-                <Shield className="text-blue-600 dark:text-blue-400 w-5 h-5" />
-                <span className="text-sm font-medium text-gray-800 dark:text-gray-200">
+              <div className="absolute bottom-6 left-6 bg-white rounded-xl shadow-sm border border-softgrey px-4 py-2 flex items-center gap-2">
+                <Shield className="text-terracotta w-5 h-5" />
+                <span className="text-sm font-medium text-charcoal font-sans">
                   Enterprise-Grade Defense
                 </span>
               </div>
@@ -403,14 +391,12 @@ const redTeaming: React.FC = () => {
       </section>
 
 
-      <section className="w-full bg-gradient-to-br from-[#0F1B4C] via-[#1B2A6B] to-[#0F1B4C] py-[2rem] text-white">
+      <section className="w-full bg-ivory py-[2rem] text-charcoal">
         {/* Header Section */}
         <div className="text-center mb-16 px-6">
           <p
-            className="font-semibold uppercase tracking-wide"
+            className="font-semibold uppercase tracking-wide text-terracotta font-sans"
             style={{
-              fontFamily: "'Whyte', sans-serif",
-              color: "#5ddcff",
               fontSize: "14px",
               letterSpacing: "2px",
             }}
@@ -419,11 +405,9 @@ const redTeaming: React.FC = () => {
           </p>
 
           <h2
-            className="text-3xl sm:text-3xl md:text-4xl lg:text-[50px] mt-2"
+            className="font-serif text-3xl sm:text-3xl md:text-4xl lg:text-[50px] mt-2 text-charcoal"
             style={{
-              fontFamily: "'Whyte', sans-serif",
               fontWeight: 400,
-              color: "#ffffff",
               lineHeight: "1.1",
             }}
           >
@@ -431,12 +415,10 @@ const redTeaming: React.FC = () => {
           </h2>
 
           <p
-            className="mt-4 max-w-3xl mx-auto text-lg leading-relaxed"
+            className="mt-4 max-w-3xl mx-auto text-lg leading-relaxed text-charcoal/70 font-sans"
             style={{
-              fontFamily: "'Whyte', sans-serif",
               fontWeight: 400,
               fontSize: "16px",
-              color: "#b5c4e3",
             }}
           >
             Tailored, hands-on adversary simulations that uncover weaknesses across people, processes, and technology.
@@ -448,18 +430,17 @@ const redTeaming: React.FC = () => {
           {testingTypes.map(({ icon: Icon, title, description, points }, index) => (
             <div
               key={index}
-              className="bg-white/10 backdrop-blur-lg shadow-lg rounded-2xl p-8 border border-white/20 hover:shadow-2xl transition-all duration-300"
+              className="bg-white shadow-sm rounded-2xl p-8 border border-softgrey hover:shadow-md transition-all duration-300"
             >
               {/* Icon + Title Row */}
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-cyan-400 rounded-lg flex items-center justify-center">
-                  <Icon className="text-white w-6 h-6" />
+                <div className="w-12 h-12 bg-olive/15 text-olive rounded-lg flex items-center justify-center">
+                  <Icon className="w-6 h-6" />
                 </div>
                 <h3
+                  className="font-serif text-charcoal"
                   style={{
-                    fontFamily: "'Whyte', sans-serif",
-                    fontWeight: 300,
-                    color: "#ffffff",
+                    fontWeight: 400,
                     fontSize: "17px",
                   }}
                 >
@@ -468,14 +449,12 @@ const redTeaming: React.FC = () => {
               </div>
 
               <p
+                className="text-charcoal/70 font-sans mb-4"
                 style={{
-                  fontFamily: "'Whyte', sans-serif",
                   fontWeight: 400,
                   fontStyle: "normal",
                   fontSize: "15px",
-                  color: "#b5c4e3",
                 }}
-                className="mb-4"
               >
                 {description}
               </p>
@@ -483,13 +462,12 @@ const redTeaming: React.FC = () => {
               <ul className="space-y-2 text-sm">
                 {points.map((point, i) => (
                   <li key={i} className="flex items-center gap-2">
-                    <CheckCircle className="text-green-400 w-4 h-4" />
+                    <CheckCircle className="text-olive w-4 h-4 flex-shrink-0" />
                     <span
+                      className="text-charcoal/80 font-sans"
                       style={{
-                        fontFamily: "'Whyte', sans-serif",
                         fontWeight: 400,
                         fontSize: "14px",
-                        color: "#9fd0ff",
                       }}
                     >
                       {point}
@@ -504,34 +482,17 @@ const redTeaming: React.FC = () => {
 
 
       <section
-        className="relative w-full py-[2rem] px-6 overflow-hidden transition-colors duration-500 text-gray-900 dark:text-white"
-        style={{ fontFamily: "'Whyte', sans-serif" }}
+        className="relative w-full py-[2rem] px-6 overflow-hidden transition-colors duration-500 bg-cream text-charcoal"
       >
-        {/* Background */}
-        <div
-          className="absolute inset-0 transition-all duration-500"
-          style={{
-            background:
-              "radial-gradient(circle at 20% 20%, #f5f8ff 0%, #eaf1ff 100%)",
-          }}
-        ></div>
-        <div className="absolute inset-0 dark:bg-[radial-gradient(circle_at_20%_20%,_#0b1124_0%,_#030712_100%)] transition-all duration-500"></div>
-
-        {/* Glow accents */}
-        <div className="absolute inset-0">
-          <div className="absolute top-10 left-1/4 w-72 h-72 bg-blue-400/20 dark:bg-blue-600/20 rounded-full blur-[100px]" />
-          <div className="absolute bottom-10 right-1/4 w-72 h-72 bg-cyan-300/20 dark:bg-cyan-400/20 rounded-full blur-[120px]" />
-        </div>
-
         {/* Header */}
         <div className="relative z-10 text-center mb-20">
-          <p className="uppercase tracking-[0.3em] text-cyan-500 dark:text-cyan-400 text-sm font-semibold">
+          <p className="uppercase tracking-[0.3em] text-terracotta text-sm font-semibold">
             Methodology
           </p>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] pb-0 mt-4 leading-tight bg-gradient-to-r from-blue-500 to-cyan-500 dark:from-cyan-300 dark:to-blue-400 bg-clip-text text-transparent drop-shadow-[0_4px_10px_rgba(56,189,248,0.2)]">
+          <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[40px] pb-0 mt-4 leading-tight text-charcoal">
             Our Red Teaming Methodology
           </h2>
-          <p className="max-w-2xl mx-auto mt-6 text-gray-700 dark:text-gray-300 text-base leading-relaxed">
+          <p className="max-w-2xl mx-auto mt-6 text-charcoal/70 font-sans text-base leading-relaxed">
             A structured framework built to rigorously evaluate your defenses against real-world cyber threats.
           </p>
         </div>
@@ -548,22 +509,17 @@ const redTeaming: React.FC = () => {
             />
           ))}
         </div>
-
-        {/* Subtle particle overlay */}
-        <div className="absolute inset-0 pointer-events-none opacity-30 dark:opacity-20 bg-[radial-gradient(circle_at_center,_#ffffff_1px,_transparent_1px)] dark:bg-[radial-gradient(circle_at_center,_#1e293b_1px,_transparent_1px)] bg-[length:24px_24px]" />
       </section>
 
 
 
-      <section className="w-full bg-gradient-to-br from-[#0F1B4C] via-[#1B2A6B] to-[#0F1B4C] py-[2rem] text-white">
+      <section className="w-full bg-ivory py-[2rem] text-charcoal">
         {/* Header Section */}
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16">
           <h4
-            className="uppercase tracking-wide mb-2"
+            className="uppercase tracking-wide mb-2 text-terracotta"
             style={{
-              fontFamily: "'Whyte', sans-serif",
               fontWeight: 500,
-              color: "#5ddcff",
               fontSize: "13px",
               letterSpacing: "2px",
             }}
@@ -572,12 +528,9 @@ const redTeaming: React.FC = () => {
           </h4>
 
           <h2
-            className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] mt-2"
+            className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[40px] mt-2 text-charcoal"
             style={{
-              fontFamily: "'Whyte', sans-serif",
-
               fontWeight: 400,
-              color: "#ffffff",
               lineHeight: "1.2",
             }}
           >
@@ -585,12 +538,10 @@ const redTeaming: React.FC = () => {
           </h2>
 
           <p
-            className="mt-4 max-w-3xl mx-auto text-lg leading-relaxed"
+            className="mt-4 max-w-3xl mx-auto text-lg leading-relaxed text-charcoal/70 font-sans"
             style={{
-              fontFamily: "'Whyte', sans-serif",
               fontWeight: 400,
               fontSize: "16px",
-              color: "#b5c4e3",
             }}
           >
             Identify overlooked vulnerabilities early to safeguard your infrastructure from costly breaches.
@@ -604,19 +555,18 @@ const redTeaming: React.FC = () => {
             return (
               <Card
                 key={vuln.id}
-                className="bg-white/10 backdrop-blur-lg shadow-lg rounded-2xl p-8 border border-white/20 hover:shadow-2xl transition-all duration-300"
+                className="bg-white shadow-sm rounded-2xl p-8 border border-softgrey hover:shadow-md transition-all duration-300"
               >
                 <div className="flex flex-col items-start text-left space-y-4">
                   {/* Icon + Title Row */}
                   <div className="flex items-center gap-3 mb-2">
-                    <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-cyan-400 rounded-lg flex items-center justify-center">
+                    <div className="w-12 h-12 bg-terracotta rounded-lg flex items-center justify-center">
                       <Icon className="text-white w-6 h-6" />
                     </div>
                     <h3
+                      className="font-serif text-charcoal"
                       style={{
-                        fontFamily: "'Whyte', sans-serif",
-                        fontWeight: 300,
-                        color: "#ffffff",
+                        fontWeight: 400,
                         fontSize: "17px",
                       }}
                     >
@@ -625,22 +575,21 @@ const redTeaming: React.FC = () => {
                   </div>
 
                   <p
+                    className="text-charcoal/70 font-sans"
                     style={{
-                      fontFamily: "'Whyte', sans-serif",
                       fontWeight: 400,
                       fontStyle: "normal",
                       fontSize: "15px",
-                      color: "#b5c4e3",
                     }}
                   >
                     {vuln.description}
                   </p>
 
-                  <CardContent className="bg-white/10 text-red-300 text-sm rounded-xl mt-4 p-3 flex items-start space-x-2 border border-red-400/20">
-                    <AlertTriangle size={18} className="mt-0.5 flex-shrink-0 text-red-400" />
+                  <CardContent className="bg-terracotta/10 text-charcoal text-sm rounded-xl mt-4 p-3 flex items-start space-x-2 border border-terracotta/30">
+                    <AlertTriangle size={18} className="mt-0.5 flex-shrink-0 text-terracotta" />
                     <span
+                      className="font-sans"
                       style={{
-                        fontFamily: "'Whyte', sans-serif",
                         fontWeight: 400,
                         fontSize: "14px",
                       }}
@@ -658,6 +607,7 @@ const redTeaming: React.FC = () => {
 
 
     </div>
+    </MotionConfig>
   );
 };
 
