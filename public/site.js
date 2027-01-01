@@ -1,3 +1,6 @@
+if (typeof window !== 'undefined' && window.location && /^\/demo(\/|$)/.test(window.location.pathname)) {
+  window.location.replace((window.location.pathname.replace(/^\/demo\/?/, '/') || '/') + window.location.search + window.location.hash);
+}
 // Shared Tailwind runtime config + Left-Aligned Nav + Top-Right SerenyaX Logo + About/Contact + Consistent CTA Shell
 // Palette: Warm Ivory (#FAF7F2), Charcoal Ink (#1C1917), Terracotta Accent (#C85A32), Botanical Forest (#1D4E3E - zero blue)
 window.SERENYA_TAILWIND_CONFIG = {
@@ -31,7 +34,7 @@ window.SERENYA_TAILWIND_CONFIG = {
 };
 
 window.SERENYAX_X_SVG = function(size = 24) {
-  return `<img src="serenyax-x-mark.png" alt="" aria-hidden="true" width="${size}" height="${size}" class="inline-block select-none object-contain" />`;
+  return `<img src="/serenyax-x-mark.png" alt="" aria-hidden="true" width="${size}" height="${size}" class="inline-block select-none object-contain" />`;
 };
 
 function renderDemoShell(activePage) {
@@ -47,8 +50,8 @@ function renderDemoShell(activePage) {
       <header class="sticky top-0 z-40 w-full bg-[#FAF7F2]/95 backdrop-blur-md border-b border-hairline">
         <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 h-[76px] flex items-center gap-6 lg:gap-9 relative">
           <!-- TOP LEFT: Official SerenyaX Brand Logo (Original Position - Clicking Opens Home Page) -->
-          <a href="index.html" class="flex items-center shrink-0 py-1" aria-label="SerenyaX Home">
-            <img src="serenyax-logo.png" alt="SerenyaX" class="h-[34px] sm:h-[40px] w-auto object-contain select-none" />
+          <a href="/index.html" class="flex items-center shrink-0 py-1" aria-label="SerenyaX Home">
+            <img src="/serenyax-logo.png" alt="SerenyaX" width="139" height="40" style="height:38px;width:auto;display:block;" class="h-[36px] sm:h-[40px] w-auto object-contain select-none" />
           </a>
 
           <!-- LEFT-SHIFTED PRIMARY NAVIGATION (No Home Button) -->
@@ -71,14 +74,14 @@ function renderDemoShell(activePage) {
                 <div class="bg-surface border border-hairline rounded-2xl shadow-2xl p-5 grid grid-cols-2 gap-4">
                   <div class="space-y-2.5 pr-3 border-r border-hairline">
                     <div class="text-[12px] font-semibold text-accent px-2">Cybersecurity Platforms</div>
-                    <a href="certaxis-clm.html" class="block rounded-xl p-3 hover:bg-warm transition-colors border border-transparent hover:border-hairline">
+                    <a href="/certaxis-clm.html" class="block rounded-xl p-3 hover:bg-warm transition-colors border border-transparent hover:border-hairline">
                       <div class="flex items-center justify-between gap-2">
                         <span class="font-serif text-[16px] font-medium text-ink">CertAxis CLM &amp; PQC</span>
                         <span class="px-1.5 py-0.5 rounded bg-accent-soft text-accent font-mono text-[9px] font-semibold">LIVE</span>
                       </div>
                       <p class="text-[12px] text-muted mt-1 leading-snug">Centralized PKI lifecycle automation, short-lived TLS renewal, CycloneDX CBOM &amp; PQC migration.</p>
                     </a>
-                    <a href="xybersec.html" class="block rounded-xl p-3 hover:bg-warm transition-colors border border-transparent hover:border-hairline">
+                    <a href="/xybersec.html" class="block rounded-xl p-3 hover:bg-warm transition-colors border border-transparent hover:border-hairline">
                       <div class="flex items-center justify-between gap-2">
                         <span class="font-serif text-[16px] font-medium text-ink">XyberSec Platform</span>
                         <span class="px-1.5 py-0.5 rounded bg-panel text-accent border border-accent/25 font-mono text-[9px] font-semibold">LAUNCHING SOON</span>
@@ -89,13 +92,13 @@ function renderDemoShell(activePage) {
 
                   <div class="space-y-2.5 pl-1">
                     <div class="text-[12px] font-semibold text-ink px-2">Digital Transformation</div>
-                    <a href="dms.html" class="block rounded-xl p-3 hover:bg-warm transition-colors border border-transparent hover:border-hairline">
+                    <a href="/dms.html" class="block rounded-xl p-3 hover:bg-warm transition-colors border border-transparent hover:border-hairline">
                       <div class="flex items-center justify-between gap-2">
                         <span class="font-serif text-[16px] font-medium text-ink">AI-Powered DMS</span>
                       </div>
                       <p class="text-[12px] text-muted mt-1 leading-snug">Intelligent digitization &amp; archival for High Courts, Hospitals, Digital Libraries, Ministries &amp; BFSI.</p>
                     </a>
-                    <a href="markx.html" class="block rounded-xl p-3 hover:bg-warm transition-colors border border-transparent hover:border-hairline">
+                    <a href="/markx.html" class="block rounded-xl p-3 hover:bg-warm transition-colors border border-transparent hover:border-hairline">
                       <div class="flex items-center justify-between gap-2">
                         <span class="font-serif text-[16px] font-medium text-ink">MarkX OMR</span>
                       </div>
@@ -124,26 +127,26 @@ function renderDemoShell(activePage) {
                 <div class="bg-surface border border-hairline rounded-2xl shadow-2xl p-5">
                   <div class="flex items-center justify-between px-2 pb-3 mb-3 border-b border-hairline">
                     <span class="text-[12.5px] font-semibold text-ink">Security &amp; Enterprise AI Practices</span>
-                    <a href="services.html" class="font-mono text-[11px] font-semibold text-accent hover:underline">All Services Overview</a>
+                    <a href="/services.html" class="font-mono text-[11px] font-semibold text-accent hover:underline">All Services Overview</a>
                   </div>
 
                   <div class="grid grid-cols-2 gap-3.5">
-                    <a href="pentesting-security-assessment.html" class="block rounded-xl p-3.5 bg-warm/70 hover:bg-accent-soft/60 border border-hairline hover:border-accent/40 transition-colors">
+                    <a href="/pentesting-security-assessment.html" class="block rounded-xl p-3.5 bg-warm/70 hover:bg-accent-soft/60 border border-hairline hover:border-accent/40 transition-colors">
                       <div class="font-serif text-[16.5px] font-medium text-ink">Pentesting &amp; Security Assessment</div>
                       <p class="text-[12px] text-muted mt-1 leading-snug">App/API, Cloud, Endpoint, Network/AD, Red Team &amp; AI/LLM/MCP/RAG pentesting with STRIDE, PASTA, MITRE, OWASP &amp; CWE reports.</p>
                     </a>
 
-                    <a href="pqc-migration-services.html" class="block rounded-xl p-3.5 bg-warm/70 hover:bg-accent-soft/60 border border-hairline hover:border-accent/40 transition-colors">
+                    <a href="/pqc-migration-services.html" class="block rounded-xl p-3.5 bg-warm/70 hover:bg-accent-soft/60 border border-hairline hover:border-accent/40 transition-colors">
                       <div class="font-serif text-[16.5px] font-medium text-ink">PQC Migration Services</div>
                       <p class="text-[12px] text-muted mt-1 leading-snug">CycloneDX CBOM discovery, short-lived TLS automation, PKI modernisation &amp; hybrid/ML-DSA cutover.</p>
                     </a>
 
-                    <a href="ai-workflow-services.html" class="block rounded-xl p-3.5 bg-warm/70 hover:bg-accent-soft/60 border border-hairline hover:border-accent/40 transition-colors">
+                    <a href="/ai-workflow-services.html" class="block rounded-xl p-3.5 bg-warm/70 hover:bg-accent-soft/60 border border-hairline hover:border-accent/40 transition-colors">
                       <div class="font-serif text-[16.5px] font-medium text-ink">AI Workflow Services</div>
                       <p class="text-[12px] text-muted mt-1 leading-snug">Private AI SDLC, sovereign permission-aware RAG, agentic operations workflows &amp; runtime guardrails.</p>
                     </a>
 
-                    <a href="training-and-consultancy.html" class="block rounded-xl p-3.5 bg-warm/70 hover:bg-accent-soft/60 border border-hairline hover:border-accent/40 transition-colors">
+                    <a href="/training-and-consultancy.html" class="block rounded-xl p-3.5 bg-warm/70 hover:bg-accent-soft/60 border border-hairline hover:border-accent/40 transition-colors">
                       <div class="font-serif text-[16.5px] font-medium text-ink">Training &amp; Consultancy</div>
                       <p class="text-[12px] text-muted mt-1 leading-snug">Setting up SOC/SSDLC/PKI/GRC practices + hands-on PKI, PQC, EMV, SSDLC &amp; Security Tools bootcamps.</p>
                     </a>
@@ -152,15 +155,15 @@ function renderDemoShell(activePage) {
               </div>
             </div>
 
-            <a href="insights.html" class="${isInsightsActive ? 'text-accent font-semibold border-b-2 border-accent py-1' : 'text-muted hover:text-ink transition-colors py-1'}">
+            <a href="/insights.html" class="${isInsightsActive ? 'text-accent font-semibold border-b-2 border-accent py-1' : 'text-muted hover:text-ink transition-colors py-1'}">
               Insights
             </a>
 
-            <a href="about.html" class="${isAboutActive ? 'text-accent font-semibold border-b-2 border-accent py-1' : 'text-muted hover:text-ink transition-colors py-1'}">
+            <a href="/about.html" class="${isAboutActive ? 'text-accent font-semibold border-b-2 border-accent py-1' : 'text-muted hover:text-ink transition-colors py-1'}">
               About Us
             </a>
 
-            <a href="contact.html" class="${isContactActive ? 'text-accent font-semibold border-b-2 border-accent py-1' : 'text-muted hover:text-ink transition-colors py-1'}">
+            <a href="/contact.html" class="${isContactActive ? 'text-accent font-semibold border-b-2 border-accent py-1' : 'text-muted hover:text-ink transition-colors py-1'}">
               Contact Us
             </a>
           </nav>
@@ -181,28 +184,28 @@ function renderDemoShell(activePage) {
           <div>
             <div class="text-[12px] font-semibold text-accent mb-2">Products</div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pl-2">
-              <a href="certaxis-clm.html" class="block py-1.5 text-[14px] text-ink font-medium">CertAxis CLM &amp; PQC (Live)</a>
-              <a href="xybersec.html" class="block py-1.5 text-[14px] text-ink font-medium">XyberSec SOC (Launching Soon)</a>
-              <a href="dms.html" class="block py-1.5 text-[14px] text-ink font-medium">AI-Powered DMS</a>
-              <a href="markx.html" class="block py-1.5 text-[14px] text-ink font-medium">MarkX OMR Evaluation</a>
+              <a href="/certaxis-clm.html" class="block py-1.5 text-[14px] text-ink font-medium">CertAxis CLM &amp; PQC (Live)</a>
+              <a href="/xybersec.html" class="block py-1.5 text-[14px] text-ink font-medium">XyberSec SOC (Launching Soon)</a>
+              <a href="/dms.html" class="block py-1.5 text-[14px] text-ink font-medium">AI-Powered DMS</a>
+              <a href="/markx.html" class="block py-1.5 text-[14px] text-ink font-medium">MarkX OMR Evaluation</a>
             </div>
           </div>
 
           <div class="border-t border-hairline pt-3">
             <div class="text-[12px] font-semibold text-accent mb-2">Services</div>
             <div class="grid grid-cols-1 gap-1.5 pl-2 text-[14px]">
-              <a href="pentesting-security-assessment.html" class="py-1 text-ink font-medium">Pentesting &amp; Security Assessment</a>
-              <a href="pqc-migration-services.html" class="py-1 text-ink font-medium">PQC Migration Services</a>
-              <a href="ai-workflow-services.html" class="py-1 text-ink font-medium">AI Workflow Services</a>
-              <a href="training-and-consultancy.html" class="py-1 text-ink font-medium">Training &amp; Consultancy</a>
-              <a href="services.html" class="py-1 text-accent font-semibold text-[13px]">All Services Overview</a>
+              <a href="/pentesting-security-assessment.html" class="py-1 text-ink font-medium">Pentesting &amp; Security Assessment</a>
+              <a href="/pqc-migration-services.html" class="py-1 text-ink font-medium">PQC Migration Services</a>
+              <a href="/ai-workflow-services.html" class="py-1 text-ink font-medium">AI Workflow Services</a>
+              <a href="/training-and-consultancy.html" class="py-1 text-ink font-medium">Training &amp; Consultancy</a>
+              <a href="/services.html" class="py-1 text-accent font-semibold text-[13px]">All Services Overview</a>
             </div>
           </div>
 
           <div class="border-t border-hairline pt-3 flex flex-col gap-2.5">
-            <a href="insights.html" class="block text-[15px] font-semibold text-ink hover:text-accent">Insights</a>
-            <a href="about.html" class="block text-[15px] font-semibold text-ink hover:text-accent">About Us</a>
-            <a href="contact.html" class="block text-[15px] font-semibold text-ink hover:text-accent">Contact Us</a>
+            <a href="/insights.html" class="block text-[15px] font-semibold text-ink hover:text-accent">Insights</a>
+            <a href="/about.html" class="block text-[15px] font-semibold text-ink hover:text-accent">About Us</a>
+            <a href="/contact.html" class="block text-[15px] font-semibold text-ink hover:text-accent">Contact Us</a>
           </div>
 
           <div class="pt-3 border-t border-hairline flex flex-wrap gap-3">
@@ -220,8 +223,8 @@ function renderDemoShell(activePage) {
       <footer class="bg-warm border-t border-hairline">
         <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8">
           <div class="lg:col-span-4">
-            <a href="index.html" class="inline-flex items-center" aria-label="SerenyaX Home">
-              <img src="serenyax-logo.png" alt="SerenyaX" class="h-[34px] w-auto object-contain select-none" />
+            <a href="/index.html" class="inline-flex items-center" aria-label="SerenyaX Home">
+              <img src="/serenyax-logo.png" alt="SerenyaX" width="125" height="36" style="height:34px;width:auto;display:block;" class="h-[34px] w-auto object-contain select-none" />
             </a>
             <p class="mt-2 font-serif italic text-[16px] text-accent">Know before you are Known.</p>
             <p class="mt-2.5 text-[13.5px] text-muted max-w-[350px] leading-relaxed">
@@ -235,31 +238,31 @@ function renderDemoShell(activePage) {
           <div class="lg:col-span-3">
             <div class="text-[13px] font-semibold text-ink mb-3">Products</div>
             <ul class="space-y-2 text-[13.5px] text-muted">
-              <li><a href="certaxis-clm.html" class="hover:text-accent">CertAxis CLM + PQC (Live)</a></li>
-              <li><a href="xybersec.html" class="hover:text-accent">XyberSec Unified SOC (Launching Soon)</a></li>
-              <li><a href="dms.html" class="hover:text-accent">AI-Powered DMS</a></li>
-              <li><a href="markx.html" class="hover:text-accent">MarkX OMR Evaluation</a></li>
+              <li><a href="/certaxis-clm.html" class="hover:text-accent">CertAxis CLM + PQC (Live)</a></li>
+              <li><a href="/xybersec.html" class="hover:text-accent">XyberSec Unified SOC (Launching Soon)</a></li>
+              <li><a href="/dms.html" class="hover:text-accent">AI-Powered DMS</a></li>
+              <li><a href="/markx.html" class="hover:text-accent">MarkX OMR Evaluation</a></li>
             </ul>
           </div>
 
           <div class="lg:col-span-3">
             <div class="text-[13px] font-semibold text-ink mb-3">Services</div>
             <ul class="space-y-2 text-[13.5px] text-muted">
-              <li><a href="pentesting-security-assessment.html" class="hover:text-accent">Pentesting &amp; Security Assessment</a></li>
-              <li><a href="pqc-migration-services.html" class="hover:text-accent">PQC Migration Services</a></li>
-              <li><a href="ai-workflow-services.html" class="hover:text-accent">AI Workflow Services</a></li>
-              <li><a href="training-and-consultancy.html" class="hover:text-accent">Training &amp; Consultancy</a></li>
-              <li><a href="services.html" class="hover:text-accent font-medium text-ink">Services Overview</a></li>
+              <li><a href="/pentesting-security-assessment.html" class="hover:text-accent">Pentesting &amp; Security Assessment</a></li>
+              <li><a href="/pqc-migration-services.html" class="hover:text-accent">PQC Migration Services</a></li>
+              <li><a href="/ai-workflow-services.html" class="hover:text-accent">AI Workflow Services</a></li>
+              <li><a href="/training-and-consultancy.html" class="hover:text-accent">Training &amp; Consultancy</a></li>
+              <li><a href="/services.html" class="hover:text-accent font-medium text-ink">Services Overview</a></li>
             </ul>
           </div>
 
           <div class="lg:col-span-2">
             <div class="text-[13px] font-semibold text-ink mb-3">Company &amp; Proof</div>
             <ul class="space-y-2 text-[13.5px] text-muted">
-              <li><a href="about.html" class="hover:text-accent font-medium text-ink">About Us</a></li>
-              <li><a href="contact.html" class="hover:text-accent font-medium text-ink">Contact Us</a></li>
-              <li><a href="insights.html" class="hover:text-accent">Insights &amp; Articles</a></li>
-              <li><a href="pentesting-security-assessment.html#sample-report" class="hover:text-accent">Sample Pentest Report</a></li>
+              <li><a href="/about.html" class="hover:text-accent font-medium text-ink">About Us</a></li>
+              <li><a href="/contact.html" class="hover:text-accent font-medium text-ink">Contact Us</a></li>
+              <li><a href="/insights.html" class="hover:text-accent">Insights &amp; Articles</a></li>
+              <li><a href="/pentesting-security-assessment.html#sample-report" class="hover:text-accent">Sample Pentest Report</a></li>
               <li><a href="/downloads/CertAxis-CLM-Brochure.pdf" target="_blank" rel="noopener" class="hover:text-accent">CertAxis PDF Brochure</a></li>
             </ul>
           </div>
@@ -311,7 +314,7 @@ function renderDemoShell(activePage) {
           <div id="modal-success-wrap" class="hidden text-center py-4">
             <div class="w-12 h-12 rounded-full bg-accent-soft text-accent flex items-center justify-center mx-auto mb-3 font-mono text-[18px] font-bold">OK</div>
             <h3 class="font-serif text-[23px] text-ink mb-2">Briefing details ready.</h3>
-            <p class="text-[14px] text-muted mb-4">Click below to send via your mail client directly to <strong class="text-ink">info@serenyax.com</strong>, or visit our <a href="contact.html" class="text-accent underline">Contact Us</a> page.</p>
+            <p class="text-[14px] text-muted mb-4">Click below to send via your mail client directly to <strong class="text-ink">info@serenyax.com</strong>, or visit our <a href="/contact.html" class="text-accent underline">Contact Us</a> page.</p>
             <div class="flex flex-wrap items-center justify-center gap-3">
               <a id="modal-mailto-link" href="mailto:info@serenyax.com" class="bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-2.5 transition-colors">Open in Email Client</a>
               <button type="button" onclick="closePortalModal()" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[13.5px] font-medium rounded-md px-5 py-2.5 transition-colors">Close</button>

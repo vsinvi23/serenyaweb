@@ -4,6 +4,12 @@
 AddDefaultCharset UTF-8
 
 # =========================
+# Redirect Legacy /demo/* URLs to Root /*
+# =========================
+RewriteEngine On
+RewriteRule ^demo/?(.*)$ /$1 [L,R=301]
+
+# =========================
 # Force HTTPS (Port 443)
 # =========================
 RewriteEngine On
