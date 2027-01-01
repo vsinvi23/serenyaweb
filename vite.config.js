@@ -40,7 +40,7 @@ function redirectLegacyDemoMiddleware() {
 }
 
 export default defineConfig({
-  base: "/",
+  base: "./",
   plugins: [redirectLegacyDemoMiddleware()],
   server: {
     host: "::",
