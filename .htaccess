@@ -1,0 +1,39 @@
+# =========================
+# Default UTF-8 Charset
+# =========================
+AddDefaultCharset UTF-8
+
+# =========================
+# Redirect Legacy /demo/* URLs to Root /*
+# =========================
+RewriteEngine On
+RewriteRule ^demo/?(.*)$ /$1 [L,R=301]
+
+# =========================
+# Force HTTPS (Port 443)
+# =========================
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# =========================
+# Multi-Page HTML Routing & Fallback
+# =========================
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
+  RewriteRule . /index.html [L]
+</IfModule>
+
+# =========================
+# HSTS (HTTP Strict Transport Security)
+# =========================
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+</IfModule>

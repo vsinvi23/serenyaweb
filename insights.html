@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=10" />
+  <link rel="shortcut icon" href="./favicon.ico?v=10" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=10" />
+  <title>Insights, LLM/Agentic/MCP Top-10 Guides &amp; Case Studies | SerenyaX</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="./site.js?v=9" charset="UTF-8"></script>
+  <script src="./insights.js?v=9" charset="UTF-8"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = window.SERENYA_TAILWIND_CONFIG;</script>
+  <link rel="stylesheet" crossorigin href="./assets/site-Dz3JzNe4.css">
+</head>
+<body class="bg-warm text-ink font-sans antialiased selection:bg-accent-soft selection:text-accent">
+
+  <div id="site-header"><header class="sticky top-0 z-40 w-full bg-[#FAF7F2]/95 border-b border-[#E6DFD5]"><div style="max-width:1360px;margin:0 auto;padding:0 24px;height:76px;display:flex;align-items:center;"><a href="./index.html" aria-label="SerenyaX Home" style="display:flex;align-items:center;flex-shrink:0;"><img src="./serenyax-logo.png" alt="SerenyaX" width="139" height="40" style="height:38px;width:auto;display:block;" /></a></div></header></div>
+
+  <main>
+    <!-- Hero + Mobile-Friendly Topic Filter -->
+    <section class="border-b border-hairline arch-grid-bg">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-10 sm:py-16">
+        <div class="max-w-[860px]">
+          <h1 class="font-serif text-[34px] sm:text-[48px] lg:text-[54px] leading-[1.06] text-ink mb-4">
+            Engineering playbooks, <em class="text-accent italic font-normal">AI Top-10 guides &amp; case studies.</em>
+          </h1>
+          <p class="text-[15.5px] text-muted leading-relaxed mb-6">
+            Filter by topic below and tap any publication to open the full technical article in a new tab.
+          </p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:flex lg:flex-wrap gap-2" id="insight-filters" aria-label="Filter articles and case studies">
+            <button type="button" onclick="filterInsights('all')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-semibold bg-accent text-white text-left lg:text-center">All Topics</button>
+            <button type="button" onclick="filterInsights('llm-agent-mcp')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center">LLM &amp; MCP Top 10</button>
+            <button type="button" onclick="filterInsights('pqc')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center">PQC &amp; PKI</button>
+            <button type="button" onclick="filterInsights('pentest-ai')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center">OffSec &amp; Trees</button>
+            <button type="button" onclick="filterInsights('ai-workflow')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center">AI &amp; RAG</button>
+            <button type="button" onclick="filterInsights('platforms')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center">SOC, DMS &amp; Labs</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scannable Publications Grid -->
+    <section class="py-12 sm:py-16 border-b border-hairline bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 grid grid-cols-1 md:grid-cols-2 gap-5" id="insights-list"></div>
+    </section>
+
+    <!-- Architectural Closing Banner -->
+    <section class="py-12 sm:py-16 bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1C1613] via-[#2E1D16] to-[#7C3318] border border-[#C85A32]/45 shadow-2xl p-6 sm:p-10 lg:p-12 text-warm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 font-mono text-[11px] text-[#F6AD8E] mb-4">
+                <span class="w-2 h-2 rounded-full bg-[#95D5B2]"></span>
+                <span>SerenyaX Applied Research</span>
+              </div>
+              <h2 class="font-serif text-[30px] sm:text-[42px] leading-[1.07] text-[#FAF7F2]">
+                Walk through LLM, MCP, or PQC controls <em class="text-[#F6AD8E] italic font-normal">against your stack.</em>
+              </h2>
+              <p class="text-[14.5px] text-[#E6DFD5] mt-3 max-w-[560px]">
+                Book a 30-minute technical briefing with the authors of these playbooks.
+              </p>
+            </div>
+            <div class="lg:col-span-5 flex flex-wrap lg:justify-end gap-3.5">
+              <button type="button" onclick="openPortalModal('advisor')" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-semibold rounded-lg px-6 py-3.5 shadow-lg transition-colors">
+                Schedule Technical Briefing
+              </button>
+              <a href="./pentesting-security-assessment.html#sample-report" class="border border-white/35 bg-white/10 hover:bg-white hover:text-ink text-white text-[14px] font-semibold rounded-lg px-5 py-3.5 transition-colors">
+                5-Tab Sample Report
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script>
+    renderDemoShell('insights');
+
+    function renderInsights(cat) {
+      const data = window.SERENYA_INSIGHTS || [];
+      const list = cat === 'all' ? data : data.filter(a => a.category === cat);
+      const wrap = document.getElementById('insights-list');
+      wrap.innerHTML = list.map(a => {
+        const badgeCls = a.type === 'Top-10 Security Guide'
+          ? 'bg-quantum-soft text-quantum'
+          : (a.type === 'Case Study' ? 'bg-accent-soft text-accent' : 'bg-panel text-ink');
+        return `
+        <article id="${a.id}" class="scroll-mt-28 bg-surface border border-hairline hover:border-accent/60 rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col justify-between transition-colors">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-hairline">
+              <span class="px-2.5 py-0.5 rounded font-mono text-[10px] font-semibold uppercase ${badgeCls}">${a.type}</span>
+              <span class="font-mono text-[10.5px] text-muted">${a.readTime}</span>
+            </div>
+            <a href="./article.html?id=${a.id}" target="_blank" rel="noopener" class="group block">
+              <h2 class="font-serif text-[20px] sm:text-[23px] text-ink group-hover:text-accent leading-[1.18] transition-colors mb-2.5">${a.title}</h2>
+            </a>
+            <p class="text-[13.5px] text-muted leading-relaxed line-clamp-3 mb-4">${a.summary}</p>
+          </div>
+          <div class="pt-3.5 border-t border-hairline flex items-center justify-between gap-3">
+            <a href="./article.html?id=${a.id}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[13px] font-medium rounded-md px-4 py-2 transition-colors">
+              <span>Read Publication -&gt;</span>
+            </a>
+            <span class="font-mono text-[10.5px] text-eyebrow">${a.catLabel}</span>
+          </div>
+        </article>
+      `}).join('');
+    }
+
+    function filterInsights(cat) {
+      renderInsights(cat);
+      const map = { all: 'All', 'llm-agent-mcp': 'LLM', pqc: 'PQC', 'pentest-ai': 'OffSec', 'ai-workflow': 'AI &', platforms: 'SOC' };
+      document.querySelectorAll('#insight-filters .ins-filter').forEach(btn => {
+        const active = btn.textContent.startsWith(map[cat]);
+        btn.className = active
+          ? 'ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-semibold bg-accent text-white text-left lg:text-center'
+          : 'ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center';
+      });
+    }
+
+    renderInsights('all');
+  </script>
+</body>
+</html>

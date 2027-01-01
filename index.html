@@ -1,0 +1,1892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=10" />
+  <link rel="shortcut icon" href="./favicon.ico?v=10" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=10" />
+  <title>SerenyaX - Know Before You're Known</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="./site.js?v=9" charset="UTF-8"></script>
+  <script src="./insights.js?v=9" charset="UTF-8"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = window.SERENYA_TAILWIND_CONFIG;</script>
+  <link rel="stylesheet" crossorigin href="./assets/site-Dz3JzNe4.css">
+</head>
+<body class="bg-warm text-ink font-sans antialiased selection:bg-accent-soft selection:text-accent">
+
+  <!-- Shared Sticky Header -->
+  <div id="site-header"><header class="sticky top-0 z-40 w-full bg-[#FAF7F2]/95 border-b border-[#E6DFD5]"><div style="max-width:1360px;margin:0 auto;padding:0 24px;height:76px;display:flex;align-items:center;"><a href="./index.html" aria-label="SerenyaX Home" style="display:flex;align-items:center;flex-shrink:0;"><img src="./serenyax-logo.png" alt="SerenyaX" width="139" height="40" style="height:38px;width:auto;display:block;" /></a></div></header></div>
+
+  <main>
+    <!-- =====================================================================
+         1. ORIGINAL CLEAN HERO BANNER LAYOUT WITH AUTO-TRANSITION & IMPACT TYPOGRAPHY
+    ====================================================================== -->
+    <section aria-labelledby="hero-headline" onmouseenter="setHeroHover(true)" onmouseleave="setHeroHover(false)" class="relative w-full overflow-hidden">
+      <!-- Ambient Network Data-Flow Background -->
+      <div class="pointer-events-none select-none absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+        <svg viewBox="0 0 1440 680" preserveAspectRatio="xMidYMid slice" class="w-full h-full">
+          <defs>
+            <radialGradient id="ambientWash" cx="72%" cy="50%" r="48%">
+              <stop offset="0%" stop-color="#C85A32" stop-opacity="0.09" />
+              <stop offset="55%" stop-color="#C85A32" stop-opacity="0.03" />
+              <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="1440" height="680" fill="url(#ambientWash)" />
+          <circle cx="1050" cy="340" r="340" fill="none" stroke="#C85A32" stroke-opacity="0.07" stroke-width="1" />
+          <circle cx="1050" cy="340" r="470" fill="none" stroke="#C85A32" stroke-opacity="0.05" stroke-width="1" stroke-dasharray="6 10" />
+          <image href="./serenyax-x-mark.png" x="80" y="390" width="210" height="210" opacity="0.05" />
+          <g fill="none" stroke="#C85A32" stroke-opacity="0.14" stroke-width="1.2">
+            <path d="M 80 120 C 420 90, 680 230, 1020 260" class="ambient-flow-line" />
+            <path d="M 0 360 C 360 330, 640 280, 1040 320" class="ambient-flow-slow" />
+            <path d="M 160 560 C 480 510, 740 420, 1080 380" class="ambient-flow-line" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="relative z-10 max-w-[1360px] mx-auto w-full px-5 sm:px-8 lg:px-10 pt-8 pb-8 lg:min-h-[590px] grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- LEFT COLUMN: Big + Small High-Impact Typography + Strikethrough Punch -->
+        <div class="lg:col-span-6 flex flex-col justify-center">
+          <h1 id="hero-headline" class="font-serif text-[40px] sm:text-[56px] lg:text-[64px] leading-[1.03] tracking-[-0.025em] font-normal text-ink">
+            <span id="hero-line-1" class="block font-normal text-ink/90">Know Before</span>
+            <span id="hero-line-2" class="block mt-1"><strong class="font-semibold text-ink">You're</strong> <span class="strike-reject italic font-semibold">Known</span></span>
+          </h1>
+
+          <!-- Big & Small Words Impact Statement (Replaces Dense Small-Text Paragraph) -->
+          <div id="hero-impact-wrap" class="mt-5 mb-7 space-y-3.5 max-w-[560px]">
+            <p id="hero-lead-statement" class="leading-snug">
+              <span class="font-mono text-[11.5px] uppercase tracking-[0.11em] text-muted block mb-1">Never be discovered through a breach headline</span>
+              <span class="font-serif text-[22px] sm:text-[26px] text-ink">Expose what breaks <em class="text-accent italic font-normal">before attackers strike.</em></span>
+            </p>
+
+            <div id="hero-beats" class="pt-3 border-t border-hairline/90 space-y-2">
+              <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+                <span class="font-serif text-[20px] sm:text-[22px] font-medium text-ink">See Every Risk</span>
+                <span class="text-[13.5px] text-muted">across apps, cloud, endpoints &amp; AI agents</span>
+              </div>
+              <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+                <span class="font-serif text-[20px] sm:text-[22px] font-medium text-accent italic">Automate Every Cert</span>
+                <span class="text-[13.5px] text-muted">from 47-day TLS to Post-Quantum</span>
+              </div>
+              <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+                <span class="font-serif text-[20px] sm:text-[22px] font-medium text-ink">Own Your Entire SOC</span>
+                <span class="text-[13.5px] text-muted">100% sovereign inside your own walls</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="hero-ctas" class="flex flex-wrap items-center gap-3.5">
+            <a id="hero-primary-cta" href="certaxis-clm.html" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[14.5px] font-medium rounded-md px-6 py-3 transition-colors shadow-sm">
+              <span>Explore CertAxis CLM (Live)</span>
+            </a>
+            <a id="hero-secondary-cta" href="xybersec.html" class="inline-flex items-center gap-2 bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14.5px] font-medium rounded-md px-5 py-3 transition-colors">
+              <span>Explore XyberSec (Launching Soon)</span>
+            </a>
+            <button type="button" onclick="openPortalModal('advisor')" class="inline-flex items-center gap-1.5 text-[14px] font-medium text-ink/85 hover:text-accent underline decoration-ink/25 underline-offset-4 px-1 py-2">
+              Talk to a CISO advisor
+            </button>
+          </div>
+        </div>
+
+          <!-- RIGHT COLUMN: 5 Independent Mobile-Compatible Tab Visuals -->
+          <div class="lg:col-span-6 right-arch-grid flex flex-col items-center justify-center relative min-h-[300px] sm:min-h-[390px] lg:min-h-[450px] p-1 sm:p-2.5 overflow-visible">
+            <div class="relative w-full max-w-[590px] mx-auto flex flex-col items-center justify-center">
+
+              <!-- =========================================================
+                   TAB 01 VISUAL: Architectural Concentric-Ring "X" (Inline Node Captions Only)
+              ========================================================== -->
+              <div id="visual-0" class="visual-panel w-full flex flex-col items-center justify-center transition-opacity duration-300 opacity-100">
+                <div class="w-full flex flex-wrap items-center justify-between gap-1 mb-1 px-1 sm:px-2">
+                  <span class="font-mono text-[9.5px] sm:text-[10.5px] uppercase tracking-[0.11em] text-eyebrow font-semibold">Interactive Trust Journey | Tap or hover node</span>
+                  <button type="button" onclick="toggleRingListView()" id="ring-list-toggle" class="font-mono text-[10.5px] sm:text-[11px] font-semibold text-accent hover:underline">
+                    Keyboard / List view
+                  </button>
+                </div>
+
+                <div id="ring-accessible-list" class="hidden w-full soft-card rounded-2xl p-4 space-y-3 my-2 text-[13px]">
+                  <div class="p-2.5 rounded-xl bg-warm border border-hairline">
+                    <div class="font-mono text-[10.5px] uppercase text-accent font-semibold">Outer Ring | Digital Transformation</div>
+                    <div class="text-ink mt-0.5"><strong>Cloud, Identities, Apps, Data</strong> - Every digital leap expands the estate you must secure and govern.</div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-warm border border-hairline">
+                    <div class="font-mono text-[10.5px] uppercase text-accent font-semibold">Middle Ring | Detect &amp; Respond</div>
+                    <div class="text-ink mt-0.5"><strong>NDR, SIEM, SOAR, XDR, UEBA</strong> - Cross-telemetry detection and approval-gated response.</div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-warm border border-hairline">
+                    <div class="font-mono text-[10.5px] uppercase text-accent font-semibold">Inner Ring | Protect &amp; Trust</div>
+                    <div class="text-ink mt-0.5"><strong>PKI, DLP, AI Trust</strong> - Automated certificate lifecycles, data protection &amp; sovereign AI guardrails.</div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-accent-soft border border-accent/25">
+                    <div class="font-mono text-[10.5px] uppercase text-accent font-semibold">Centre "X" | Sovereign Control</div>
+                    <div class="text-ink mt-0.5">Indigenous engineering, tamper-evident audit trails, and complete Indian data residency.</div>
+                  </div>
+                </div>
+
+                <svg id="ring-svg-diagram" viewBox="0 0 760 640" class="w-full h-auto max-h-[275px] sm:max-h-[380px] lg:max-h-[415px] select-none block overflow-visible" role="img" aria-label="SerenyaX concentric trust journey">
+                <defs>
+                  <path id="orig-arc-outer" d="M 115 315 A 240 240 0 0 1 595 315" fill="none" />
+                  <path id="orig-arc-mid" d="M 178 315 A 177 177 0 0 1 532 315" fill="none" />
+                  <path id="orig-arc-inner" d="M 240 315 A 115 115 0 0 1 470 315" fill="none" />
+                  <path id="orig-arc-plane" d="M 290 315 A 65 65 0 0 1 420 315" fill="none" />
+                  <radialGradient id="origCoreGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#C85A32" stop-opacity="0.20" />
+                    <stop offset="65%" stop-color="#C85A32" stop-opacity="0.05" />
+                    <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0" />
+                  </radialGradient>
+                  <radialGradient id="origOrbGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#C85A32" stop-opacity="0.45" />
+                    <stop offset="50%" stop-color="#C85A32" stop-opacity="0.14" />
+                    <stop offset="100%" stop-color="#C85A32" stop-opacity="0" />
+                  </radialGradient>
+                  <linearGradient id="origPqcArcGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#C85A32" stop-opacity="0.12" />
+                    <stop offset="60%" stop-color="#C85A32" stop-opacity="0.7" />
+                    <stop offset="100%" stop-color="#C85A32" stop-opacity="0.95" />
+                  </linearGradient>
+                  <filter id="origMedShadow" x="-30%" y="-30%" width="160%" height="160%">
+                    <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#5C3220" flood-opacity="0.14" />
+                  </filter>
+                </defs>
+
+                <circle cx="355" cy="315" r="305" fill="none" stroke="#C85A32" stroke-opacity="0.08" stroke-width="1" />
+                <circle cx="355" cy="315" r="276" fill="none" stroke="#C85A32" stroke-opacity="0.13" stroke-width="1" stroke-dasharray="4 10" />
+                <circle cx="355" cy="315" r="145" fill="url(#origCoreGlow)" />
+                <circle cx="355" cy="315" r="240" fill="none" stroke="#C85A32" class="inward-pulse-ring" />
+
+                <g stroke="#C85A32" stroke-opacity="0.12" stroke-width="0.75">
+                  <line x1="355" y1="35" x2="355" y2="595" />
+                  <line x1="75" y1="315" x2="635" y2="315" />
+                  <line x1="158" y1="118" x2="552" y2="512" />
+                  <line x1="552" y1="118" x2="158" y2="512" />
+                </g>
+
+                <circle cx="355" cy="315" r="244" fill="none" stroke="#C85A32" stroke-opacity="0.14" stroke-width="0.9" />
+                <circle cx="355" cy="315" r="240" fill="none" stroke="#C85A32" stroke-opacity="0.44" stroke-width="1.4" />
+                <circle cx="355" cy="315" r="181" fill="none" stroke="#C85A32" stroke-opacity="0.16" stroke-width="0.9" />
+                <circle cx="355" cy="315" r="177" fill="none" stroke="#C85A32" stroke-opacity="0.54" stroke-width="1.4" />
+                <circle cx="355" cy="315" r="119" fill="none" stroke="#C85A32" stroke-opacity="0.18" stroke-width="0.9" />
+                <circle cx="355" cy="315" r="115" fill="none" stroke="#C85A32" stroke-opacity="0.68" stroke-width="1.5" />
+
+                <g id="hero-compass-ticks" stroke="#C85A32"></g>
+
+                <text font-family="Inter, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.04em" fill="#7D3B22">
+                  <textPath href="#orig-arc-outer" startOffset="50%" text-anchor="middle">Digital Transformation</textPath>
+                </text>
+                <text font-family="Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="0.04em" fill="#994122">
+                  <textPath href="#orig-arc-mid" startOffset="50%" text-anchor="middle">Detect &amp; Respond</textPath>
+                </text>
+                <text font-family="Inter, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.03em" fill="#B04C27">
+                  <textPath href="#orig-arc-inner" startOffset="50%" text-anchor="middle">Protect &amp; Trust</textPath>
+                </text>
+                <text font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" letter-spacing="0.12em" fill="#994122">
+                  <textPath href="#orig-arc-plane" startOffset="50%" text-anchor="middle">SOVEREIGN CORE</textPath>
+                </text>
+
+                <!-- Outer Ring Interactive Nodes (Inline caption update only - never navigates away) -->
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('OUTER RING | CLOUD', 'Multi-cloud workloads, Kubernetes clusters and hybrid infrastructure estates.')" onmouseenter="setRingCaption('OUTER RING | CLOUD', 'Multi-cloud workloads, Kubernetes clusters and hybrid infrastructure estates.')" onfocus="setRingCaption('OUTER RING | CLOUD', 'Multi-cloud workloads, Kubernetes clusters and hybrid infrastructure estates.')">
+                  <circle class="node-dot" cx="185" cy="145" r="5.5" fill="#C85A32" />
+                  <text x="171" y="149" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#1C1917">Cloud</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('OUTER RING | IDENTITIES', 'Workforce users, privileged admins, service accounts and machine TLS certificates.')" onmouseenter="setRingCaption('OUTER RING | IDENTITIES', 'Workforce users, privileged admins, service accounts and machine TLS certificates.')" onfocus="setRingCaption('OUTER RING | IDENTITIES', 'Workforce users, privileged admins, service accounts and machine TLS certificates.')">
+                  <circle class="node-dot" cx="525" cy="145" r="5.5" fill="#C85A32" />
+                  <text x="539" y="149" text-anchor="start" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#1C1917">Identities</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('OUTER RING | APPS', 'Enterprise web services, payment APIs, CI/CD pipelines and AI-enabled workflows.')" onmouseenter="setRingCaption('OUTER RING | APPS', 'Enterprise web services, payment APIs, CI/CD pipelines and AI-enabled workflows.')" onfocus="setRingCaption('OUTER RING | APPS', 'Enterprise web services, payment APIs, CI/CD pipelines and AI-enabled workflows.')">
+                  <circle class="node-dot" cx="185" cy="485" r="5.5" fill="#C85A32" />
+                  <text x="171" y="493" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#1C1917">Apps</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('OUTER RING | DATA', 'Regulated PII, financial records, digitized archives and intellectual property.')" onmouseenter="setRingCaption('OUTER RING | DATA', 'Regulated PII, financial records, digitized archives and intellectual property.')" onfocus="setRingCaption('OUTER RING | DATA', 'Regulated PII, financial records, digitized archives and intellectual property.')">
+                  <circle class="node-dot" cx="525" cy="485" r="5.5" fill="#C85A32" />
+                  <text x="539" y="493" text-anchor="start" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#1C1917">Data</text>
+                </g>
+
+                <!-- Middle Ring Nodes -->
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('DETECT | NDR', 'NetFlow, Zeek & Suricata network analytics to detect beaconing and East-West lateral movement.')" onmouseenter="setRingCaption('DETECT | NDR', 'NetFlow, Zeek & Suricata network analytics to detect beaconing and East-West lateral movement.')" onfocus="setRingCaption('DETECT | NDR', 'NetFlow, Zeek & Suricata network analytics to detect beaconing and East-West lateral movement.')">
+                  <circle class="node-dot" cx="195" cy="239" r="5" fill="#C85A32" />
+                  <text x="180" y="244" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#1C1917">NDR</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('DETECT | SIEM', 'Sigma-compatible correlation across endpoint, network, cloud and identity logs.')" onmouseenter="setRingCaption('DETECT | SIEM', 'Sigma-compatible correlation across endpoint, network, cloud and identity logs.')" onfocus="setRingCaption('DETECT | SIEM', 'Sigma-compatible correlation across endpoint, network, cloud and identity logs.')">
+                  <circle class="node-dot" cx="178" cy="315" r="5" fill="#C85A32" />
+                  <text x="163" y="320" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#1C1917">SIEM</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('RESPOND | SOAR', 'Automated containment playbooks with mandatory human approval gates and ITSM case sync.')" onmouseenter="setRingCaption('RESPOND | SOAR', 'Automated containment playbooks with mandatory human approval gates and ITSM case sync.')" onfocus="setRingCaption('RESPOND | SOAR', 'Automated containment playbooks with mandatory human approval gates and ITSM case sync.')">
+                  <circle class="node-dot" cx="206" cy="412" r="5" fill="#C85A32" />
+                  <text x="191" y="417" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#1C1917">SOAR</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('DETECT | XDR', 'Cross-telemetry blast radius, process trees and unified incident timelines.')" onmouseenter="setRingCaption('DETECT | XDR', 'Cross-telemetry blast radius, process trees and unified incident timelines.')" onfocus="setRingCaption('DETECT | XDR', 'Cross-telemetry blast radius, process trees and unified incident timelines.')">
+                  <circle class="node-dot" cx="515" cy="239" r="5" fill="#C85A32" />
+                  <text x="530" y="244" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#1C1917">XDR</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('DETECT | UEBA', 'Spot the insider before the incident - behavioural baselines & impossible-travel scoring.')" onmouseenter="setRingCaption('DETECT | UEBA', 'Spot the insider before the incident - behavioural baselines & impossible-travel scoring.')" onfocus="setRingCaption('DETECT | UEBA', 'Spot the insider before the incident - behavioural baselines & impossible-travel scoring.')">
+                  <circle class="node-dot" cx="504" cy="412" r="5" fill="#C85A32" />
+                  <text x="519" y="417" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#1C1917">UEBA</text>
+                </g>
+
+                <!-- Inner Ring Nodes -->
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('PROTECT | PKI (CERTAXIS)', 'Standalone centralized PKI lifecycle automation: discovery, internal CA, ACME v2 & 47-day renewal.')" onmouseenter="setRingCaption('PROTECT | PKI (CERTAXIS)', 'Standalone centralized PKI lifecycle automation: discovery, internal CA, ACME v2 & 47-day renewal.')" onfocus="setRingCaption('PROTECT | PKI (CERTAXIS)', 'Standalone centralized PKI lifecycle automation: discovery, internal CA, ACME v2 & 47-day renewal.')">
+                  <circle class="node-dot" cx="240" cy="315" r="5" fill="#C85A32" />
+                  <text x="254" y="320" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#994122">PKI</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('PROTECT | DLP', '100+ PII patterns, Hindi & English OCR, and a 72-hour DPDP breach-report workflow.')" onmouseenter="setRingCaption('PROTECT | DLP', '100+ PII patterns, Hindi & English OCR, and a 72-hour DPDP breach-report workflow.')" onfocus="setRingCaption('PROTECT | DLP', '100+ PII patterns, Hindi & English OCR, and a 72-hour DPDP breach-report workflow.')">
+                  <circle class="node-dot" cx="470" cy="315" r="5" fill="#C85A32" />
+                  <text x="456" y="320" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#994122">DLP</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('PROTECT | AI TRUST', 'On-premises AI copilot with PII redaction plus enterprise AI workflow guardrails.')" onmouseenter="setRingCaption('PROTECT | AI TRUST', 'On-premises AI copilot with PII redaction plus enterprise AI workflow guardrails.')" onfocus="setRingCaption('PROTECT | AI TRUST', 'On-premises AI copilot with PII redaction plus enterprise AI workflow guardrails.')">
+                  <circle class="node-dot" cx="355" cy="430" r="5" fill="#C85A32" />
+                  <text x="355" y="452" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#994122">AI Trust</text>
+                </g>
+
+                <!-- CertAxis Callout -->
+                <circle cx="525" cy="145" r="14" fill="url(#origOrbGlow)" />
+                <polyline points="525,145 568,98 602,98" fill="none" stroke="#C85A32" stroke-opacity="0.7" stroke-width="1.2" />
+                <circle cx="525" cy="145" r="3.5" fill="#FFFFFF" stroke="#C85A32" stroke-width="1.5" />
+                <text x="610" y="94" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1C1917">CertAxis CLM</text>
+                <text x="610" y="111" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#B04C27">Standalone | Live</text>
+
+                <!-- PQC Migration Engine Stream -->
+                <g>
+                  <line x1="470" y1="315" x2="638" y2="315" stroke="#C85A32" stroke-opacity="0.4" stroke-width="1.3" class="stream-line" />
+                  <line x1="470" y1="306" x2="626" y2="306" stroke="#C85A32" stroke-opacity="0.24" stroke-width="1" class="stream-line" />
+                  <line x1="470" y1="324" x2="626" y2="324" stroke="#C85A32" stroke-opacity="0.24" stroke-width="1" class="stream-line" />
+                  <circle cx="646" cy="315" r="24" fill="url(#origOrbGlow)" />
+                  <circle cx="646" cy="315" r="9" fill="#FDF2EE" stroke="#C85A32" stroke-width="1.6" />
+                  <circle cx="646" cy="315" r="3.5" fill="#C85A32" />
+                  <text x="646" y="352" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#1C1917">PQC Engine</text>
+                  <text x="646" y="368" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#57534E">Hybrid &amp; ML-DSA</text>
+                </g>
+
+                <!-- Bottom-Left PQC Arc -->
+                <path d="M 142 426 A 240 240 0 0 0 282 543" fill="none" stroke="url(#origPqcArcGrad)" stroke-width="4" stroke-linecap="round" />
+                <circle cx="142" cy="426" r="4" fill="#C85A32" />
+                <text x="128" y="446" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#B04C27">PQC Readiness</text>
+                <text x="128" y="462" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#57534E">47d -&gt; Quantum</text>
+
+                <!-- Center X Medallion (Exact Original SerenyaX Logo "X" Pattern) -->
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('CENTRE X | SERENYAX SOVEREIGN ENGINEERING', '100% Indian intellectual property, tamper-evident audit logs & sovereign on-premises deployment.')" onmouseenter="setRingCaption('CENTRE X | SERENYAX SOVEREIGN ENGINEERING', '100% Indian intellectual property, tamper-evident audit logs & sovereign on-premises deployment.')" onfocus="setRingCaption('CENTRE X | SERENYAX SOVEREIGN ENGINEERING', '100% Indian intellectual property, tamper-evident audit logs & sovereign on-premises deployment.')">
+                  <circle cx="355" cy="315" r="39" fill="#FFFFFF" stroke="#C85A32" stroke-width="1.9" />
+                  <image href="./serenyax-x-mark.png" x="333" y="293" width="44" height="44" />
+                </g>
+
+                <!-- Floating Roadmap Card -->
+                <g filter="url(#origMedShadow)">
+                  <rect x="438" y="505" width="296" height="90" rx="14" fill="#FFFFFF" fill-opacity="0.94" stroke="#E5C5B5" stroke-width="1.1" />
+                  <text x="456" y="529" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" letter-spacing="0.1em" fill="#B04C27">PQC READINESS ROADMAP</text>
+                  <text x="456" y="551" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1C1917">Discover &gt; Assess &gt; Automate &gt; Migrate</text>
+                  <text x="456" y="572" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#57534E">CertAxis CLM | 47-Day Ready</text>
+                  <text x="456" y="587" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#B04C27">CycloneDX CBOM | OpenAPI</text>
+                </g>
+              </svg>
+
+              <!-- Live Inline Ring Caption Strip (No navigation hijack) -->
+              <div class="w-full soft-card rounded-xl px-4 py-2.5 mt-1" aria-live="polite">
+                <span id="ring-cap-tag" class="font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-accent block">DETECT | UEBA</span>
+                <span id="ring-cap-body" class="text-[12.5px] text-ink font-medium">Spot the insider before the incident - behavioural baselines &amp; impossible-travel scoring.</span>
+              </div>
+            </div>
+
+            <!-- =========================================================
+                 TAB 02 VISUAL: CERTAXIS CLM & PQC ONLY (Standalone Live Product + PQC Timeline)
+            ========================================================== -->
+            <div id="visual-1" class="visual-panel hidden w-full flex-col items-center justify-center gap-3.5 transition-opacity duration-300 opacity-0">
+              <div class="w-full soft-card rounded-2xl p-4 sm:p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <div class="inline-flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-accent"></span>
+                    <span class="font-mono text-[10px] sm:text-[10.5px] uppercase tracking-[0.12em] font-semibold text-accent">CertAxis CLM | Standalone Live Platform</span>
+                  </div>
+                  <a href="certaxis-clm.html" class="font-mono text-[11px] font-semibold text-accent hover:underline">Open Product Page</a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                  <div class="rounded-xl bg-warm/90 border border-hairline p-3 text-center">
+                    <div class="w-8 h-8 rounded-lg bg-accent-soft text-accent flex items-center justify-center mx-auto mb-1.5 font-mono text-[11px] font-bold">CA</div>
+                    <div class="text-[12px] font-semibold text-ink">Internal CA</div>
+                    <div class="text-[10px] text-muted mt-0.5">CRL | OCSP | HSM</div>
+                  </div>
+                  <div class="rounded-xl bg-accent-soft/80 border border-accent/25 p-3 text-center">
+                    <div class="w-8 h-8 rounded-lg bg-accent text-white flex items-center justify-center mx-auto mb-1.5 font-mono text-[11px] font-bold">47d</div>
+                    <div class="text-[12px] font-semibold text-ink">ACME v2 Renew</div>
+                    <div class="text-[10px] text-accent font-medium mt-0.5">500-Host Batches</div>
+                  </div>
+                  <div class="rounded-xl bg-quantum-soft/80 border border-quantum/25 p-3 text-center">
+                    <div class="w-8 h-8 rounded-lg bg-quantum text-white flex items-center justify-center mx-auto mb-1.5 font-mono text-[11px] font-bold">PQ</div>
+                    <div class="text-[12px] font-semibold text-ink">PQC &amp; CBOM</div>
+                    <div class="text-[10px] text-quantum font-medium mt-0.5">NIST IR 8547</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4-Step Inline PQC Stepper + Dividing Arrows -->
+              <div class="w-full soft-card-quantum rounded-2xl p-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                  <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-quantum font-semibold">PQC Migration Roadmap (Click Step)</span>
+                  <span class="inline-flex items-center gap-1 font-mono text-[10px] text-accent font-semibold">
+                    <span>100d</span>
+                    <svg class="w-3 h-3 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                    <span>47d TLS</span>
+                    <svg class="w-3 h-3 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                    <span>NIST PQC</span>
+                  </span>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-2.5">
+                  <button type="button" onclick="setPqcStep(0)" aria-pressed="true" class="pqc-btn relative px-2.5 py-2 rounded-lg border border-quantum border-l-4 bg-quantum text-white font-mono text-[10.5px] font-semibold text-left flex items-center justify-between">
+                    <span>01 Discover</span>
+                    <svg class="w-3 h-3 opacity-80 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5L10.5 8 6 12.5"/></svg>
+                  </button>
+                  <button type="button" onclick="setPqcStep(1)" aria-pressed="false" class="pqc-btn relative px-2.5 py-2 rounded-lg border border-hairline bg-white text-ink font-mono text-[10.5px] font-semibold text-left flex items-center justify-between">
+                    <span>02 Assess</span>
+                    <svg class="w-3 h-3 opacity-70 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5L10.5 8 6 12.5"/></svg>
+                  </button>
+                  <button type="button" onclick="setPqcStep(2)" aria-pressed="false" class="pqc-btn relative px-2.5 py-2 rounded-lg border border-hairline bg-white text-ink font-mono text-[10.5px] font-semibold text-left flex items-center justify-between">
+                    <span>03 Automate</span>
+                    <svg class="w-3 h-3 opacity-70 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5L10.5 8 6 12.5"/></svg>
+                  </button>
+                  <button type="button" onclick="setPqcStep(3)" aria-pressed="false" class="pqc-btn relative px-2.5 py-2 rounded-lg border border-hairline border-r-4 bg-white text-ink font-mono text-[10.5px] font-semibold text-left flex items-center justify-between">
+                    <span>04 Migrate</span>
+                    <span class="font-mono text-[8.5px] uppercase px-1 rounded bg-quantum/15 text-quantum">End</span>
+                  </button>
+                </div>
+                <div id="pqc-desc" class="bg-white/90 border border-quantum/20 rounded-xl p-3 text-[12.5px] text-ink leading-relaxed">
+                  <strong class="text-quantum font-semibold">01 Discover:</strong> Inventory every certificate, key, CA and algorithm across network, cloud and Kubernetes into a CycloneDX CBOM.
+                </div>
+              </div>
+            </div>
+
+            <!-- =========================================================
+                 TAB 03 VISUAL: XYBERSEC ONLY (Standalone Unified SOC Platform)
+            ========================================================== -->
+            <div id="visual-2" class="visual-panel hidden w-full flex-col items-center justify-center gap-4 transition-opacity duration-300 opacity-0 relative overflow-visible">
+              <div class="w-full flex flex-col justify-between gap-3.5 py-1">
+                <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/85 border border-accent/20 px-3 py-1 font-mono text-[10px] font-medium text-ink shadow-sm">Endpoints</span>
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/85 border border-hairline px-3 py-1 font-mono text-[10px] font-medium text-ink shadow-sm">East-West Network</span>
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/85 border border-accent/20 px-3 py-1 font-mono text-[10px] font-medium text-ink shadow-sm">Cloud &amp; Identity</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-stretch">
+                  <div class="sm:col-span-6 soft-card-accent rounded-2xl p-5 flex flex-col justify-between gap-3.5">
+                    <div>
+                      <div class="inline-flex items-center gap-2 mb-2.5">
+                        
+                        <span class="font-mono text-[9.5px] uppercase tracking-[0.12em] font-semibold text-accent">Standalone SOC Platform</span>
+                      </div>
+                      <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-white border border-accent/20 flex items-center justify-center shrink-0">
+                          <img src="./serenyax-x-mark.png" alt="" aria-hidden="true" class="w-6 h-6 object-contain" />
+                        </div>
+                        <div>
+                          <div class="font-serif text-[20px] font-medium text-ink">XyberSec</div>
+                          <div class="font-mono text-[9.5px] uppercase tracking-[0.06em] text-muted">9 Modules | On-Premises</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-1.5 pt-2.5 border-t border-accent/15 font-mono text-[10px]">
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">SIEM</span>
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">XDR</span>
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">NDR</span>
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">UEBA</span>
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">DLP</span>
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">SOAR</span>
+                      <span class="px-2 py-0.5 rounded bg-accent text-white font-semibold">Local AI</span>
+                    </div>
+                  </div>
+
+                  <aside class="sm:col-span-6 soft-card rounded-2xl p-5 flex flex-col justify-between gap-3">
+                    <div class="flex items-center justify-between pb-2 border-b border-hairline">
+                      <span class="font-mono text-[10px] uppercase tracking-[0.12em] font-semibold text-ink">Live SOC Triage</span>
+                      <span class="inline-flex items-center gap-1.5 font-mono text-[9px] uppercase text-accent font-semibold">PII Redacted</span>
+                    </div>
+                    <div class="space-y-2.5 text-[12px]">
+                      <div class="flex items-center justify-between gap-2"><span class="font-medium text-ink truncate">Impossible Travel + DLP Match</span><span class="font-mono text-[9.5px] uppercase text-accent font-semibold">Triaged</span></div>
+                      <div class="flex items-center justify-between gap-2"><span class="font-medium text-ink truncate">Kerberos TGT + Beacon</span><span class="font-mono text-[9.5px] uppercase text-muted">Contained</span></div>
+                      <div class="flex items-center justify-between gap-2"><span class="font-medium text-ink truncate">CVSS + EPSS + KEV Triage</span><span class="font-mono text-[9.5px] uppercase text-muted">Ranked</span></div>
+                    </div>
+                    <div class="pt-2 border-t border-hairline flex items-center justify-between">
+                      <span class="font-mono text-[9.5px] text-accent font-semibold">Status: Launching Soon</span>
+                      <a href="xybersec.html" class="font-mono text-[10.5px] font-semibold text-accent hover:underline">Open Product Page</a>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </div>
+
+            <!-- =========================================================
+                 TAB 04 VISUAL: Pure Security Services (Exploitability Focus, AI Pentest, Sample Report & Trainings - ZERO DMS/MarkX!)
+            ========================================================== -->
+            <div id="visual-3" class="visual-panel hidden w-full flex-col items-center justify-center gap-3.5 transition-opacity duration-300 opacity-0">
+              <div class="w-full soft-card rounded-2xl p-4 sm:p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <span class="font-mono text-[10px] uppercase tracking-[0.12em] font-semibold text-accent">Packaged Security Assessments &amp; Advisory</span>
+                  <a href="pentesting-security-assessment.html#sample-report" class="font-mono text-[10.5px] font-semibold text-accent hover:underline">Sample Report</a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <div class="rounded-xl bg-warm border border-hairline p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-accent mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">Pentest, Cloud &amp; Endpoint</div>
+                    <div class="text-[11px] text-muted mt-0.5">App, Cloud, Endpoint, AD &amp; Red Team</div>
+                  </div>
+                  <div class="rounded-xl bg-quantum-soft/65 border border-quantum/25 p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-quantum mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">AI, LLM, Agentic &amp; RAG Pentest</div>
+                    <div class="text-[11px] text-muted mt-0.5">Prompt injection, MCP tools &amp; vector ACLs</div>
+                  </div>
+                  <div class="rounded-xl bg-accent-soft/65 border border-accent/25 p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-accent mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">Exploitability &amp; Sample Report</div>
+                    <div class="text-[11px] text-muted mt-0.5">Choke-point PoC &amp; EPSS/KEV - not CVE dumps</div>
+                  </div>
+                  <div class="rounded-xl bg-warm border border-hairline p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-ink mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">Practice Setup &amp; Trainings</div>
+                    <div class="text-[11px] text-muted mt-0.5">SOC/SSDLC/PKI setup + PQC, EMV &amp; Tools</div>
+                  </div>
+                </div>
+              </div>
+              <div class="w-full soft-card rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] sm:text-[10.5px] font-semibold">
+                <span class="text-accent">Exploitability Focus</span>
+                <svg class="w-3.5 h-3.5 text-accent shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                <span class="text-ink">Attack Tree &amp; STRIDE/PASTA</span>
+                <svg class="w-3.5 h-3.5 text-accent shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                <span class="text-quantum">OWASP + CWE Report</span>
+                <svg class="w-3.5 h-3.5 text-quantum shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                <span class="text-ink">Free Retest</span>
+              </div>
+            </div>
+
+            <!-- =========================================================
+                 TAB 05 VISUAL: Digital Transformation (AI-DMS, MarkX OMR & Standard AI Workflows)
+            ========================================================== -->
+            <div id="visual-4" class="visual-panel hidden w-full flex-col items-center justify-center gap-3.5 transition-opacity duration-300 opacity-0">
+              <div class="w-full soft-card-quantum rounded-2xl p-4 sm:p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <span class="font-mono text-[10px] uppercase tracking-[0.12em] font-semibold text-quantum">Digital Transformation &amp; Enterprise AI</span>
+                  <a href="ai-workflow-services.html" class="font-mono text-[10.5px] font-semibold text-accent hover:underline">AI Workflow Page</a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <div class="rounded-xl bg-white border border-quantum/25 p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-quantum mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">AI-Powered DMS</div>
+                    <div class="text-[11px] text-muted mt-0.5">High Courts, medical, libraries &amp; ministries</div>
+                  </div>
+                  <div class="rounded-xl bg-white border border-hairline p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-accent mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">MarkX OMR Platform</div>
+                    <div class="text-[11px] text-muted mt-0.5">Offline CV scanning, 4-script OCR &amp; NCC certs</div>
+                  </div>
+                  <div class="rounded-xl bg-white border border-hairline p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-accent mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">Standard AI Workflows</div>
+                    <div class="text-[11px] text-muted mt-0.5">Turnkey automation from dev to delivery</div>
+                  </div>
+                  <div class="rounded-xl bg-white border border-quantum/25 p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-quantum mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">Sovereign Private RAG</div>
+                    <div class="text-[11px] text-muted mt-0.5">On-premises &amp; RBAC permission-enforced</div>
+                  </div>
+                </div>
+              </div>
+              <div class="w-full soft-card rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] sm:text-[10.5px] font-semibold">
+                <span class="text-quantum">Digitize Archives</span>
+                <svg class="w-3.5 h-3.5 text-quantum shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                <span class="text-ink">Evaluate at Scale</span>
+                <svg class="w-3.5 h-3.5 text-accent shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                <span class="text-accent">Automate Dev-to-Delivery</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Original Full-Width 5-Tab Bar Layout with Live Auto-Transition Progress -->
+      <div class="relative z-10 w-full border-t border-hairline bg-white/85 backdrop-blur-md">
+        <div role="tablist" aria-label="Banner story tabs" class="max-w-[1360px] mx-auto flex overflow-x-auto snap-x lg:grid lg:grid-cols-5 divide-x divide-hairline border-x border-hairline">
+          <button type="button" role="tab" aria-selected="true" id="tab-0" onclick="selectHomeTabManual(0)" onkeydown="handleTabKey(event, 0)" class="tab-btn min-w-[225px] lg:min-w-0 snap-start relative text-left px-4 sm:px-5 py-4 bg-white transition-colors">
+            <div class="font-mono text-[10px] tracking-[0.11em] uppercase text-accent font-semibold mb-1">01 &nbsp;MISSION</div>
+            <div class="text-[13px] font-semibold text-ink leading-snug">Know Before You're <span class="line-through text-accent">Known</span>.</div>
+            <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-hairline/40 overflow-hidden"><div id="prog-0" class="h-full bg-accent transition-all duration-75" style="width:0%"></div></div>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" id="tab-1" onclick="selectHomeTabManual(1)" onkeydown="handleTabKey(event, 1)" class="tab-btn min-w-[225px] lg:min-w-0 snap-start relative text-left px-4 sm:px-5 py-4 bg-transparent hover:bg-white/60 transition-colors">
+            <div class="font-mono text-[10px] tracking-[0.11em] uppercase text-muted font-semibold mb-1">02 &nbsp;CERTAXIS &amp; PQC <span class="ml-1 px-1.5 py-0.5 rounded bg-accent-soft text-accent text-[8.5px]">LIVE</span></div>
+            <div class="text-[13px] font-semibold text-ink leading-snug">Standalone PKI lifecycle &amp; quantum migration.</div>
+            <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-hairline/40 overflow-hidden"><div id="prog-1" class="h-full bg-accent transition-all duration-75" style="width:0%"></div></div>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" id="tab-2" onclick="selectHomeTabManual(2)" onkeydown="handleTabKey(event, 2)" class="tab-btn min-w-[225px] lg:min-w-0 snap-start relative text-left px-4 sm:px-5 py-4 bg-transparent hover:bg-white/60 transition-colors">
+            <div class="font-mono text-[10px] tracking-[0.11em] uppercase text-muted font-semibold mb-1">03 &nbsp;XYBERSEC <span class="ml-1 px-1.5 py-0.5 rounded bg-accent-soft text-accent text-[8.5px]">LAUNCHING SOON</span></div>
+            <div class="text-[13px] font-semibold text-ink leading-snug">Standalone unified SOC &amp; local AI triage.</div>
+            <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-hairline/40 overflow-hidden"><div id="prog-2" class="h-full bg-accent transition-all duration-75" style="width:0%"></div></div>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" id="tab-3" onclick="selectHomeTabManual(3)" onkeydown="handleTabKey(event, 3)" class="tab-btn min-w-[225px] lg:min-w-0 snap-start relative text-left px-4 sm:px-5 py-4 bg-transparent hover:bg-white/60 transition-colors">
+            <div class="font-mono text-[10px] tracking-[0.11em] uppercase text-muted font-semibold mb-1">04 &nbsp;SECURITY SERVICES</div>
+            <div class="text-[13px] font-semibold text-ink leading-snug">Exploitability-led pentest, AI/RAG &amp; sample reports.</div>
+            <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-hairline/40 overflow-hidden"><div id="prog-3" class="h-full bg-accent transition-all duration-75" style="width:0%"></div></div>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" id="tab-4" onclick="selectHomeTabManual(4)" onkeydown="handleTabKey(event, 4)" class="tab-btn min-w-[225px] lg:min-w-0 snap-start relative text-left px-4 sm:px-5 py-4 bg-transparent hover:bg-white/60 transition-colors">
+            <div class="font-mono text-[10px] tracking-[0.11em] uppercase text-muted font-semibold mb-1">05 &nbsp;DIGITAL TRANSFORMATION</div>
+            <div class="text-[13px] font-semibold text-ink leading-snug">AI-DMS, MarkX OMR &amp; AI dev-to-delivery.</div>
+            <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-hairline/40 overflow-hidden"><div id="prog-4" class="h-full bg-accent transition-all duration-75" style="width:0%"></div></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         2A. FOUR EVERYDAY SECURITY GAPS -> DIRECT SOLUTION DRIVER
+    ====================================================================== -->
+    <section id="security-gaps" class="py-12 sm:py-16 border-t border-b border-hairline bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="max-w-[780px] mb-8">
+          <h2 class="font-serif text-[28px] sm:text-[38px] leading-[1.1] text-ink">
+            Four security gaps <em class="text-accent italic font-normal">we encounter most often.</em>
+          </h2>
+          <p class="text-[15px] text-muted mt-2 leading-relaxed">
+            None of these are unusual. They are the everyday weaknesses attackers exploit - and each one can be remediated.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Gap 01: Endpoints -->
+          <article class="bg-surface border border-hairline hover:border-accent rounded-2xl p-5 shadow-sm flex flex-col justify-between transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-2 pb-3 mb-3 border-b border-hairline">
+                <span class="px-2 py-0.5 rounded bg-accent-soft text-accent font-mono text-[10.5px] font-bold">01</span>
+                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-[0.08em] text-muted">Endpoints</span>
+              </div>
+              <h3 class="font-serif text-[20px] leading-snug text-ink mb-2">
+                Users with unrestricted administrator rights.
+              </h3>
+              <div class="rounded-lg bg-warm border border-hairline px-3 py-2 mb-3 font-mono text-[10px]">
+                <span class="text-muted line-through block">Malicious link -&gt; Full device takeover</span>
+                <span class="text-accent font-semibold block mt-0.5">Strip admin + Precision endpoint block</span>
+              </div>
+              <p class="text-[13px] text-muted leading-relaxed">
+                When a user with local administrator rights opens a malicious link, the attacker gains full control of the device. We remove unnecessary privileges and deploy endpoint protection that blocks malware with surgical precision.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-hairline">
+              <a href="./xybersec.html#endpoint-precision" class="inline-flex items-center gap-1.5 font-mono text-[11.5px] font-semibold text-accent hover:underline">
+                <span>Cybersecurity</span>
+                <span>-&gt;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Gap 02: Monitoring -->
+          <article class="bg-surface border border-hairline hover:border-accent rounded-2xl p-5 shadow-sm flex flex-col justify-between transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-2 pb-3 mb-3 border-b border-hairline">
+                <span class="px-2 py-0.5 rounded bg-accent-soft text-accent font-mono text-[10.5px] font-bold">02</span>
+                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-[0.08em] text-muted">Monitoring</span>
+              </div>
+              <h3 class="font-serif text-[20px] leading-snug text-ink mb-2">
+                No after-hours monitoring.
+              </h3>
+              <div class="rounded-lg bg-warm border border-hairline px-3 py-2 mb-3 font-mono text-[10px]">
+                <span class="text-muted line-through block">Alerts buried in unmonitored inbox</span>
+                <span class="text-accent font-semibold block mt-0.5">24x7 watch + Engineer escalation</span>
+              </div>
+              <p class="text-[13px] text-muted leading-relaxed">
+                Security alerts sent to an unmonitored inbox provide no protection. Our sovereign SOC platform and specialists monitor your systems around the clock and escalate to an engineer when a genuine incident occurs.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-hairline">
+              <a href="./xybersec.html#console" class="inline-flex items-center gap-1.5 font-mono text-[11.5px] font-semibold text-accent hover:underline">
+                <span>Monitoring &amp; SOC</span>
+                <span>-&gt;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Gap 03: Testing -->
+          <article class="bg-surface border border-hairline hover:border-accent rounded-2xl p-5 shadow-sm flex flex-col justify-between transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-2 pb-3 mb-3 border-b border-hairline">
+                <span class="px-2 py-0.5 rounded bg-accent-soft text-accent font-mono text-[10.5px] font-bold">03</span>
+                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-[0.08em] text-muted">Testing</span>
+              </div>
+              <h3 class="font-serif text-[20px] leading-snug text-ink mb-2">
+                Defenses that have never been tested.
+              </h3>
+              <div class="rounded-lg bg-warm border border-hairline px-3 py-2 mb-3 font-mono text-[10px]">
+                <span class="text-muted line-through block">Scanner lists miss chained minor flaws</span>
+                <span class="text-accent font-semibold block mt-0.5">Simulated attack + Verified retest</span>
+              </div>
+              <p class="text-[13px] text-muted leading-relaxed">
+                Automated scans generate long lists but miss how minor issues combine. We simulate a real attack, document the exact path we took, and retest after remediation.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-hairline">
+              <a href="./pentesting-security-assessment.html" class="inline-flex items-center gap-1.5 font-mono text-[11.5px] font-semibold text-accent hover:underline">
+                <span>Penetration testing</span>
+                <span>-&gt;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Gap 04: Cryptography -->
+          <article class="bg-surface border border-hairline hover:border-quantum rounded-2xl p-5 shadow-sm flex flex-col justify-between transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-2 pb-3 mb-3 border-b border-hairline">
+                <span class="px-2 py-0.5 rounded bg-quantum-soft text-quantum font-mono text-[10.5px] font-bold">04</span>
+                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-[0.08em] text-quantum">Cryptography</span>
+              </div>
+              <h3 class="font-serif text-[20px] leading-snug text-ink mb-2">
+                Encryption with a limited lifespan.
+              </h3>
+              <div class="rounded-lg bg-quantum-soft/65 border border-quantum/25 px-3 py-2 mb-3 font-mono text-[10px]">
+                <span class="text-muted line-through block">Stolen RSA/ECC data decrypted later</span>
+                <span class="text-quantum font-semibold block mt-0.5">CBOM inventory + PQC replacement</span>
+              </div>
+              <p class="text-[13px] text-muted leading-relaxed">
+                Data stolen today may be decrypted by future quantum computers. We identify every system where you rely on vulnerable cryptography and automate its post-quantum replacement.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-hairline">
+              <a href="./pqc-migration-services.html" class="inline-flex items-center gap-1.5 font-mono text-[11.5px] font-semibold text-quantum hover:underline">
+                <span>Post-quantum readiness</span>
+                <span>-&gt;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         2B. VISUAL ECOSYSTEM AT A GLANCE (DIGEST ALL OFFERINGS IN 10 SECONDS)
+    ====================================================================== -->
+    <section class="py-12 sm:py-16 border-b border-hairline bg-panel/45">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <h2 class="font-serif text-[28px] sm:text-[36px] leading-[1.1] text-ink">
+              What SerenyaX delivers - <em class="text-accent italic font-normal">mapped at a glance.</em>
+            </h2>
+            <p class="text-[14.5px] text-muted mt-1.5">Four sovereign software platforms paired with four specialist engineering practices.</p>
+          </div>
+          <a href="./about.html" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[13.5px] font-medium rounded-md px-4 py-2.5 transition-colors self-start sm:self-auto shrink-0">
+            About SerenyaX
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Left: 4 Indigenous Software Platforms -->
+          <div class="bg-surface border border-hairline rounded-2xl p-5 sm:p-6 shadow-sm">
+            <div class="flex items-center justify-between pb-3.5 mb-4 border-b border-hairline">
+              <span class="font-serif text-[20px] text-ink font-medium">Software Platforms</span>
+              <span class="font-mono text-[10.5px] text-muted">On-Prem | Air-Gap | Cloud</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <a href="#product-certaxis" class="flow-node-btn group rounded-xl bg-warm border border-hairline hover:border-accent p-4 block">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-serif text-[17.5px] font-medium text-ink group-hover:text-accent">CertAxis CLM</span>
+                  <span class="px-2 py-0.5 rounded-full bg-accent-soft text-accent font-mono text-[9px] font-semibold">LIVE</span>
+                </div>
+                <div class="font-mono text-[10.5px] text-accent font-semibold">Discover -&gt; 47d ACME -&gt; PQC</div>
+              </a>
+
+              <a href="#product-xybersec" class="flow-node-btn group rounded-xl bg-warm border border-hairline hover:border-accent p-4 block">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-serif text-[17.5px] font-medium text-ink group-hover:text-accent">XyberSec SOC</span>
+                  <span class="px-2 py-0.5 rounded-full bg-panel text-accent border border-accent/25 font-mono text-[9px] font-semibold">SOON</span>
+                </div>
+                <div class="font-mono text-[10.5px] text-muted font-semibold">SIEM + XDR + DLP + Local AI</div>
+              </a>
+
+              <a href="#digital-transformation" class="flow-node-btn group rounded-xl bg-warm border border-hairline hover:border-accent p-4 block">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-serif text-[17.5px] font-medium text-ink group-hover:text-accent">AI-Powered DMS</span>
+                </div>
+                <div class="font-mono text-[10.5px] text-muted font-semibold">Scan -&gt; Indic OCR -&gt; AI Vault</div>
+              </a>
+
+              <a href="#product-markx" class="flow-node-btn group rounded-xl bg-warm border border-hairline hover:border-accent p-4 block">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-serif text-[17.5px] font-medium text-ink group-hover:text-accent">MarkX OMR</span>
+                </div>
+                <div class="font-mono text-[10.5px] text-muted font-semibold">A4 Design -&gt; Vision -&gt; Certify</div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: 4 Specialist Engineering Practices -->
+          <div class="bg-surface border border-hairline rounded-2xl p-5 sm:p-6 shadow-sm">
+            <div class="flex items-center justify-between pb-3.5 mb-4 border-b border-hairline">
+              <span class="font-serif text-[20px] text-ink font-medium">Engineering &amp; Advisory Practices</span>
+              <a href="./services.html" class="font-mono text-[11px] font-semibold text-accent hover:underline">All Services -&gt;</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <a href="./pentesting-security-assessment.html" class="flow-node-btn group rounded-xl bg-warm border border-hairline hover:border-accent p-4 block">
+                <div class="font-serif text-[17.5px] font-medium text-ink group-hover:text-accent mb-1.5">Pentest &amp; Assessment</div>
+                <div class="font-mono text-[10.5px] text-accent font-semibold">PASTA -&gt; Attack Tree -&gt; Fix</div>
+              </a>
+
+              <a href="./pqc-migration-services.html" class="flow-node-btn group rounded-xl bg-warm border border-hairline hover:border-accent p-4 block">
+                <div class="font-serif text-[17.5px] font-medium text-ink group-hover:text-accent mb-1.5">PQC Migration</div>
+                <div class="font-mono text-[10.5px] text-quantum font-semibold">CBOM -&gt; Lab CA -&gt; Cutover</div>
+              </a>
+
+              <a href="./ai-workflow-services.html" class="flow-node-btn group rounded-xl bg-warm border border-hairline hover:border-accent p-4 block">
+                <div class="font-serif text-[17.5px] font-medium text-ink group-hover:text-accent mb-1.5">AI Workflows</div>
+                <div class="font-mono text-[10.5px] text-muted font-semibold">AI SDLC -&gt; ACL-RAG -&gt; Agents</div>
+              </a>
+
+              <a href="./training-and-consultancy.html" class="flow-node-btn group rounded-xl bg-warm border border-hairline hover:border-accent p-4 block">
+                <div class="font-serif text-[17.5px] font-medium text-ink group-hover:text-accent mb-1.5">Training &amp; Consultancy</div>
+                <div class="font-mono text-[10.5px] text-muted font-semibold">Practice Setup + Cyber Labs</div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. CERTAXIS CLM + PQC: ILLUSTRATIVE 4-STAGE ARCHITECTURE FLOW
+    ====================================================================== -->
+    <section id="product-certaxis" class="py-14 sm:py-18 border-b border-hairline bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-7">
+          <div>
+            <div class="inline-flex items-center gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-accent-soft border border-accent/25 font-mono text-[10px] font-semibold text-accent">Live Standalone Platform</span>
+            </div>
+            <h2 class="font-serif text-[28px] sm:text-[38px] leading-[1.1] text-ink">
+              CertAxis CLM - <em class="text-accent italic font-normal">Automated PKI &amp; Post-Quantum Flow.</em>
+            </h2>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="./certaxis-clm.html" class="bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-2.5 shadow-sm transition-colors">
+              Explore CertAxis CLM
+            </a>
+            <a href="./pqc-migration-services.html" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[13.5px] font-medium rounded-md px-4 py-2.5 transition-colors">
+              PQC Migration Services
+            </a>
+          </div>
+        </div>
+
+        <!-- Visual 4-Stage Animated Architecture Flow (Mobile Vertical + Desktop SVG) -->
+        <div class="bg-surface border border-hairline rounded-2xl p-4 sm:p-6 shadow-sm">
+          <!-- Mobile Vertical Tap-to-Inspect Flow (< lg) -->
+          <div class="lg:hidden space-y-2">
+            <button type="button" onclick="selectCaFlow(0)" class="ca-mob-card w-full text-left rounded-xl p-3.5 border-2 border-accent bg-accent-soft transition-colors">
+              <div class="flex items-center justify-between"><span class="font-mono text-[10px] font-bold text-accent">01 | AGENTLESS DISCOVERY</span><span class="font-mono text-[10px] text-accent">Zero shadow certs</span></div>
+              <div class="font-serif text-[17.5px] text-ink mt-0.5">Scan Every Estate</div>
+              <div class="text-[12px] text-muted">Subnets, TLS/SNI, AD CS, AWS/Azure/GCP, K8s &amp; SSH</div>
+            </button>
+            <div class="flex justify-center" aria-hidden="true"><svg width="22" height="20" viewBox="0 0 22 20"><line x1="11" y1="1" x2="11" y2="14" stroke="#C85A32" stroke-width="2" class="flow-dash"/><path d="M 6 12 L 11 19 L 16 12 Z" fill="#C85A32"/></svg></div>
+
+            <button type="button" onclick="selectCaFlow(1)" class="ca-mob-card w-full text-left rounded-xl p-3.5 border border-hairline bg-warm transition-colors">
+              <div class="flex items-center justify-between"><span class="font-mono text-[10px] font-bold text-muted">02 | CBOM &amp; GUARDRAILS</span><span class="font-mono text-[10px] text-muted">30/14/7/1d SLA</span></div>
+              <div class="font-serif text-[17.5px] text-ink mt-0.5">Live CycloneDX CBOM</div>
+              <div class="text-[12px] text-muted">Owner CMDB tags, HNDL risk &amp; weak-cipher blocks</div>
+            </button>
+            <div class="flex justify-center" aria-hidden="true"><svg width="22" height="20" viewBox="0 0 22 20"><line x1="11" y1="1" x2="11" y2="14" stroke="#C85A32" stroke-width="2" class="flow-dash"/><path d="M 6 12 L 11 19 L 16 12 Z" fill="#C85A32"/></svg></div>
+
+            <button type="button" onclick="selectCaFlow(2)" class="ca-mob-card w-full text-left rounded-xl p-3.5 border border-hairline bg-warm transition-colors">
+              <div class="flex items-center justify-between"><span class="font-mono text-[10px] font-bold text-muted">03 | CA &amp; HSM ENGINE</span><span class="font-mono text-[10px] text-muted">ACME | SCEP | EST</span></div>
+              <div class="font-serif text-[17.5px] text-ink mt-0.5">Sign &amp; Enroll</div>
+              <div class="text-[12px] text-muted">Internal Root/Sub-CA, Public CAs &amp; PKCS#11 HSM</div>
+            </button>
+            <div class="flex justify-center" aria-hidden="true"><svg width="22" height="20" viewBox="0 0 22 20"><line x1="11" y1="1" x2="11" y2="14" stroke="#1D4E3E" stroke-width="2" class="flow-dash"/><path d="M 6 12 L 11 19 L 16 12 Z" fill="#1D4E3E"/></svg></div>
+
+            <button type="button" onclick="selectCaFlow(3)" class="ca-mob-card w-full text-left rounded-xl p-3.5 border border-quantum/40 bg-quantum-soft transition-colors">
+              <div class="flex items-center justify-between"><span class="font-mono text-[10px] font-bold text-quantum">04 | 47D PUSH &amp; PQC</span><span class="font-mono text-[10px] text-quantum">Safe rollback</span></div>
+              <div class="font-serif text-[17.5px] text-ink mt-0.5">Auto-Renew &amp; Migrate</div>
+              <div class="text-[12px] text-muted">500-host batch push across F5, NGINX, IIS, K8s + PQC</div>
+            </button>
+          </div>
+
+          <!-- Desktop Horizontal SVG Flow (lg+) -->
+          <div class="hidden lg:block">
+            <svg viewBox="0 0 1160 205" class="w-full h-auto block select-none" role="img" aria-label="CertAxis CLM 4-stage discovery to PQC flow">
+              <defs>
+                <marker id="caArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#C85A32" />
+                </marker>
+                <marker id="pqArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4E3E" />
+                </marker>
+              </defs>
+
+              <!-- Animated Flow Connectors -->
+              <line x1="258" y1="102" x2="306" y2="102" stroke="#C85A32" stroke-width="2.2" class="flow-dash" marker-end="url(#caArr)" />
+              <line x1="552" y1="102" x2="600" y2="102" stroke="#C85A32" stroke-width="2.2" class="flow-dash" marker-end="url(#caArr)" />
+              <line x1="846" y1="102" x2="894" y2="102" stroke="#1D4E3E" stroke-width="2.4" class="flow-dash" marker-end="url(#pqArr)" />
+
+              <!-- Stage 1 -->
+              <g onclick="selectCaFlow(0)" class="cursor-pointer">
+                <rect id="ca-box-0" x="14" y="22" width="242" height="160" rx="16" fill="#FDF3EF" stroke="#C85A32" stroke-width="2" />
+                <circle cx="44" cy="52" r="14" fill="#C85A32" />
+                <text x="44" y="56" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">01</text>
+                <text x="68" y="56" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#C85A32">AGENTLESS DISCOVERY</text>
+                <text x="30" y="90" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="600" fill="#1C1917">Scan Every Estate</text>
+                <text x="30" y="116" font-family="Inter, sans-serif" font-size="12" fill="#57534E">Subnets, TLS/SNI, AD CS,</text>
+                <text x="30" y="134" font-family="Inter, sans-serif" font-size="12" fill="#57534E">AWS/Azure/GCP, K8s &amp; SSH</text>
+                <text x="30" y="162" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#C85A32">Zero shadow certificates</text>
+              </g>
+
+              <!-- Stage 2 -->
+              <g onclick="selectCaFlow(1)" class="cursor-pointer">
+                <rect id="ca-box-1" x="308" y="22" width="242" height="160" rx="16" fill="#FAF7F2" stroke="#E6DFD5" stroke-width="1.6" />
+                <circle cx="338" cy="52" r="14" fill="#1C1917" />
+                <text x="338" y="56" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">02</text>
+                <text x="362" y="56" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#57534E">CBOM &amp; GUARDRAILS</text>
+                <text x="324" y="90" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="600" fill="#1C1917">Live CycloneDX CBOM</text>
+                <text x="324" y="116" font-family="Inter, sans-serif" font-size="12" fill="#57534E">Owner CMDB tags, HNDL risk</text>
+                <text x="324" y="134" font-family="Inter, sans-serif" font-size="12" fill="#57534E">&amp; weak-cipher policy blocks</text>
+                <text x="324" y="162" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#57534E">30 / 14 / 7 / 1d SLA alerts</text>
+              </g>
+
+              <!-- Stage 3 -->
+              <g onclick="selectCaFlow(2)" class="cursor-pointer">
+                <rect id="ca-box-2" x="602" y="22" width="242" height="160" rx="16" fill="#FAF7F2" stroke="#E6DFD5" stroke-width="1.6" />
+                <circle cx="632" cy="52" r="14" fill="#1C1917" />
+                <text x="632" y="56" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">03</text>
+                <text x="656" y="56" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#57534E">CA &amp; HSM ENGINE</text>
+                <text x="618" y="90" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="600" fill="#1C1917">Sign &amp; Enroll</text>
+                <text x="618" y="116" font-family="Inter, sans-serif" font-size="12" fill="#57534E">Internal Root/Sub-CA, Public</text>
+                <text x="618" y="134" font-family="Inter, sans-serif" font-size="12" fill="#57534E">CAs, PKCS#11 HSM &amp; ACME v2</text>
+                <text x="618" y="162" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#57534E">ACME | SCEP | EST | CMPv2</text>
+              </g>
+
+              <!-- Stage 4 -->
+              <g onclick="selectCaFlow(3)" class="cursor-pointer">
+                <rect id="ca-box-3" x="896" y="22" width="250" height="160" rx="16" fill="#EEF5F1" stroke="#1D4E3E" stroke-width="1.8" />
+                <circle cx="926" cy="52" r="14" fill="#1D4E3E" />
+                <text x="926" y="56" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">04</text>
+                <text x="950" y="56" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#1D4E3E">47D PUSH &amp; PQC</text>
+                <text x="912" y="90" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="600" fill="#1C1917">Auto-Renew &amp; Migrate</text>
+                <text x="912" y="116" font-family="Inter, sans-serif" font-size="12" fill="#57534E">500-host batch push across F5,</text>
+                <text x="912" y="134" font-family="Inter, sans-serif" font-size="12" fill="#57534E">NGINX, IIS, K8s + Hybrid PQC</text>
+                <text x="912" y="162" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4E3E">Instant rollback protection</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Single-Line Interactive Stage Highlight Strip -->
+          <div class="mt-4 pt-3.5 border-t border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[13.5px]">
+            <div id="ca-flow-caption" class="text-ink">
+              <strong class="text-accent font-mono text-[12px]">STAGE 01:</strong> Continuously discovers certificates &amp; keys across network subnets, cloud vaults, AD CS, and Kubernetes with owner mapping.
+            </div>
+            <a href="./certaxis-clm.html#architecture-diagram" class="font-mono text-[11.5px] font-semibold text-accent hover:underline shrink-0">Full Architecture Diagram -&gt;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. XYBERSEC: VISUAL HUB-AND-SPOKE SOVEREIGN SOC DIAGRAM (DARK CONSOLE)
+    ====================================================================== -->
+    <section id="product-xybersec" class="bg-console text-warm py-14 sm:py-18 border-b border-console-border">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-7">
+          <div>
+            <div class="inline-flex items-center gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-accent text-white font-mono text-[10px] font-semibold">Launching Soon</span>
+            </div>
+            <h2 class="font-serif text-[28px] sm:text-[38px] text-warm leading-[1.1]">
+              XyberSec - <em class="text-[#F4A381] italic font-normal">9-Module Sovereign SOC Inside Your Walls.</em>
+            </h2>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="./xybersec.html" class="bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-2.5 transition-colors">
+              Explore XyberSec
+            </a>
+            <button type="button" onclick="openPortalModal('waitlist')" class="bg-transparent hover:bg-white/10 border border-white/35 text-warm text-[13.5px] font-medium rounded-md px-4 py-2.5 transition-colors">
+              Join Pilot Waitlist
+            </button>
+          </div>
+        </div>
+
+        <!-- Hub-and-Spoke Visual Flow Diagram (Mobile Stacked Flow + Desktop SVG) -->
+        <div class="bg-console-card border border-console-border rounded-2xl p-5 sm:p-6 shadow-xl">
+          <!-- Mobile Stacked Sovereign SOC Flow (< lg) -->
+          <div class="lg:hidden space-y-2">
+            <div class="rounded-xl bg-console border border-console-border p-3.5">
+              <div class="font-mono text-[10px] text-[#F4A381] font-bold mb-1.5">01 | TELEMETRY INGEST</div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[12px]">
+                <div class="rounded-lg bg-console-card border border-console-border px-3 py-2 text-[#FAF7F2]">Endpoints, USB &amp; Hindi/EN OCR</div>
+                <div class="rounded-lg bg-console-card border border-console-border px-3 py-2 text-[#FAF7F2]">East-West NetFlow, Zeek &amp; NDR</div>
+                <div class="rounded-lg bg-console-card border border-console-border px-3 py-2 text-[#FAF7F2]">Cloud, SSO &amp; Scanner CVEs</div>
+              </div>
+            </div>
+            <div class="flex justify-center" aria-hidden="true"><svg width="22" height="20" viewBox="0 0 22 20"><line x1="11" y1="1" x2="11" y2="14" stroke="#F4A381" stroke-width="2" class="flow-dash"/><path d="M 6 12 L 11 19 L 16 12 Z" fill="#F4A381"/></svg></div>
+
+            <div class="rounded-xl bg-[#2B241E] border-2 border-accent p-4">
+              <div class="flex items-center gap-2.5 mb-2.5">
+                <span class="w-7 h-7 rounded-full bg-white flex items-center justify-center shrink-0"><img src="./serenyax-x-mark.png" alt="" aria-hidden="true" width="16" height="16" /></span>
+                <div>
+                  <div class="font-serif text-[17.5px] text-warm leading-tight">XyberSec On-Prem Core</div>
+                  <div class="font-mono text-[9.5px] text-[#F4A381]">ONE DATA MODEL | PII-REDACTED LOCAL AI</div>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2 font-mono text-[10.5px]">
+                <div class="rounded bg-console border border-console-border px-2.5 py-2 text-center text-[#E6DFD5]">SIEM + Sigma + UEBA</div>
+                <div class="rounded bg-console border border-console-border px-2.5 py-2 text-center text-[#E6DFD5]">XDR + NDR + DLP</div>
+                <div class="rounded bg-console border border-console-border px-2.5 py-2 text-center text-[#E6DFD5]">EPSS + KEV Exposure</div>
+                <div class="rounded bg-accent px-2.5 py-2 text-center font-bold text-white">Local AI Copilot</div>
+              </div>
+            </div>
+            <div class="flex items-center justify-center gap-2" aria-hidden="true">
+              <span class="px-2 py-0.5 rounded bg-[#1D4E3E] font-mono text-[9.5px] font-bold text-[#95D5B2]">HUMAN GATE</span>
+              <svg width="22" height="20" viewBox="0 0 22 20"><line x1="11" y1="1" x2="11" y2="14" stroke="#95D5B2" stroke-width="2" class="flow-dash"/><path d="M 6 12 L 11 19 L 16 12 Z" fill="#95D5B2"/></svg>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <div class="rounded-xl bg-console border border-[#95D5B2]/60 p-3.5">
+                <div class="font-serif text-[16px] text-warm">SOAR Containment</div>
+                <div class="text-[12px] text-[#D6CEC5] mt-0.5">4h auto-revert host isolation, firewall blocks &amp; ITSM sync</div>
+              </div>
+              <div class="rounded-xl bg-console border border-console-border p-3.5">
+                <div class="font-serif text-[16px] text-warm">Signed Audit &amp; DPDP 72h</div>
+                <div class="text-[12px] text-[#D6CEC5] mt-0.5">Hash-chained logs &amp; automated 72-hour regulator draft</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Desktop Horizontal SVG Flow (lg+) -->
+          <div class="hidden lg:block">
+            <svg viewBox="0 0 1160 220" class="w-full h-auto block select-none" role="img" aria-label="XyberSec telemetry ingest to sovereign core to human-gated SOAR response">
+              <defs>
+                <marker id="socArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#F4A381" />
+                </marker>
+                <marker id="gateArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#95D5B2" />
+                </marker>
+              </defs>
+
+              <!-- Left Telemetry Sources -->
+              <rect x="16" y="18" width="245" height="52" rx="10" fill="#181512" stroke="#342E28" stroke-width="1.4" />
+              <text x="34" y="40" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#FAF7F2">Endpoints, USB &amp; OCR</text>
+              <text x="34" y="57" font-family="JetBrains Mono, monospace" font-size="10" fill="#A8A096">Agents, Hindi/EN DLP &amp; EDR</text>
+
+              <rect x="16" y="84" width="245" height="52" rx="10" fill="#181512" stroke="#342E28" stroke-width="1.4" />
+              <text x="34" y="106" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#FAF7F2">East-West Network Flows</text>
+              <text x="34" y="123" font-family="JetBrains Mono, monospace" font-size="10" fill="#A8A096">NetFlow, Zeek &amp; Suricata NDR</text>
+
+              <rect x="16" y="150" width="245" height="52" rx="10" fill="#181512" stroke="#342E28" stroke-width="1.4" />
+              <text x="34" y="172" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#FAF7F2">Cloud, Identity &amp; Scanners</text>
+              <text x="34" y="189" font-family="JetBrains Mono, monospace" font-size="10" fill="#A8A096">AWS/Azure/GCP, SSO &amp; CVEs</text>
+
+              <!-- Animated Streams Into XyberSec Core -->
+              <path d="M 262 44 C 325 44, 330 92, 378 96" fill="none" stroke="#F4A381" stroke-width="1.8" class="flow-dash" marker-end="url(#socArr)" />
+              <line x1="262" y1="110" x2="378" y2="110" stroke="#F4A381" stroke-width="1.8" class="flow-dash" marker-end="url(#socArr)" />
+              <path d="M 262 176 C 325 176, 330 128, 378 124" fill="none" stroke="#F4A381" stroke-width="1.8" class="flow-dash" marker-end="url(#socArr)" />
+
+              <!-- Center Sovereign XyberSec Core -->
+              <rect x="384" y="20" width="390" height="180" rx="18" fill="#2B241E" stroke="#C85A32" stroke-width="2" />
+              <circle cx="426" cy="60" r="22" fill="#FFFFFF" stroke="#C85A32" stroke-width="1.5" />
+              <image href="./serenyax-x-mark.png" x="413" y="47" width="26" height="26" />
+              <text x="460" y="56" font-family="Fraunces, Georgia, serif" font-size="20" font-weight="600" fill="#FAF7F2">XyberSec On-Prem Core</text>
+              <text x="460" y="75" font-family="JetBrains Mono, monospace" font-size="10" fill="#F4A381">ONE DATA MODEL | PII-REDACTED LOCAL AI</text>
+
+              <rect x="406" y="96" width="166" height="38" rx="8" fill="#181512" stroke="#342E28" />
+              <text x="489" y="119" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#E6DFD5">SIEM + Sigma + UEBA</text>
+
+              <rect x="586" y="96" width="166" height="38" rx="8" fill="#181512" stroke="#342E28" />
+              <text x="669" y="119" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#E6DFD5">XDR + NDR + DLP</text>
+
+              <rect x="406" y="144" width="166" height="38" rx="8" fill="#181512" stroke="#342E28" />
+              <text x="489" y="167" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#E6DFD5">EPSS + KEV Exposure</text>
+
+              <rect x="586" y="144" width="166" height="38" rx="8" fill="#C85A32" />
+              <text x="669" y="167" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">Local AI Copilot</text>
+
+              <!-- Approval Gate Arrow -> Right Action -->
+              <line x1="776" y1="110" x2="886" y2="110" stroke="#95D5B2" stroke-width="2.2" class="flow-dash" marker-end="url(#gateArr)" />
+              <rect x="792" y="74" width="80" height="22" rx="6" fill="#1D4E3E" />
+              <text x="832" y="89" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#95D5B2">HUMAN GATE</text>
+
+              <!-- Right Governed Response -->
+              <rect x="892" y="28" width="252" height="74" rx="12" fill="#181512" stroke="#95D5B2" stroke-width="1.5" />
+              <text x="910" y="54" font-family="Fraunces, Georgia, serif" font-size="16.5" font-weight="600" fill="#FAF7F2">SOAR Containment</text>
+              <text x="910" y="75" font-family="Inter, sans-serif" font-size="11.5" fill="#D6CEC5">4h auto-revert host isolation,</text>
+              <text x="910" y="91" font-family="Inter, sans-serif" font-size="11.5" fill="#D6CEC5">firewall blocks &amp; Jira/ServiceNow</text>
+
+              <rect x="892" y="118" width="252" height="74" rx="12" fill="#181512" stroke="#342E28" stroke-width="1.4" />
+              <text x="910" y="144" font-family="Fraunces, Georgia, serif" font-size="16.5" font-weight="600" fill="#FAF7F2">Signed Audit &amp; DPDP 72h</text>
+              <text x="910" y="165" font-family="Inter, sans-serif" font-size="11.5" fill="#D6CEC5">Hash-chained logs &amp; automated</text>
+              <text x="910" y="181" font-family="Inter, sans-serif" font-size="11.5" fill="#D6CEC5">72-hour regulator report draft</text>
+            </svg>
+          </div>
+
+          <!-- Endpoint Telemetry -> Intelligence -> Observability -> Precision Restriction Loop -->
+          <div class="mt-5 pt-4 border-t border-console-border">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="font-mono text-[10.5px] font-bold text-[#F4A381]">ENDPOINT-DRIVEN PRECISION CONTROL LOOP</span>
+              <a href="./xybersec.html#endpoint-precision" class="font-mono text-[11px] font-semibold text-[#95D5B2] hover:underline">Inspect Endpoint Precision -&gt;</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-[12px] mb-4">
+              <div class="rounded-xl bg-console border border-console-border p-3">
+                <div class="font-mono text-[9.5px] font-bold text-[#F4A381]">01 | ENDPOINT DATA</div>
+                <div class="text-warm font-medium mt-0.5">Admin Tokens &amp; Process Trees</div>
+                <p class="text-[#A8A096] mt-0.5">Captures local admin elevation, CLI/DLLs, USB, OCR &amp; sockets.</p>
+              </div>
+              <div class="rounded-xl bg-console border border-console-border p-3">
+                <div class="font-mono text-[9.5px] font-bold text-[#F4A381]">02 | INTELLIGENCE</div>
+                <div class="text-warm font-medium mt-0.5">UEBA + Threat + Local AI</div>
+                <p class="text-[#A8A096] mt-0.5">Scores peer anomalies, KEV/MISP feeds &amp; PII-redacted context.</p>
+              </div>
+              <div class="rounded-xl bg-console border border-console-border p-3">
+                <div class="font-mono text-[9.5px] font-bold text-[#95D5B2]">03 | OBSERVABILITY</div>
+                <div class="text-warm font-medium mt-0.5">Full Blast-Radius Lineage</div>
+                <p class="text-[#A8A096] mt-0.5">Maps User -&gt; Privilege -&gt; Process -&gt; File -&gt; East-West hop.</p>
+              </div>
+              <div class="rounded-xl bg-[#1D4E3E]/40 border border-[#95D5B2]/45 p-3">
+                <div class="font-mono text-[9.5px] font-bold text-[#95D5B2]">04 | PRECISION CONTROL</div>
+                <div class="text-warm font-medium mt-0.5">Surgical Restriction</div>
+                <p class="text-[#E6DFD5] mt-0.5">Demotes rogue admin, kills single process or gates 4h isolate.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Compact 9-Module Interactive Chip Strip (1-Line Microcopy Only) -->
+          <div class="pt-4 border-t border-console-border">
+            <div class="flex flex-wrap gap-2 mb-3" aria-label="XyberSec modules">
+              <button type="button" onclick="selectXybChip(0)" class="xyb-chip px-3 py-1.5 rounded-full font-mono text-[11px] font-semibold bg-accent text-white">01 SIEM</button>
+              <button type="button" onclick="selectXybChip(1)" class="xyb-chip px-3 py-1.5 rounded-full font-mono text-[11px] bg-console border border-console-border text-[#D6CEC5] hover:border-accent">02 Endpoint DLP</button>
+              <button type="button" onclick="selectXybChip(2)" class="xyb-chip px-3 py-1.5 rounded-full font-mono text-[11px] bg-console border border-console-border text-[#D6CEC5] hover:border-accent">03 UEBA</button>
+              <button type="button" onclick="selectXybChip(3)" class="xyb-chip px-3 py-1.5 rounded-full font-mono text-[11px] bg-console border border-console-border text-[#D6CEC5] hover:border-accent">04 Vuln &amp; KEV</button>
+              <button type="button" onclick="selectXybChip(4)" class="xyb-chip px-3 py-1.5 rounded-full font-mono text-[11px] bg-console border border-console-border text-[#D6CEC5] hover:border-accent">05 XDR / EDR</button>
+              <button type="button" onclick="selectXybChip(5)" class="xyb-chip px-3 py-1.5 rounded-full font-mono text-[11px] bg-console border border-console-border text-[#D6CEC5] hover:border-accent">06 NDR Flows</button>
+              <button type="button" onclick="selectXybChip(6)" class="xyb-chip px-3 py-1.5 rounded-full font-mono text-[11px] bg-console border border-console-border text-[#D6CEC5] hover:border-accent">07 SOAR</button>
+              <button type="button" onclick="selectXybChip(7)" class="xyb-chip px-3 py-1.5 rounded-full font-mono text-[11px] bg-console border border-console-border text-[#D6CEC5] hover:border-accent">08 Local AI</button>
+              <button type="button" onclick="selectXybChip(8)" class="xyb-chip px-3 py-1.5 rounded-full font-mono text-[11px] bg-console border border-console-border text-[#D6CEC5] hover:border-accent">09 Signed Audit</button>
+            </div>
+            <p id="xyb-chip-line" class="text-[13.5px] text-[#E6DFD5]">
+              <strong class="text-[#F4A381] font-mono text-[12px]">01 SIEM:</strong> Correlates Syslog, Zeek, Suricata &amp; cloud logs with Sigma back-testing before rules go live.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. SPECIALIST SERVICES: INTERACTIVE 4-STEP VISUAL PIPELINE SWITCHER
+    ====================================================================== -->
+    <section id="security-services" class="py-14 sm:py-18 border-b border-hairline arch-grid-bg">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-7">
+          <div>
+            <h2 class="font-serif text-[28px] sm:text-[38px] text-ink leading-[1.1]">
+              Four specialist practices - <em class="text-accent italic font-normal">how every engagement flows.</em>
+            </h2>
+            <p class="text-[14.5px] text-muted mt-1.5">Select any practice to view its 4-step delivery flow, then open its dedicated page for full packages and sample reports.</p>
+          </div>
+          <a href="./services.html" class="bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-2.5 shadow-sm transition-colors self-start lg:self-auto shrink-0">
+            Explore All Services
+          </a>
+        </div>
+
+        <!-- 4 Practice Selector Pills -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6" role="tablist" aria-label="Service practice visual flows">
+          <button type="button" onclick="selectSvcFlow(0)" class="svc-flow-tab text-left rounded-xl p-4 border border-accent bg-accent text-white shadow-sm transition-colors">
+            <div class="font-mono text-[10px] font-bold opacity-90">PRACTICE 01</div>
+            <div class="font-serif text-[18px] mt-0.5">Pentest &amp; AI Red-Team</div>
+          </button>
+          <button type="button" onclick="selectSvcFlow(1)" class="svc-flow-tab text-left rounded-xl p-4 border border-hairline bg-surface text-ink hover:border-accent transition-colors">
+            <div class="font-mono text-[10px] font-bold text-accent">PRACTICE 02</div>
+            <div class="font-serif text-[18px] mt-0.5">PQC Migration</div>
+          </button>
+          <button type="button" onclick="selectSvcFlow(2)" class="svc-flow-tab text-left rounded-xl p-4 border border-hairline bg-surface text-ink hover:border-accent transition-colors">
+            <div class="font-mono text-[10px] font-bold text-accent">PRACTICE 03</div>
+            <div class="font-serif text-[18px] mt-0.5">AI Workflow Services</div>
+          </button>
+          <button type="button" onclick="selectSvcFlow(3)" class="svc-flow-tab text-left rounded-xl p-4 border border-hairline bg-surface text-ink hover:border-accent transition-colors">
+            <div class="font-mono text-[10px] font-bold text-accent">PRACTICE 04</div>
+            <div class="font-serif text-[18px] mt-0.5">Training &amp; Consultancy</div>
+          </button>
+        </div>
+
+        <!-- Visual 4-Step Pipeline Canvas -->
+        <div class="bg-surface border border-hairline rounded-2xl p-6 sm:p-7 shadow-sm" aria-live="polite">
+          <div id="svc-flow-steps" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+
+          <div class="mt-6 pt-5 border-t border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div id="svc-flow-chips" class="flex flex-wrap gap-2"></div>
+            <div class="flex flex-wrap gap-3 shrink-0">
+              <a id="svc-flow-secondary" href="./pentesting-security-assessment.html#sample-report" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[13px] font-medium rounded-md px-4 py-2.5 transition-colors">
+                5-Tab Sample Report
+              </a>
+              <a id="svc-flow-cta" href="./pentesting-security-assessment.html" class="bg-accent hover:bg-accent-hover text-white text-[13px] font-medium rounded-md px-5 py-2.5 shadow-sm transition-colors">
+                Open Assessments Page -&gt;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. DIGITAL TRANSFORMATION: SIDE-BY-SIDE VISUAL PIPELINES (AI-DMS & MARKX)
+    ====================================================================== -->
+    <section id="digital-transformation" class="py-14 sm:py-18 border-b border-hairline bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="mb-8">
+          <h2 class="font-serif text-[28px] sm:text-[38px] text-ink leading-[1.1]">
+            Digital transformation platforms - <em class="text-accent italic font-normal">visualized end to end.</em>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Left Pipeline: AI-Powered DMS -->
+          <div class="bg-surface border border-hairline rounded-2xl p-6 sm:p-7 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                <h3 class="font-serif text-[25px] text-ink">AI-Powered DMS</h3>
+                <span class="px-2.5 py-0.5 rounded-full bg-quantum-soft text-quantum font-mono text-[10px] font-semibold">22-Language Sovereign Vault</span>
+              </div>
+
+              <!-- 4-Node Visual Pipeline -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-5">
+                <div class="rounded-xl bg-warm border border-hairline p-3">
+                  <div class="font-mono text-[10px] text-accent font-bold">01 SCAN</div>
+                  <div class="text-[13px] font-semibold text-ink mt-1">Physical Files</div>
+                  <div class="text-[11px] text-muted mt-0.5">300-600 DPI PDF/A</div>
+                </div>
+                <div class="rounded-xl bg-warm border border-hairline p-3">
+                  <div class="font-mono text-[10px] text-accent font-bold">02 EXTRACT</div>
+                  <div class="text-[13px] font-semibold text-ink mt-1">Indic + EN OCR</div>
+                  <div class="text-[11px] text-muted mt-0.5">Auto-tag &amp; de-dup</div>
+                </div>
+                <div class="rounded-xl bg-warm border border-hairline p-3">
+                  <div class="font-mono text-[10px] text-quantum font-bold">03 GOVERN</div>
+                  <div class="text-[13px] font-semibold text-ink mt-1">RBAC &amp; Embargo</div>
+                  <div class="text-[11px] text-muted mt-0.5">DOI / Handle IDs</div>
+                </div>
+                <div class="rounded-xl bg-accent-soft/60 border border-accent/25 p-3">
+                  <div class="font-mono text-[10px] text-accent font-bold">04 RETRIEVE</div>
+                  <div class="text-[13px] font-semibold text-ink mt-1">Cited AI Q&amp;A</div>
+                  <div class="text-[11px] text-muted mt-0.5">Sub-second search</div>
+                </div>
+              </div>
+
+              <!-- Interactive Sector Chips -->
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <button type="button" onclick="selectDmsChip(0)" class="dms-chip px-3 py-1 rounded-full font-mono text-[11px] font-semibold bg-accent text-white">High Courts</button>
+                <button type="button" onclick="selectDmsChip(1)" class="dms-chip px-3 py-1 rounded-full font-mono text-[11px] bg-warm border border-hairline text-ink hover:border-accent">Hospitals</button>
+                <button type="button" onclick="selectDmsChip(2)" class="dms-chip px-3 py-1 rounded-full font-mono text-[11px] bg-warm border border-hairline text-ink hover:border-accent">Digital Libraries</button>
+                <button type="button" onclick="selectDmsChip(3)" class="dms-chip px-3 py-1 rounded-full font-mono text-[11px] bg-warm border border-hairline text-ink hover:border-accent">Ministries &amp; Land</button>
+                <button type="button" onclick="selectDmsChip(4)" class="dms-chip px-3 py-1 rounded-full font-mono text-[11px] bg-warm border border-hairline text-ink hover:border-accent">BFSI Vaults</button>
+              </div>
+              <p id="dms-chip-line" class="text-[13px] text-muted mb-5">
+                <strong class="text-ink">High Courts:</strong> Bilingual case-docket OCR, CNR/statute retrieval &amp; sealed-record bench embargoes.
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-hairline flex flex-wrap gap-3">
+              <a href="./dms.html" class="bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-2.5 transition-colors">
+                Explore AI-Powered DMS
+              </a>
+              <button type="button" onclick="openPortalModal('dms')" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[13.5px] font-medium rounded-md px-4 py-2.5 transition-colors">
+                500-Page Pilot
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Pipeline: MarkX OMR -->
+          <div id="product-markx" class="bg-surface border border-hairline rounded-2xl p-6 sm:p-7 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                <h3 class="font-serif text-[25px] text-ink">MarkX OMR Platform</h3>
+                <span class="px-2.5 py-0.5 rounded-full bg-panel text-ink font-mono text-[10px] font-semibold">Offline Windows Desktop</span>
+              </div>
+
+              <!-- 4-Node Visual Pipeline -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-5">
+                <div class="rounded-xl bg-warm border border-hairline p-3">
+                  <div class="font-mono text-[10px] text-accent font-bold">01 DESIGN</div>
+                  <div class="text-[13px] font-semibold text-ink mt-1">Dual-Sided A4</div>
+                  <div class="text-[11px] text-muted mt-0.5">MCQ, matrix &amp; QR</div>
+                </div>
+                <div class="rounded-xl bg-warm border border-hairline p-3">
+                  <div class="font-mono text-[10px] text-accent font-bold">02 VISION</div>
+                  <div class="text-[13px] font-semibold text-ink mt-1">4-Corner Warp</div>
+                  <div class="text-[11px] text-muted mt-0.5">4-script Indic OCR</div>
+                </div>
+                <div class="rounded-xl bg-warm border border-hairline p-3">
+                  <div class="font-mono text-[10px] text-quantum font-bold">03 VERIFY</div>
+                  <div class="text-[13px] font-semibold text-ink mt-1">Zero Guesswork</div>
+                  <div class="text-[11px] text-muted mt-0.5">Flags faint bubbles</div>
+                </div>
+                <div class="rounded-xl bg-accent-soft/60 border border-accent/25 p-3">
+                  <div class="font-mono text-[10px] text-accent font-bold">04 CERTIFY</div>
+                  <div class="text-[13px] font-semibold text-ink mt-1">Merit &amp; NCC</div>
+                  <div class="text-[11px] text-muted mt-0.5">SMS/Email &amp; certs</div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-2 mb-3 font-mono text-[11px]">
+                <span class="px-3 py-1 rounded-full bg-warm border border-hairline text-ink">Universities &amp; JEE/NEET</span>
+                <span class="px-3 py-1 rounded-full bg-warm border border-hairline text-ink">Recruitment Boards</span>
+                <span class="px-3 py-1 rounded-full bg-warm border border-hairline text-ink">NCC Cadet Certs</span>
+              </div>
+              <p class="text-[13px] text-muted mb-5">
+                Evaluates thousands of scanned sheets offline with Set A/B/C/D keys, negative weights, and hardware-bound licensing.
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-hairline flex flex-wrap gap-3">
+              <a href="./markx.html" class="bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-2.5 transition-colors">
+                Explore MarkX Product
+              </a>
+              <button type="button" onclick="openPortalModal('markx')" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[13.5px] font-medium rounded-md px-4 py-2.5 transition-colors">
+                Request Trial
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. COMPACT 4-PILLAR SOVEREIGNTY STRIP
+    ====================================================================== -->
+    <section id="why-indigenous" class="py-10 sm:py-12 border-b border-hairline bg-gradient-to-r from-[#FBE9DF] via-[#F6EFE6] to-[#EFE7DC]">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-white/90 border border-ink/10 rounded-xl p-4 flex items-start gap-3">
+            <span class="w-8 h-8 rounded-lg bg-accent-soft text-accent font-mono text-[12px] font-bold flex items-center justify-center shrink-0">01</span>
+            <div>
+              <h3 class="font-serif text-[17.5px] text-ink">Inside Your Walls</h3>
+              <p class="text-[12.5px] text-muted mt-0.5">On-prem, private VPC &amp; air-gapped sovereignty.</p>
+            </div>
+          </div>
+          <div class="bg-white/90 border border-ink/10 rounded-xl p-4 flex items-start gap-3">
+            <span class="w-8 h-8 rounded-lg bg-accent-soft text-accent font-mono text-[12px] font-bold flex items-center justify-center shrink-0">02</span>
+            <div>
+              <h3 class="font-serif text-[17.5px] text-ink">DPDP &amp; Sector Ready</h3>
+              <p class="text-[12.5px] text-muted mt-0.5">72h breach workflows, Indic OCR &amp; RBI/SEBI fit.</p>
+            </div>
+          </div>
+          <div class="bg-white/90 border border-ink/10 rounded-xl p-4 flex items-start gap-3">
+            <span class="w-8 h-8 rounded-lg bg-accent-soft text-accent font-mono text-[12px] font-bold flex items-center justify-center shrink-0">03</span>
+            <div>
+              <h3 class="font-serif text-[17.5px] text-ink">Tamper-Evident Core</h3>
+              <p class="text-[12.5px] text-muted mt-0.5">PKCS#11 HSM custody, signed logs &amp; human gates.</p>
+            </div>
+          </div>
+          <div class="bg-white/90 border border-ink/10 rounded-xl p-4 flex items-start gap-3">
+            <span class="w-8 h-8 rounded-lg bg-accent-soft text-accent font-mono text-[12px] font-bold flex items-center justify-center shrink-0">04</span>
+            <div>
+              <h3 class="font-serif text-[17.5px] text-ink">Direct Engineers</h3>
+              <p class="text-[12.5px] text-muted mt-0.5">Work directly with the product architects who build it.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         8. SCROLLING INSIGHTS MARQUEE STRIP
+    ====================================================================== -->
+    <section id="insights-articles" class="py-8 sm:py-10 border-b border-hairline bg-panel/55 overflow-hidden">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 mb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <h2 class="font-serif text-[23px] sm:text-[28px] text-ink leading-tight">
+          Latest Insights, <em class="text-accent italic font-normal">Playbooks &amp; Case Studies.</em>
+        </h2>
+        <a href="./insights.html" class="bg-accent hover:bg-accent-hover text-white text-[13px] font-medium rounded-md px-4 py-2 shadow-sm transition-colors self-start sm:self-auto shrink-0">
+          Explore Insights
+        </a>
+      </div>
+      <div class="insights-marquee-wrap py-1" aria-label="Scrolling insights feed">
+        <div id="home-insights-marquee" class="insights-marquee-track flex gap-4 w-max px-4"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         9. ARCHITECTURAL CLOSING BANNER WITH ILLUSTRATIVE 3-STEP PILOT FLOW
+    ====================================================================== -->
+    <section class="py-12 sm:py-16 bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1C1613] via-[#2E1D16] to-[#7C3318] border border-[#C85A32]/45 shadow-2xl p-7 sm:p-10 lg:p-12 text-warm">
+          <!-- Ambient Architectural Rings & Blueprint Grid -->
+          <div class="pointer-events-none select-none absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+            <svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" class="w-full h-full">
+              <defs>
+                <radialGradient id="ctaGlow" cx="82%" cy="48%" r="52%">
+                  <stop offset="0%" stop-color="#C85A32" stop-opacity="0.34" />
+                  <stop offset="60%" stop-color="#C85A32" stop-opacity="0.08" />
+                  <stop offset="100%" stop-color="#1C1613" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <rect width="1200" height="420" fill="url(#ctaGlow)" />
+              <circle cx="980" cy="210" r="165" fill="none" stroke="#F6AD8E" stroke-opacity="0.14" stroke-width="1" />
+              <circle cx="980" cy="210" r="245" fill="none" stroke="#F6AD8E" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="5 9" />
+              <circle cx="980" cy="210" r="330" fill="none" stroke="#F6AD8E" stroke-opacity="0.07" stroke-width="1" />
+              <path d="M 40 350 C 320 290, 590 320, 960 215" fill="none" stroke="#F6AD8E" stroke-opacity="0.16" stroke-width="1.2" class="ambient-flow-line" />
+            </svg>
+          </div>
+
+          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <!-- Left Column: Editorial Headline, Quick-Launch Track Chips & CTAs -->
+            <div class="lg:col-span-6">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 font-mono text-[11px] text-[#F6AD8E] mb-4">
+                <span class="w-2 h-2 rounded-full bg-[#95D5B2]"></span>
+                <span>Direct Architect Walkthrough | On-Prem, Air-Gap or Cloud</span>
+              </div>
+
+              <h2 class="font-serif text-[32px] sm:text-[44px] leading-[1.06] tracking-[-0.015em] text-[#FAF7F2]">
+                See SerenyaX <em class="text-[#F6AD8E] italic font-normal">inside your environment.</em>
+              </h2>
+
+              <p class="text-[15px] text-[#E6DFD5] leading-relaxed mt-3 max-w-[540px]">
+                Skip generic sales decks - validate directly with the principal engineers who build our platforms, tailored to your stack in one session.
+              </p>
+
+              <!-- 1-Click Track Selector Pills -->
+              <div class="mt-5 flex flex-wrap items-center gap-2" aria-label="Quick-select briefing topic">
+                <button type="button" onclick="openPortalModal('demo')" class="px-3 py-1.5 rounded-full bg-white/[0.08] hover:bg-accent border border-white/20 hover:border-accent font-mono text-[11px] text-warm transition-colors">
+                  CertAxis CLM &amp; PQC
+                </button>
+                <button type="button" onclick="openPortalModal('waitlist')" class="px-3 py-1.5 rounded-full bg-white/[0.08] hover:bg-accent border border-white/20 hover:border-accent font-mono text-[11px] text-warm transition-colors">
+                  XyberSec SOC
+                </button>
+                <button type="button" onclick="openPortalModal('pentest')" class="px-3 py-1.5 rounded-full bg-white/[0.08] hover:bg-accent border border-white/20 hover:border-accent font-mono text-[11px] text-warm transition-colors">
+                  Pentest &amp; AI Red-Team
+                </button>
+                <button type="button" onclick="openPortalModal('ai-transform')" class="px-3 py-1.5 rounded-full bg-white/[0.08] hover:bg-accent border border-white/20 hover:border-accent font-mono text-[11px] text-warm transition-colors">
+                  AI-DMS &amp; Workflows
+                </button>
+              </div>
+
+              <!-- Primary & Secondary Actions -->
+              <div class="mt-6 flex flex-wrap items-center gap-3.5">
+                <button type="button" onclick="openPortalModal('demo')" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[14px] font-semibold rounded-lg px-6 py-3.5 shadow-lg transition-colors">
+                  <span>Request a Live Demo</span>
+                  <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+                </button>
+                <a href="./contact.html" class="border border-white/35 bg-white/10 hover:bg-white hover:text-ink text-white text-[14px] font-semibold rounded-lg px-5 py-3.5 transition-colors">
+                  Contact SerenyaX
+                </a>
+                <a href="mailto:info@serenyax.com" class="font-mono text-[12px] text-[#F6AD8E] hover:text-white underline underline-offset-4 ml-1">
+                  info@serenyax.com
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Illustrative 3-Step Pilot-to-Production Flow Card -->
+            <div class="lg:col-span-6">
+              <div class="rounded-2xl bg-[#14100E]/70 border border-white/15 backdrop-blur-md p-5 sm:p-6 shadow-xl">
+                <div class="flex items-center justify-between gap-3 pb-4 mb-4 border-b border-white/10">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-full bg-white flex items-center justify-center shrink-0">
+                      <img src="./serenyax-x-mark.png" alt="" aria-hidden="true" width="18" height="18" class="w-[18px] h-[18px] object-contain" />
+                    </span>
+                    <div>
+                      <div class="font-serif text-[17.5px] text-[#FAF7F2] leading-tight">From First Call to Sovereign Pilot</div>
+                      <div class="font-mono text-[10px] text-[#D6CEC5]">Structured 3-step engineering validation</div>
+                    </div>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-[#1D4E3E] text-[#95D5B2] font-mono text-[10px] font-semibold shrink-0">NDA Ready</span>
+                </div>
+
+                <!-- 3 Connected Flow Steps -->
+                <div class="relative grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div class="rounded-xl bg-white/[0.05] border border-white/12 p-3.5 flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between gap-1 mb-2">
+                        <span class="px-2 py-0.5 rounded bg-accent text-white font-mono text-[10px] font-bold">01</span>
+                        <span class="hidden sm:inline font-mono text-[12px] text-[#F6AD8E] font-bold">-&gt;</span>
+                      </div>
+                      <div class="font-serif text-[16.5px] text-[#FAF7F2] leading-snug">30-Min Fit</div>
+                      <p class="text-[12px] text-[#D6CEC5] mt-1 leading-relaxed">Map PKI, SOC, Pentest, or AI scope with a principal architect.</p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-white/10 font-mono text-[10px] text-[#F6AD8E]">Same-week slot</div>
+                  </div>
+
+                  <div class="rounded-xl bg-white/[0.05] border border-white/12 p-3.5 flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between gap-1 mb-2">
+                        <span class="px-2 py-0.5 rounded bg-white/15 text-[#FAF7F2] font-mono text-[10px] font-bold">02</span>
+                        <span class="hidden sm:inline font-mono text-[12px] text-[#95D5B2] font-bold">-&gt;</span>
+                      </div>
+                      <div class="font-serif text-[16.5px] text-[#FAF7F2] leading-snug">Live Proof</div>
+                      <p class="text-[12px] text-[#D6CEC5] mt-1 leading-relaxed">CBOM discovery run, 5-tab exploit tree, or 500-page DMS pilot.</p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-white/10 font-mono text-[10px] text-[#D6CEC5]">Real stack output</div>
+                  </div>
+
+                  <div class="rounded-xl bg-[#1D4E3E]/45 border border-[#95D5B2]/35 p-3.5 flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between gap-1 mb-2">
+                        <span class="px-2 py-0.5 rounded bg-[#95D5B2] text-[#143A2E] font-mono text-[10px] font-bold">03</span>
+                        <span class="font-mono text-[9.5px] text-[#95D5B2] font-bold">LIVE</span>
+                      </div>
+                      <div class="font-serif text-[16.5px] text-[#FAF7F2] leading-snug">Sovereign Go-Live</div>
+                      <p class="text-[12px] text-[#E6DFD5] mt-1 leading-relaxed">Deploy on-prem, air-gapped, or private VPC with rollback safety.</p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-white/10 font-mono text-[10px] text-[#95D5B2]">Zero data egress</div>
+                  </div>
+                </div>
+
+                <!-- Micro-Assurance Footer -->
+                <div class="mt-4 pt-3.5 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 font-mono text-[10.5px] text-[#D6CEC5]">
+                  <span class="inline-flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-[#95D5B2]" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
+                    Principal Engineers Only
+                  </span>
+                  <span class="inline-flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-[#95D5B2]" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
+                    100% Sovereign Custody
+                  </span>
+                  <span class="inline-flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-[#95D5B2]" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
+                    Response Within 1 Business Day
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer + Modal -->
+  <div id="site-footer"></div>
+
+  <script>
+    renderDemoShell('home');
+
+    // Compass ticks for Tab 01 SVG
+    (function buildTicks() {
+      const group = document.getElementById('hero-compass-ticks');
+      if (!group) return;
+      const cx = 355, cy = 315, rIn = 64;
+      for (let i = 0; i < 48; i++) {
+        const angle = (i / 48) * Math.PI * 2;
+        const isMajor = i % 4 === 0;
+        const rOut = isMajor ? 74 : 69;
+        const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+        line.setAttribute('x1', (cx + Math.cos(angle) * rIn).toFixed(1));
+        line.setAttribute('y1', (cy + Math.sin(angle) * rIn).toFixed(1));
+        line.setAttribute('x2', (cx + Math.cos(angle) * rOut).toFixed(1));
+        line.setAttribute('y2', (cy + Math.sin(angle) * rOut).toFixed(1));
+        line.setAttribute('stroke-width', isMajor ? '1.15' : '0.7');
+        line.setAttribute('stroke-opacity', isMajor ? '0.45' : '0.22');
+        group.appendChild(line);
+      }
+    })();
+
+    function setRingCaption(tag, body) {
+      const t = document.getElementById('ring-cap-tag');
+      const b = document.getElementById('ring-cap-body');
+      if (t) t.textContent = tag;
+      if (b) b.textContent = body;
+    }
+
+    function toggleRingListView() {
+      const list = document.getElementById('ring-accessible-list');
+      const svg = document.getElementById('ring-svg-diagram');
+      const btn = document.getElementById('ring-list-toggle');
+      const showingList = list.classList.contains('hidden');
+      list.classList.toggle('hidden', !showingList);
+      svg.classList.toggle('hidden', showingList);
+      btn.textContent = showingList ? 'Show ring diagram' : 'Keyboard / List view';
+    }
+
+    // 5-Tab Hero State Machine with Strike-Through & High-Impact Big/Small Typography
+    const homeTabs = [
+      {
+        line1: 'Know Before',
+        line2Html: '<strong class="font-semibold text-ink">You\'re</strong> <span class="strike-reject italic font-semibold">Known</span>',
+        leadSmall: 'Never be discovered through a breach headline',
+        leadBigHtml: 'Expose what breaks <em class="text-accent italic font-normal">before attackers strike.</em>',
+        beats: [
+          ['See Every Risk', 'across apps, cloud, endpoints & AI agents', false],
+          ['Automate Every Cert', 'from 47-day TLS to Post-Quantum', true],
+          ['Own Your Entire SOC', '100% sovereign inside your own walls', false]
+        ],
+        primary: { label: 'Explore CertAxis CLM (Live)', href: './certaxis-clm.html' },
+        secondary: { label: 'Explore XyberSec (Launching Soon)', href: './xybersec.html' }
+      },
+      {
+        line1: 'Every Certificate.',
+        line2Html: '<strong class="font-semibold text-ink">Zero</strong> <span class="strike-reject italic font-semibold">Outages.</span>',
+        leadSmall: '47-day TLS & quantum deadlines arrive together',
+        leadBigHtml: 'Retire fragile spreadsheets <em class="text-accent italic font-normal">for crypto-agility.</em>',
+        beats: [
+          ['47-Day Auto-Push', 'zero-touch ACME v2, SCEP & EST renewal', true],
+          ['500 Hosts / Batch', 'rotated across F5, NGINX, K8s & Cloud', false],
+          ['Live CycloneDX CBOM', 'phased Hybrid & ML-DSA PQC cutover', false]
+        ],
+        primary: { label: 'Explore CertAxis CLM Product', href: './certaxis-clm.html' },
+        secondary: { label: 'Explore PQC Migration Services', href: './pqc-migration-services.html' }
+      },
+      {
+        line1: 'One Sovereign SOC.',
+        line2Html: '<strong class="font-semibold text-ink">Zero</strong> <span class="strike-reject italic font-semibold">Blind Spots.</span>',
+        leadSmall: 'Standalone Unified Platform (Launching Soon)',
+        leadBigHtml: 'Detect, correlate &amp; contain <em class="text-accent italic font-normal">inside your own walls.</em>',
+        beats: [
+          ['9 Unified Modules', 'SIEM, DLP, UEBA, XDR, NDR & SOAR', true],
+          ['Local AI Copilot', 'PII redacted on your own hardware', false],
+          ['Human Approval Gates', 'before any host isolation executes', false]
+        ],
+        primary: { label: 'Preview XyberSec (Launching Soon)', href: './xybersec.html' },
+        secondary: { label: 'Inspect 9 Modules Below', href: '#product-xybersec' }
+      },
+      {
+        line1: 'Prove Real Exploitability.',
+        line2Html: '<strong class="font-semibold text-ink">End</strong> <span class="strike-reject italic font-semibold">CVE Noise.</span>',
+        leadSmall: 'Attackers chain paths - not 600-page scanner dumps',
+        leadBigHtml: 'Sever the <em class="text-accent italic font-normal">3 choke points</em> that protect crown jewels.',
+        beats: [
+          ['PASTA + STRIDE + Trees', 'visual multi-hop attack vector mapping', true],
+          ['OWASP + CWE + MITRE', 'App, Cloud, Endpoint & AI/MCP Red-Team', false],
+          ['0% False Positives', 'PR code diffs + complimentary retest', false]
+        ],
+        primary: { label: 'Explore Security Assessment Packs', href: './pentesting-security-assessment.html' },
+        secondary: { label: 'Preview 5-Tab Sample Report', href: './pentesting-security-assessment.html#sample-report' }
+      },
+      {
+        line1: 'Sovereign Enterprise AI.',
+        line2Html: '<strong class="font-semibold text-ink">Retire</strong> <span class="strike-reject italic font-semibold">Paper Chaos.</span>',
+        leadSmall: 'From physical record rooms to production code delivery',
+        leadBigHtml: 'Automate workflows <em class="text-accent italic font-normal">with zero data leakage.</em>',
+        beats: [
+          ['AI-Powered DMS', 'High Courts, hospitals & digital libraries', true],
+          ['MarkX Vision OMR', 'offline exam grading with zero guesswork', false],
+          ['Dev-to-Delivery AI', 'ACL-enforced RAG & agentic automation', false]
+        ],
+        primary: { label: 'Explore AI Workflow Services', href: './ai-workflow-services.html' },
+        secondary: { label: 'Explore AI-DMS & MarkX Below', href: '#digital-transformation' }
+      }
+    ];
+
+    let activeHomeTab = 0;
+    let heroAutoPlaying = true;
+    let heroHovered = false;
+    let heroElapsedMs = 0;
+    const HERO_SWITCH_MS = 2600;
+    const HERO_TICK_MS = 50;
+
+    function setHomeTab(index) {
+      const d = homeTabs[index];
+      if (!d) return;
+      activeHomeTab = index;
+      heroElapsedMs = 0;
+
+      document.getElementById('hero-line-1').textContent = d.line1;
+      document.getElementById('hero-line-2').innerHTML = d.line2Html;
+      document.getElementById('hero-lead-statement').innerHTML =
+        `<span class="font-mono text-[11.5px] uppercase tracking-[0.11em] text-muted block mb-1">${d.leadSmall}</span>` +
+        `<span class="font-serif text-[22px] sm:text-[26px] text-ink">${d.leadBigHtml}</span>`;
+
+      document.getElementById('hero-beats').innerHTML = d.beats.map(([big, small, accent]) => `
+        <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+          <span class="font-serif text-[20px] sm:text-[22px] font-medium ${accent ? 'text-accent italic' : 'text-ink'}">${big}</span>
+          <span class="text-[13.5px] text-muted">${small}</span>
+        </div>
+      `).join('');
+
+      const pCta = document.getElementById('hero-primary-cta');
+      pCta.href = d.primary.href;
+      pCta.querySelector('span').textContent = d.primary.label;
+
+      const sCta = document.getElementById('hero-secondary-cta');
+      sCta.href = d.secondary.href;
+      sCta.querySelector('span').textContent = d.secondary.label;
+
+      for (let i = 0; i < 5; i++) {
+        const p = document.getElementById(`visual-${i}`);
+        if (p) {
+          if (i === index) {
+            p.classList.remove('hidden');
+            p.classList.add('flex');
+            requestAnimationFrame(() => {
+              p.classList.remove('opacity-0');
+              p.classList.add('opacity-100');
+            });
+          } else {
+            p.classList.remove('opacity-100', 'flex');
+            p.classList.add('opacity-0', 'hidden');
+          }
+        }
+        const prog = document.getElementById(`prog-${i}`);
+        if (prog) {
+          prog.style.width = i === index && !heroAutoPlaying ? '100%' : '0%';
+        }
+      }
+
+      document.querySelectorAll('.tab-btn').forEach((btn, i) => {
+        const active = i === index;
+        btn.setAttribute('aria-selected', String(active));
+        btn.classList.toggle('bg-white', active);
+        btn.classList.toggle('bg-transparent', !active);
+      });
+    }
+
+    function selectHomeTabManual(index) {
+      setHomeTab(index);
+    }
+
+    function stepHomeTab(delta) {
+      const next = (activeHomeTab + delta + 5) % 5;
+      setHomeTab(next);
+    }
+
+    function setHeroHover(state) {
+      heroHovered = state;
+    }
+
+    function toggleHeroAutoplay() {
+      heroAutoPlaying = !heroAutoPlaying;
+      const btn = document.getElementById('hero-autoplay-btn');
+      const lbl = document.getElementById('hero-autoplay-label');
+      const dot = document.getElementById('hero-autoplay-dot');
+      if (btn) btn.setAttribute('aria-pressed', String(heroAutoPlaying));
+      if (lbl) lbl.textContent = heroAutoPlaying ? 'Auto-Switch: On' : 'Auto-Switch: Paused';
+      if (dot) {
+        dot.classList.toggle('bg-accent', heroAutoPlaying);
+        dot.classList.toggle('bg-muted', !heroAutoPlaying);
+      }
+      if (!heroAutoPlaying) {
+        const prog = document.getElementById(`prog-${activeHomeTab}`);
+        if (prog) prog.style.width = '100%';
+      } else {
+        heroElapsedMs = 0;
+      }
+    }
+
+    setInterval(() => {
+      if (!heroAutoPlaying || heroHovered || document.hidden) return;
+      heroElapsedMs += HERO_TICK_MS;
+      const pct = Math.min(100, (heroElapsedMs / HERO_SWITCH_MS) * 100);
+      const prog = document.getElementById(`prog-${activeHomeTab}`);
+      if (prog) prog.style.width = `${pct}%`;
+      if (heroElapsedMs >= HERO_SWITCH_MS) {
+        setHomeTab((activeHomeTab + 1) % 5);
+      }
+    }, HERO_TICK_MS);
+
+    function handleTabKey(e, idx) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        const next = e.key === 'ArrowRight' ? (idx + 1) % 5 : (idx + 4) % 5;
+        setHomeTab(next);
+        document.getElementById(`tab-${next}`).focus();
+      }
+    }
+
+    // Inline PQC Stepper inside Tab 02
+    const pqcSteps = [
+      '<strong class="text-quantum font-semibold">01 Discover:</strong> Inventory every certificate, key, CA and algorithm across network, cloud and Kubernetes into a CycloneDX CBOM.',
+      '<strong class="text-quantum font-semibold">02 Assess:</strong> Score RSA and ECDSA exposure by data shelf-life under NIST IR 8547 so critical systems move first.',
+      '<strong class="text-quantum font-semibold">03 Automate:</strong> Use CertAxis ACME v2 and 500-host batch rotation to master 100-day and 47-day TLS renewals with zero outages.',
+      '<strong class="text-quantum font-semibold">04 Migrate:</strong> Pilot hybrid and ML-DSA certificates in CertAxis Lab CA, then phase production cutover with rollback safety.'
+    ];
+    function setPqcStep(idx) {
+      document.querySelectorAll('.pqc-btn').forEach((btn, i) => {
+        const active = i === idx;
+        btn.setAttribute('aria-pressed', String(active));
+        btn.classList.toggle('border-quantum', active);
+        btn.classList.toggle('bg-quantum', active);
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('border-hairline', !active);
+        btn.classList.toggle('bg-white', !active);
+        btn.classList.toggle('text-ink', !active);
+      });
+      document.getElementById('pqc-desc').innerHTML = pqcSteps[idx];
+    }
+
+    // CertAxis 4-Stage SVG Flow Highlight (1-Line Microcopy)
+    const caFlowCaptions = [
+      '<strong class="text-accent font-mono text-[12px]">STAGE 01:</strong> Continuously discovers certificates &amp; keys across network subnets, cloud vaults, AD CS, and Kubernetes with owner mapping.',
+      '<strong class="text-accent font-mono text-[12px]">STAGE 02:</strong> Builds a live CycloneDX CBOM, scores Harvest-Now-Decrypt-Later exposure, and blocks weak ciphers before issuance.',
+      '<strong class="text-accent font-mono text-[12px]">STAGE 03:</strong> Signs via internal Root/Sub-CA or public CAs with PKCS#11 HSM custody and native ACME v2, SCEP, EST &amp; CMPv2 enrollment.',
+      '<strong class="text-quantum font-mono text-[12px]">STAGE 04:</strong> Automates 47-day renewals up to 500 hosts per batch across F5, NGINX, IIS &amp; K8s, plus phased Hybrid/ML-DSA PQC cutover.'
+    ];
+    function selectCaFlow(idx) {
+      const cap = document.getElementById('ca-flow-caption');
+      if (cap && caFlowCaptions[idx]) cap.innerHTML = caFlowCaptions[idx];
+      for (let i = 0; i < 4; i++) {
+        const box = document.getElementById(`ca-box-${i}`);
+        if (!box) continue;
+        if (i === idx) {
+          box.setAttribute('fill', i === 3 ? '#E3F0EA' : '#FDF3EF');
+          box.setAttribute('stroke', i === 3 ? '#1D4E3E' : '#C85A32');
+          box.setAttribute('stroke-width', '2.4');
+        } else {
+          box.setAttribute('fill', i === 3 ? '#EEF5F1' : '#FAF7F2');
+          box.setAttribute('stroke', i === 3 ? '#1D4E3E' : '#E6DFD5');
+          box.setAttribute('stroke-width', '1.6');
+        }
+      }
+      document.querySelectorAll('.ca-mob-card').forEach((card, i) => {
+        const active = i === idx;
+        if (i === 3) {
+          card.className = active
+            ? 'ca-mob-card w-full text-left rounded-xl p-3.5 border-2 border-quantum bg-quantum-soft transition-colors'
+            : 'ca-mob-card w-full text-left rounded-xl p-3.5 border border-quantum/40 bg-quantum-soft/60 transition-colors';
+        } else {
+          card.className = active
+            ? 'ca-mob-card w-full text-left rounded-xl p-3.5 border-2 border-accent bg-accent-soft transition-colors'
+            : 'ca-mob-card w-full text-left rounded-xl p-3.5 border border-hairline bg-warm transition-colors';
+        }
+      });
+    }
+
+    // XyberSec 9-Module 1-Line Chip Switcher
+    const xybChipLines = [
+      '<strong class="text-[#F4A381] font-mono text-[12px]">01 SIEM:</strong> Correlates Syslog, Zeek, Suricata &amp; cloud logs with Sigma back-testing before rules go live.',
+      '<strong class="text-[#F4A381] font-mono text-[12px]">02 Endpoint DLP:</strong> Inspects USB, print, browser &amp; clipboard with 100+ PII validators, Hindi/EN OCR &amp; 72h DPDP breach reporting.',
+      '<strong class="text-[#F4A381] font-mono text-[12px]">03 UEBA:</strong> Streaming random-cut-forest baselines catch impossible travel, privilege abuse &amp; anomalous service accounts.',
+      '<strong class="text-[#F4A381] font-mono text-[12px]">04 Vuln &amp; KEV:</strong> Ranks scanner CVEs by CVSS + EPSS 30-day probability + CISA KEV active exploitation + asset criticality.',
+      '<strong class="text-[#F4A381] font-mono text-[12px]">05 XDR / EDR:</strong> Unites endpoint, network &amp; identity blast radius with process kill, quarantine &amp; co-existence alongside existing EDRs.',
+      '<strong class="text-[#F4A381] font-mono text-[12px]">06 NDR Flows:</strong> Monitors East-West NetFlow/IPFIX, Zeek &amp; Suricata for C2 beaconing and lateral movement on unmanaged segments.',
+      '<strong class="text-[#F4A381] font-mono text-[12px]">07 SOAR:</strong> Orchestrates firewall blocks, Jira/ServiceNow sync &amp; 4h auto-revert host isolation behind mandatory human gates.',
+      '<strong class="text-[#F4A381] font-mono text-[12px]">08 Local AI:</strong> Runs on your own GPU/CPU hardware with automatic PII redaction before triage prompts are assembled.',
+      '<strong class="text-[#F4A381] font-mono text-[12px]">09 Signed Audit:</strong> Multi-tenant on-prem or air-gapped deployment with cryptographically hash-chained audit records.'
+    ];
+    function selectXybChip(idx) {
+      const el = document.getElementById('xyb-chip-line');
+      if (el && xybChipLines[idx]) el.innerHTML = xybChipLines[idx];
+      document.querySelectorAll('.xyb-chip').forEach((btn, i) => {
+        btn.className = i === idx
+          ? 'xyb-chip px-3 py-1.5 rounded-full font-mono text-[11px] font-semibold bg-accent text-white'
+          : 'xyb-chip px-3 py-1.5 rounded-full font-mono text-[11px] bg-console border border-console-border text-[#D6CEC5] hover:border-accent';
+      });
+    }
+
+    // 4 Specialist Service Practices -> Visual 4-Step Pipeline Switcher
+    const svcFlows = [
+      {
+        steps: [
+          ['01 THREAT MODEL', 'PASTA & STRIDE', 'Map crown jewels & trust boundaries'],
+          ['02 DECOMPOSE', 'Visual Attack Tree', 'Pinpoint 3-5 multi-hop choke points'],
+          ['03 EXPLOIT POC', 'OWASP + CWE + MITRE', 'Web, API, Cloud, AD & AI/MCP Red-Team'],
+          ['04 VERIFY CLOSURE', 'PR Diff & Free Retest', '0% false positives + signed certificate']
+        ],
+        chips: ['App, Cloud, Endpoint & OT', 'LLM, RAG & Agentic MCP Pentest', 'PASTA + STRIDE + MITRE Matrix'],
+        secondary: { label: '5-Tab Sample Report', href: './pentesting-security-assessment.html#sample-report' },
+        cta: { label: 'Open Assessments Page ->', href: './pentesting-security-assessment.html' }
+      },
+      {
+        steps: [
+          ['01 DISCOVER', 'Estate Crypto Scan', 'TLS, code, K8s, DBs, VPNs & HSM keys'],
+          ['02 PRIORITIZE', 'CycloneDX CBOM', 'Rank RSA/ECC by HNDL data shelf-life'],
+          ['03 PILOT', 'Hybrid & ML-DSA Lab', 'FIPS 203/204 handshake & size benchmarks'],
+          ['04 CUTOVER', 'Phased Production', '47d ACME rotation + deterministic rollback']
+        ],
+        chips: ['NIST FIPS 203 / 204 / 205', 'PKI & HSM Modernization', 'Zero-Outage Cutover Playbooks'],
+        secondary: { label: 'Architecture Diagram', href: './certaxis-clm.html#architecture-diagram' },
+        cta: { label: 'Open PQC Services Page ->', href: './pqc-migration-services.html' }
+      },
+      {
+        steps: [
+          ['01 SEQUENCE', 'ROI & PII Boundary', 'Rank high-ROI workflows & sovereign sizing'],
+          ['02 BUILD', 'Private AI SDLC', 'Repo-aware coding, test & PR copilots'],
+          ['03 GROUND', 'ACL-Enforced RAG', 'Cited enterprise answers inside RBAC'],
+          ['04 GOVERN', 'Human-Gated Agents', 'ERP/ITSM orchestration + CI/CD eval gates']
+        ],
+        chips: ['Zero Public Model Leakage', 'On-Prem GPU or Private VPC', 'OWASP LLM & MCP Guardrails'],
+        secondary: { label: '5-Stage AI Lifecycle', href: './ai-workflow-services.html#lifecycle' },
+        cta: { label: 'Open AI Workflows Page ->', href: './ai-workflow-services.html' }
+      },
+      {
+        steps: [
+          ['01 ARCHITECT', 'Practice Setup', 'Build SOC, SSDLC, PKI & GRC charters'],
+          ['02 CRYPTO LABS', 'PKI, EMV & PQC', 'Live HSM ceremonies, TR-31 & ML-DSA'],
+          ['03 CYBER RANGE', 'SOC & AppSec Tools', 'Sigma, Zeek, EDR & OWASP code labs'],
+          ['04 RESILIENCE', 'Board & Workforce', 'DPDP/RBI tabletops & phishing drills']
+        ],
+        chips: ['70% Hands-On Range Labs', 'PQC, PKI, EMV & SSDLC', 'vCISO & Practice Build-Out'],
+        secondary: { label: 'View 6 Curricula', href: './training-and-consultancy.html#training-curricula' },
+        cta: { label: 'Open Training & Advisory ->', href: './training-and-consultancy.html' }
+      }
+    ];
+
+    function selectSvcFlow(idx) {
+      const f = svcFlows[idx];
+      if (!f) return;
+      document.querySelectorAll('.svc-flow-tab').forEach((btn, i) => {
+        const active = i === idx;
+        btn.className = active
+          ? 'svc-flow-tab text-left rounded-xl p-4 border border-accent bg-accent text-white shadow-sm transition-colors'
+          : 'svc-flow-tab text-left rounded-xl p-4 border border-hairline bg-surface text-ink hover:border-accent transition-colors';
+        const k = btn.querySelector('div:first-child');
+        if (k) k.className = active ? 'font-mono text-[10px] font-bold opacity-90' : 'font-mono text-[10px] font-bold text-accent';
+      });
+
+      document.getElementById('svc-flow-steps').innerHTML = f.steps.map(([kicker, title, sub], sIdx) => `
+        <div class="relative rounded-xl ${sIdx === 3 ? 'bg-accent-soft/65 border-accent/35' : 'bg-warm border-hairline'} border p-4">
+          <div class="flex items-center justify-between gap-2 mb-1.5">
+            <span class="font-mono text-[10px] font-bold ${sIdx === 3 ? 'text-accent' : 'text-muted'}">${kicker}</span>
+            ${sIdx < 3 ? '<span class="hidden lg:inline font-mono text-[12px] font-bold text-accent">-&gt;</span>' : '<span class="px-1.5 py-0.5 rounded bg-accent text-white font-mono text-[9px] font-bold">OUTCOME</span>'}
+          </div>
+          <div class="font-serif text-[18.5px] text-ink leading-snug">${title}</div>
+          <div class="text-[12.5px] text-muted mt-1">${sub}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('svc-flow-chips').innerHTML = f.chips.map(c =>
+        `<span class="px-3 py-1 rounded-full bg-warm border border-hairline font-mono text-[11px] text-ink">${c}</span>`
+      ).join('');
+
+      const sec = document.getElementById('svc-flow-secondary');
+      sec.textContent = f.secondary.label;
+      sec.href = f.secondary.href;
+
+      const cta = document.getElementById('svc-flow-cta');
+      cta.textContent = f.cta.label;
+      cta.href = f.cta.href;
+    }
+    selectSvcFlow(0);
+
+    // AI-DMS 5-Sector 1-Line Chip Switcher
+    const dmsChipLines = [
+      '<strong class="text-ink">High Courts:</strong> Bilingual case-docket OCR, CNR/statute retrieval &amp; sealed-record bench embargoes.',
+      '<strong class="text-ink">Hospitals:</strong> Automated UHID/MRN inpatient chart indexing, department RBAC &amp; DPDP audit trails.',
+      '<strong class="text-ink">Digital Libraries:</strong> 22-language scholarly vault with persistent DOI/Handle IDs, ORCID &amp; thesis embargoes.',
+      '<strong class="text-ink">Ministries &amp; Land:</strong> Title-deed &amp; gazette digitization, duplicate detection &amp; State Data Centre deployment.',
+      '<strong class="text-ink">BFSI Vaults:</strong> Automated KYC/loan packet classification, cited AI Q&amp;A &amp; regulator-ready retention logs.'
+    ];
+    function selectDmsChip(idx) {
+      const el = document.getElementById('dms-chip-line');
+      if (el && dmsChipLines[idx]) el.innerHTML = dmsChipLines[idx];
+      document.querySelectorAll('.dms-chip').forEach((btn, i) => {
+        btn.className = i === idx
+          ? 'dms-chip px-3 py-1 rounded-full font-mono text-[11px] font-semibold bg-accent text-white'
+          : 'dms-chip px-3 py-1 rounded-full font-mono text-[11px] bg-warm border border-hairline text-ink hover:border-accent';
+      });
+    }
+
+    // Continuously Scrolling Insights Marquee on Home Page
+    (function renderHomeInsightsMarquee() {
+      const all = window.SERENYA_INSIGHTS || [];
+      const track = document.getElementById('home-insights-marquee');
+      if (!track || !all.length) return;
+      const items = all.concat(all);
+      track.innerHTML = items.map(a => `
+        <a href="./article.html?id=${a.id}" target="_blank" rel="noopener" class="w-[300px] sm:w-[350px] shrink-0 bg-surface border border-hairline hover:border-accent rounded-xl p-4 shadow-sm transition-colors flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="px-2 py-0.5 rounded bg-accent-soft text-accent font-mono text-[9.5px] font-semibold">${a.type}</span>
+              <span class="font-mono text-[10px] text-muted">${a.readTime}</span>
+            </div>
+            <div class="font-serif text-[16px] text-ink leading-snug mb-1.5">${a.title}</div>
+            <p class="text-[12.5px] text-muted leading-relaxed line-clamp-2">${a.summary}</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-hairline flex items-center justify-between font-mono text-[11px] font-semibold text-accent">
+            <span>Read Full Article</span>
+            <span>-&gt;</span>
+          </div>
+        </a>
+      `).join('');
+    })();
+  </script>
+</body>
+</html>

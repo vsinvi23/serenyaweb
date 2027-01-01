@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=10" />
+  <link rel="shortcut icon" href="./favicon.ico?v=10" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=10" />
+  <title>Publication | SerenyaX Insights &amp; Research</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="./site.js?v=9" charset="UTF-8"></script>
+  <script src="./insights.js?v=9" charset="UTF-8"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = window.SERENYA_TAILWIND_CONFIG;</script>
+  <link rel="stylesheet" crossorigin href="./assets/site-Dz3JzNe4.css">
+</head>
+<body class="bg-warm text-ink font-sans antialiased selection:bg-accent-soft selection:text-accent">
+
+  <div id="site-header"><header class="sticky top-0 z-40 w-full bg-[#FAF7F2]/95 border-b border-[#E6DFD5]"><div style="max-width:1360px;margin:0 auto;padding:0 24px;height:76px;display:flex;align-items:center;"><a href="./index.html" aria-label="SerenyaX Home" style="display:flex;align-items:center;flex-shrink:0;"><img src="./serenyax-logo.png" alt="SerenyaX" width="139" height="40" style="height:38px;width:auto;display:block;" /></a></div></header></div>
+
+  <main id="article-mount"></main>
+
+  <div id="site-footer"></div>
+
+  <script>
+    renderDemoShell('article');
+
+    (function renderFullArticle() {
+      const all = window.SERENYA_INSIGHTS || [];
+      const params = new URLSearchParams(window.location.search);
+      const reqId = params.get('id') || (window.location.hash ? window.location.hash.replace('#', '') : '');
+      const idx = Math.max(0, all.findIndex(x => x.id === reqId));
+      const art = all[idx] || all[0];
+      if (!art) return;
+
+      document.title = `${art.title} | SerenyaX Insights`;
+
+      const prevArt = all[(idx - 1 + all.length) % all.length];
+      const nextArt = all[(idx + 1) % all.length];
+      const moreInCat = all.filter(x => x.id !== art.id && x.category === art.category).concat(all.filter(x => x.id !== art.id && x.category !== art.category)).slice(0, 3);
+
+      const badgeStyle = art.type === 'Top-10 Security Guide'
+        ? 'bg-quantum text-white'
+        : (art.type === 'Case Study' ? 'bg-accent text-white' : 'bg-ink text-warm');
+
+      const relHref = (art.relatedLink || 'services.html').startsWith('./')
+        ? art.relatedLink
+        : `./${art.relatedLink || 'services.html'}`;
+
+      const mount = document.getElementById('article-mount');
+      mount.innerHTML = `
+        <section class="border-b border-hairline arch-grid-bg">
+          <div class="max-w-[1040px] mx-auto px-5 sm:px-8 py-10 sm:py-16">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+              <a href="./insights.html" class="inline-flex items-center gap-1.5 font-mono text-[11.5px] font-semibold text-accent hover:underline">
+                &lt;- Back to Insights
+              </a>
+              <span class="font-mono text-[11px] text-eyebrow">${art.readTime}</span>
+            </div>
+
+            <div class="mb-3">
+              <span class="px-2.5 py-1 rounded font-mono text-[10.5px] font-semibold ${badgeStyle}">${art.type}</span>
+            </div>
+
+            <h1 class="font-serif text-[30px] sm:text-[42px] lg:text-[48px] leading-[1.08] text-ink mb-4">
+              ${art.title}
+            </h1>
+
+            <p class="text-[16.5px] sm:text-[18px] leading-[1.6] text-ink/85 mb-5">
+              ${art.summary}
+            </p>
+
+            <div class="pt-4 border-t border-hairline flex flex-wrap items-center justify-between gap-3 text-[13px] text-muted">
+              <div><strong class="text-ink">${art.author}</strong></div>
+              <div class="font-mono text-[11px] text-eyebrow">${art.catLabel}</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-10 sm:py-16 bg-warm border-b border-hairline">
+          <div class="max-w-[1040px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <article class="lg:col-span-8 min-w-0 space-y-7">
+              <div class="bg-surface border border-hairline rounded-2xl p-5 sm:p-7 shadow-sm">
+                <div class="font-mono text-[10.5px] text-accent font-semibold mb-2">THREAT &amp; PROBLEM CONTEXT</div>
+                <p class="text-[15px] leading-[1.7] text-ink">${art.challenge}</p>
+              </div>
+
+              ${(art.sections || []).map(sec => `
+                <div class="space-y-2.5">
+                  <h2 class="font-serif text-[23px] sm:text-[27px] text-ink leading-snug">${sec.heading}</h2>
+                  <p class="text-[15px] leading-[1.72] text-muted">${sec.body}</p>
+                </div>
+              `).join('')}
+
+              ${art.codeBlock ? `
+                <div class="bg-console text-warm rounded-2xl overflow-hidden border border-console-border shadow-lg">
+                  <div class="px-4 sm:px-5 py-3 bg-[#12100E] border-b border-console-border font-mono text-[10.5px] text-[#F4A381] font-semibold">
+                    ${art.codeTitle || 'TECHNICAL ARCHITECTURE SNAPSHOT'}
+                  </div>
+                  <pre class="p-4 sm:p-6 font-mono text-[11.5px] leading-[1.68] text-[#E7E0D6] overflow-x-auto whitespace-pre">${art.codeBlock}</pre>
+                </div>
+              ` : ''}
+
+              <div class="bg-quantum-soft/75 border border-quantum/25 rounded-2xl p-5 sm:p-7">
+                <div class="font-mono text-[10.5px] text-quantum font-semibold mb-2">ARCHITECTURE &amp; HANDLING SUMMARY</div>
+                <p class="text-[15px] leading-[1.7] text-ink">${art.solution}</p>
+              </div>
+            </article>
+
+            <aside class="lg:col-span-4 lg:sticky lg:top-24 space-y-5">
+              <div class="bg-surface border border-hairline rounded-2xl p-5 sm:p-6 shadow-sm">
+                <div class="font-mono text-[10.5px] text-accent font-semibold mb-3">KEY TAKEAWAYS</div>
+                <ul class="space-y-2.5 text-[13.5px] text-ink leading-relaxed">
+                  ${art.takeaways.map(t => `<li class="flex items-start gap-2"><span class="text-accent font-bold mt-0.5">-</span><span>${t}</span></li>`).join('')}
+                </ul>
+              </div>
+
+              <div class="bg-panel border border-hairline rounded-2xl p-5 sm:p-6">
+                <h3 class="font-serif text-[20px] text-ink mb-1.5">Validate in your stack.</h3>
+                <p class="text-[13px] text-muted mb-4">Book a 30-minute walkthrough with SerenyaX architects.</p>
+                <button type="button" onclick="openPortalModal('advisor')" class="w-full bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md py-2.5 transition-colors mb-2.5">
+                  Book Architect Briefing
+                </button>
+                <a href="${relHref}" class="block text-center bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[13px] font-medium rounded-md py-2 transition-colors">
+                  Explore ${art.relatedLabel}
+                </a>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="py-10 sm:py-14 bg-panel/45 border-b border-hairline">
+          <div class="max-w-[1040px] mx-auto px-5 sm:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+              <a href="./article.html?id=${prevArt.id}" class="bg-surface border border-hairline hover:border-accent rounded-xl p-4 sm:p-5 transition-colors">
+                <span class="font-mono text-[10px] text-muted">PREVIOUS</span>
+                <div class="font-serif text-[17px] text-ink mt-1">${prevArt.title}</div>
+              </a>
+              <a href="./article.html?id=${nextArt.id}" class="bg-surface border border-hairline hover:border-accent rounded-xl p-4 sm:p-5 text-left sm:text-right transition-colors">
+                <span class="font-mono text-[10px] text-muted">NEXT</span>
+                <div class="font-serif text-[17px] text-ink mt-1">${nextArt.title}</div>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              ${moreInCat.map(m => `
+                <a href="./article.html?id=${m.id}" target="_blank" rel="noopener" class="bg-surface border border-hairline hover:border-accent rounded-xl p-4 sm:p-5 flex flex-col justify-between transition-colors">
+                  <div>
+                    <span class="font-mono text-[10px] text-quantum font-semibold">${m.type}</span>
+                    <h4 class="font-serif text-[17px] text-ink mt-1 mb-2 leading-snug">${m.title}</h4>
+                  </div>
+                  <span class="font-mono text-[11px] font-semibold text-accent">Read article -&gt;</span>
+                </a>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    })();
+  </script>
+</body>
+</html>
