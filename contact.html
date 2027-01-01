@@ -22,61 +22,29 @@
   <div id="site-header"><header class="sticky top-0 z-40 w-full bg-[#FAF7F2]/95 border-b border-[#E6DFD5]"><div style="max-width:1360px;margin:0 auto;padding:0 24px;height:76px;display:flex;align-items:center;"><a href="./index.html" aria-label="SerenyaX Home" style="display:flex;align-items:center;flex-shrink:0;"><img src="./serenyax-logo.png" alt="SerenyaX" width="139" height="40" style="height:38px;width:auto;display:block;" /></a></div></header></div>
 
   <main>
-    <!-- HERO -->
+    <!-- CONCISE HERO -->
     <section class="border-b border-hairline arch-grid-bg">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-12 sm:py-18">
-        <div class="max-w-[880px]">
-          <h1 class="font-serif text-[36px] sm:text-[50px] lg:text-[56px] leading-[1.07] text-ink mb-4">
-            Speak directly with <em class="text-accent italic font-normal">SerenyaX engineers &amp; security advisors.</em>
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-10 sm:py-14">
+        <div class="max-w-[820px]">
+          <h1 class="font-serif text-[34px] sm:text-[48px] leading-[1.06] text-ink mb-3">
+            Speak directly with <em class="text-accent italic font-normal">SerenyaX engineers.</em>
           </h1>
-          <p class="text-[16.5px] leading-[1.6] text-muted max-w-[780px]">
-            Whether you are evaluating <strong class="text-ink font-medium">CertAxis CLM</strong> for 47-day TLS and Post-Quantum readiness, scoping an exploitability-led pentest or AI/MCP red-team, planning sovereign AI workflows, or joining the <strong class="text-ink font-medium">XyberSec</strong> launch waitlist, our specialists review every enquiry within one business day.
+          <p class="text-[15.5px] text-muted leading-relaxed">
+            Every product demo, pentest scope, PQC readiness check, and AI pilot enquiry is reviewed by a principal specialist within one business day.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT CHANNELS + ENQUIRY FORM -->
-    <section class="py-14 sm:py-20 bg-warm">
+    <!-- MOBILE-FIRST FORM + DIRECT CHANNEL -->
+    <section class="py-10 sm:py-16 bg-warm">
       <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-        <!-- LEFT: OFFICIAL CONTACT CHANNEL & RESPONSE COMMITMENTS -->
-        <div class="lg:col-span-5 space-y-6">
-          <div class="bg-surface border border-hairline rounded-2xl p-6 sm:p-7 shadow-sm">
-            <h2 class="font-serif text-[25px] text-ink mb-3">Contact SerenyaX</h2>
-            <p class="text-[14px] text-muted leading-relaxed mb-4">
-              For any product information, live demonstrations, security assessment scoping, training enquiries, or advisory requests, reach us directly at:
-            </p>
-            <div class="rounded-xl bg-warm border border-hairline p-4">
-              <div class="text-[12px] font-semibold text-muted mb-1">All Enquiries &amp; Information</div>
-              <a href="mailto:info@serenyax.com" class="font-mono text-[16px] font-semibold text-accent hover:underline">info@serenyax.com</a>
-            </div>
-          </div>
-
-          <div class="bg-console text-warm border border-console-border rounded-2xl p-6 sm:p-7 shadow-lg space-y-4">
-            <h2 class="font-serif text-[23px] text-warm">What to Expect When You Reach Out</h2>
-            <div class="space-y-3.5 text-[13.5px] text-[#D6CEC5]">
-              <div class="p-3.5 rounded-xl bg-console-card border border-console-border">
-                <div class="font-semibold text-warm mb-0.5">24-Hour Engineering Review</div>
-                <p>Our security architects and product leads review every enquiry within one business day.</p>
-              </div>
-              <div class="p-3.5 rounded-xl bg-console-card border border-console-border">
-                <div class="font-semibold text-warm mb-0.5">Direct Principal Specialists</div>
-                <p>Discuss your scope directly with offensive security leads, PKI/PQC cryptographers, and AI engineers - no generic sales hand-offs.</p>
-              </div>
-              <div class="p-3.5 rounded-xl bg-console-card border border-console-border">
-                <div class="font-semibold text-warm mb-0.5">Confidential by Default</div>
-                <p>Every architecture note, scope questionnaire, and sample report briefing is handled under strict confidentiality with mutual NDA readiness.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- RIGHT: INTERACTIVE ENQUIRY & SCOPING FORM -->
-        <div class="lg:col-span-7 bg-surface border border-hairline rounded-2xl p-6 sm:p-9 shadow-sm">
+        <!-- FORM FIRST ON MOBILE (order-1 lg:order-2) -->
+        <div class="order-1 lg:order-2 lg:col-span-7 bg-surface border border-hairline rounded-2xl p-5 sm:p-8 shadow-sm">
           <div id="contact-form-panel">
-            <h2 class="font-serif text-[28px] text-ink mb-2">Prepare a Briefing or Scoping Enquiry</h2>
-            <p class="text-[14px] text-muted mb-6">Complete the details below to generate a structured briefing request addressed directly to <strong class="text-ink">info@serenyax.com</strong>.</p>
+            <h2 class="font-serif text-[25px] sm:text-[28px] text-ink mb-1.5">Prepare a Briefing Enquiry</h2>
+            <p class="text-[13.5px] text-muted mb-5">Generates a structured brief addressed directly to <strong class="text-ink">info@serenyax.com</strong>.</p>
 
             <form id="serenya-contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -92,22 +60,22 @@
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="c-company" class="block text-[12.5px] font-medium text-ink mb-1">Company / Organization *</label>
-                  <input id="c-company" type="text" required placeholder="Enterprise or institution name" class="w-full px-3.5 py-2.5 rounded-md border border-hairline bg-warm text-[14px] focus:outline-none focus:ring-2 focus:ring-accent/40" />
+                  <label for="c-company" class="block text-[12.5px] font-medium text-ink mb-1">Organization *</label>
+                  <input id="c-company" type="text" required placeholder="Enterprise or institution" class="w-full px-3.5 py-2.5 rounded-md border border-hairline bg-warm text-[14px] focus:outline-none focus:ring-2 focus:ring-accent/40" />
                 </div>
                 <div>
-                  <label for="c-role" class="block text-[12.5px] font-medium text-ink mb-1">Designation / Role</label>
-                  <input id="c-role" type="text" placeholder="CISO, CIO, VP Engineering, PKI Lead..." class="w-full px-3.5 py-2.5 rounded-md border border-hairline bg-warm text-[14px] focus:outline-none focus:ring-2 focus:ring-accent/40" />
+                  <label for="c-role" class="block text-[12.5px] font-medium text-ink mb-1">Role</label>
+                  <input id="c-role" type="text" placeholder="CISO, CIO, VP Engineering..." class="w-full px-3.5 py-2.5 rounded-md border border-hairline bg-warm text-[14px] focus:outline-none focus:ring-2 focus:ring-accent/40" />
                 </div>
               </div>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="c-product" class="block text-[12.5px] font-medium text-ink mb-1">Product or Service Practice</label>
+                  <label for="c-product" class="block text-[12.5px] font-medium text-ink mb-1">Product or Practice</label>
                   <select id="c-product" class="w-full px-3.5 py-2.5 rounded-md border border-hairline bg-warm text-[14px] focus:outline-none focus:ring-2 focus:ring-accent/40">
                     <option value="CertAxis CLM & PQC Migration (Live)">CertAxis CLM &amp; PQC Migration (Live)</option>
                     <option value="XyberSec Unified SOC Platform (Launching Soon)">XyberSec Unified SOC Platform (Launching Soon)</option>
-                    <option value="Pentesting & Security Assessment">Pentesting &amp; Security Assessment (App, Cloud, Endpoint, AI/LLM)</option>
+                    <option value="Pentesting & Security Assessment">Pentesting &amp; Security Assessment</option>
                     <option value="PQC Migration Services">PQC Migration Services</option>
                     <option value="AI Workflow Services">AI Workflow Services (Dev-to-Delivery)</option>
                     <option value="Training & Security Consultancy">Training &amp; Security Consultancy</option>
@@ -130,13 +98,13 @@
               </div>
 
               <div>
-                <label for="c-phone" class="block text-[12.5px] font-medium text-ink mb-1">Phone Number (Optional)</label>
-                <input id="c-phone" type="tel" placeholder="Optional direct contact number" class="w-full px-3.5 py-2.5 rounded-md border border-hairline bg-warm text-[14px] focus:outline-none focus:ring-2 focus:ring-accent/40" />
+                <label for="c-phone" class="block text-[12.5px] font-medium text-ink mb-1">Phone (Optional)</label>
+                <input id="c-phone" type="tel" placeholder="Optional direct number" class="w-full px-3.5 py-2.5 rounded-md border border-hairline bg-warm text-[14px] focus:outline-none focus:ring-2 focus:ring-accent/40" />
               </div>
 
               <div>
-                <label for="c-message" class="block text-[12.5px] font-medium text-ink mb-1">Environment, Scope or Questions</label>
-                <textarea id="c-message" rows="4" placeholder="Share deployment preference (on-premises / cloud / air-gapped), assessment targets, certificate scale, or timeline goals..." class="w-full px-3.5 py-2.5 rounded-md border border-hairline bg-warm text-[14px] focus:outline-none focus:ring-2 focus:ring-accent/40"></textarea>
+                <label for="c-message" class="block text-[12.5px] font-medium text-ink mb-1">Scope or Questions</label>
+                <textarea id="c-message" rows="3" placeholder="Deployment preference (on-prem / air-gap / cloud), scope, or timeline..." class="w-full px-3.5 py-2.5 rounded-md border border-hairline bg-warm text-[14px] focus:outline-none focus:ring-2 focus:ring-accent/40"></textarea>
               </div>
 
               <label class="flex items-start gap-2.5 text-[13px] text-muted cursor-pointer pt-1">
@@ -145,32 +113,56 @@
               </label>
 
               <div class="pt-2 flex flex-wrap items-center gap-3">
-                <button type="submit" class="bg-accent hover:bg-accent-hover text-white text-[14.5px] font-medium rounded-md px-6 py-3 shadow-sm transition-colors">
+                <button type="submit" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-6 py-3 shadow-sm transition-colors">
                   Prepare Enquiry Email
                 </button>
                 <a href="mailto:info@serenyax.com" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14px] font-medium rounded-md px-5 py-3 transition-colors">
-                  Email info@serenyax.com Directly
+                  Email info@serenyax.com
                 </a>
               </div>
             </form>
           </div>
 
-          <!-- CONFIRMATION PANEL -->
           <div id="contact-ready-panel" class="hidden py-4">
             <div class="w-12 h-12 rounded-full bg-accent-soft text-accent font-mono text-[16px] font-bold flex items-center justify-center mb-4">OK</div>
-            <h3 class="font-serif text-[26px] text-ink mb-2">Your structured enquiry is ready.</h3>
-            <p class="text-[14px] text-muted mb-5">Click <strong class="text-ink">Open in Email App</strong> to launch your mail client pre-addressed to <strong class="text-ink">info@serenyax.com</strong>, or copy the formatted brief below.</p>
-            <pre id="contact-brief-preview" class="bg-warm border border-hairline rounded-xl p-4 font-mono text-[12px] text-ink whitespace-pre-wrap mb-5"></pre>
+            <h3 class="font-serif text-[25px] text-ink mb-2">Your structured enquiry is ready.</h3>
+            <p class="text-[14px] text-muted mb-4">Open your email app pre-addressed to <strong class="text-ink">info@serenyax.com</strong> or copy the formatted brief below.</p>
+            <pre id="contact-brief-preview" class="bg-warm border border-hairline rounded-xl p-4 font-mono text-[12px] text-ink whitespace-pre-wrap break-words mb-5"></pre>
             <div class="flex flex-wrap items-center gap-3">
               <a id="contact-mailto-btn" href="mailto:info@serenyax.com" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-6 py-3 shadow-sm transition-colors">
                 Open in Email App
               </a>
               <button type="button" onclick="copyContactBrief()" id="copy-brief-btn" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14px] font-medium rounded-md px-5 py-3 transition-colors">
-                Copy Formatted Brief
+                Copy Brief
               </button>
               <button type="button" onclick="resetContactForm()" class="text-[13.5px] text-muted hover:text-ink underline px-2 py-2">
-                Edit Details
+                Edit
               </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- DIRECT CONTACT + 3-STEP RESPONSE FLOW (order-2 lg:order-1) -->
+        <div class="order-2 lg:order-1 lg:col-span-5 space-y-5">
+          <div class="bg-surface border border-hairline rounded-2xl p-5 sm:p-6 shadow-sm">
+            <h2 class="font-serif text-[23px] text-ink mb-2">Official Contact</h2>
+            <p class="text-[13.5px] text-muted mb-3">For all product demos, assessments, PQC, AI pilots, or advisory enquiries:</p>
+            <div class="rounded-xl bg-warm border border-hairline p-4">
+              <div class="text-[11.5px] font-mono text-muted mb-1">ALL ENQUIRIES</div>
+              <a href="mailto:info@serenyax.com" class="font-mono text-[16px] font-semibold text-accent hover:underline">info@serenyax.com</a>
+            </div>
+          </div>
+
+          <div class="bg-console text-warm border border-console-border rounded-2xl p-5 sm:p-6 shadow-lg space-y-3">
+            <div class="font-mono text-[10.5px] text-[#F4A381] font-bold">WHAT HAPPENS NEXT</div>
+            <div class="p-3.5 rounded-xl bg-console-card border border-console-border text-[13px] text-[#D6CEC5]">
+              <strong class="text-warm block">01 | 1-Business-Day Review</strong>Principal architects review your note directly.
+            </div>
+            <div class="p-3.5 rounded-xl bg-console-card border border-console-border text-[13px] text-[#D6CEC5]">
+              <strong class="text-warm block">02 | Zero Sales Hand-Offs</strong>Meet directly with offensive, PKI/PQC &amp; AI leads.
+            </div>
+            <div class="p-3.5 rounded-xl bg-console-card border border-console-border text-[13px] text-[#D6CEC5]">
+              <strong class="text-warm block">03 | Mutual NDA Ready</strong>Handled under strict confidentiality from day one.
             </div>
           </div>
         </div>
@@ -248,7 +240,7 @@
       navigator.clipboard.writeText(latestBriefText).then(() => {
         const b = document.getElementById('copy-brief-btn');
         b.textContent = 'Copied to Clipboard';
-        setTimeout(() => { b.textContent = 'Copy Formatted Brief'; }, 2200);
+        setTimeout(() => { b.textContent = 'Copy Brief'; }, 2200);
       });
     }
 

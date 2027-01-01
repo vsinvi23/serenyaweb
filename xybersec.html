@@ -6,7 +6,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=10" />
   <link rel="shortcut icon" href="./favicon.ico?v=10" />
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=10" />
-  <title>XyberSec - Standalone Sovereign Unified SOC Platform | SerenyaX</title>
+  <title>XyberSec (Launching Soon) - Endpoint Telemetry, Observability &amp; Sovereign SOC | SerenyaX</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,145 +22,395 @@
   <div id="site-header"><header class="sticky top-0 z-40 w-full bg-[#FAF7F2]/95 border-b border-[#E6DFD5]"><div style="max-width:1360px;margin:0 auto;padding:0 24px;height:76px;display:flex;align-items:center;"><a href="./index.html" aria-label="SerenyaX Home" style="display:flex;align-items:center;flex-shrink:0;"><img src="./serenyax-logo.png" alt="SerenyaX" width="139" height="40" style="height:38px;width:auto;display:block;" /></a></div></header></div>
 
   <main>
-    <!-- Hero -->
+    <!-- =====================================================================
+         HERO: CONCISE MOBILE-FIRST SOVEREIGN SOC OVERVIEW (LAUNCHING SOON)
+    ====================================================================== -->
     <section class="border-b border-hairline arch-grid-bg">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-14 sm:py-20">
-        <div class="max-w-[920px]">
-          <div class="mb-4">
-            <span class="font-mono text-[10px] font-semibold px-2.5 py-0.5 rounded-full bg-accent-soft text-accent border border-accent/30">Launching Soon</span>
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-10 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7">
+            <div class="mb-3">
+              <span class="px-2.5 py-1 rounded-full bg-accent text-white font-mono text-[10px] font-semibold">Launching Soon | Standalone Sovereign SOC</span>
+            </div>
+            <h1 class="font-serif text-[34px] sm:text-[48px] lg:text-[54px] leading-[1.06] text-ink mb-4">
+              Endpoint signal to <em class="text-accent italic font-normal">surgical restriction control.</em>
+            </h1>
+            <p class="text-[15.5px] sm:text-[16.5px] text-muted leading-relaxed max-w-[650px] mb-6">
+              Standalone on-premises security operations platform turning deep endpoint telemetry into contextual intelligence, full-lineage observability, and precision restriction controls - inside your own walls.
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <button type="button" onclick="openPortalModal('waitlist')" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-6 py-3 shadow-sm transition-colors">
+                Join Early-Access Waitlist
+              </button>
+              <a href="#endpoint-precision" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14px] font-medium rounded-md px-4 py-3 transition-colors">
+                Endpoint Precision Flow
+              </a>
+              <a href="#modules" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14px] font-medium rounded-md px-4 py-3 transition-colors">
+                9 Modules
+              </a>
+            </div>
           </div>
-          <h1 class="font-serif text-[36px] sm:text-[50px] lg:text-[58px] leading-[1.07] text-ink mb-5">
-            Run your entire SOC <em class="text-accent italic font-normal">inside your own walls.</em>
-          </h1>
-          <p class="text-[17px] leading-[1.6] text-muted max-w-[780px] mb-8">
-            <strong class="text-ink font-medium">XyberSec</strong> is SerenyaX's standalone multi-tenant Security Operations Platform (independent of CertAxis CLM, with optional webhook interoperability). It brings SIEM, Endpoint DLP, UEBA, Vulnerability &amp; Exposure Management, XDR/EDR, NDR, SOAR, and an on-premises AI Copilot together on one data model.
-          </p>
-          <div class="flex flex-wrap gap-3.5">
-            <button type="button" onclick="openPortalModal('waitlist')" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[14.5px] font-medium rounded-md px-6 py-3.5 shadow-sm transition-colors">
-              Scope an Early-Access Pilot
-            </button>
-            <a href="#modules" class="inline-flex items-center gap-2 bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14.5px] font-medium rounded-md px-5 py-3.5 transition-colors">
-              Inspect All 9 Modules
-            </a>
+
+          <div class="lg:col-span-5 grid grid-cols-2 gap-3.5">
+            <div class="bg-surface border border-hairline rounded-2xl p-4 shadow-sm">
+              <div class="font-mono text-[20px] sm:text-[22px] font-semibold text-accent">Endpoint-Led</div>
+              <div class="text-[12.5px] text-muted mt-1">Process, privilege, DLP &amp; socket sensors</div>
+            </div>
+            <div class="bg-surface border border-hairline rounded-2xl p-4 shadow-sm">
+              <div class="font-mono text-[20px] sm:text-[22px] font-semibold text-ink">Zero Egress</div>
+              <div class="text-[12.5px] text-muted mt-1">On-prem Docker or air-gap bundle</div>
+            </div>
+            <div class="bg-accent-soft border border-accent/25 rounded-2xl p-4 shadow-sm">
+              <div class="font-mono text-[20px] sm:text-[22px] font-semibold text-accent">Local AI</div>
+              <div class="text-[12.5px] text-ink mt-1">Automatic PII redaction before triage</div>
+            </div>
+            <div class="bg-quantum-soft border border-quantum/25 rounded-2xl p-4 shadow-sm">
+              <div class="font-mono text-[20px] sm:text-[22px] font-semibold text-quantum">Surgical</div>
+              <div class="text-[12.5px] text-ink mt-1">Least-privilege &amp; single-process control</div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Dark AI Triage Console -->
-    <section class="bg-console text-warm py-16 sm:py-20">
+    <!-- =====================================================================
+         SECTION 01: ENDPOINT TELEMETRY -> INTELLIGENCE -> OBSERVABILITY -> PRECISION RESTRICTION
+    ====================================================================== -->
+    <section id="endpoint-precision" class="scroll-mt-24 py-12 sm:py-18 border-b border-hairline bg-surface">
       <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
-        <h2 class="font-serif text-[30px] sm:text-[38px] text-warm mb-8">Every correlated signal, triaged in seconds - with PII redacted locally.</h2>
-        <div class="bg-console-card border border-console-border rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
-          <div class="lg:col-span-5 border-b lg:border-b-0 lg:border-r border-console-border p-5 space-y-2.5">
-            <button type="button" onclick="selectAlert(0)" class="alert-item w-full text-left p-4 rounded-xl border border-accent bg-[#2B241E]">
-              <div class="font-mono text-[10px] text-[#F4A381] uppercase mb-1">Risk 88 / High | Kerberos + NDR</div>
-              <div class="text-[14px] font-semibold text-warm">Anomalous Kerberos Ticket + Outbound Beacon</div>
+        <div class="max-w-[820px] mb-7">
+          <h2 class="font-serif text-[28px] sm:text-[38px] text-ink leading-[1.1]">
+            How endpoint data triggers <em class="text-accent italic font-normal">intelligence, observability &amp; precision restriction.</em>
+          </h2>
+          <p class="text-[14.5px] text-muted mt-1.5">
+            Instead of noisy alerts or blunt machine-wide lockouts, XyberSec turns granular endpoint telemetry into targeted, reversible enforcement.
+          </p>
+        </div>
+
+        <!-- Mobile-Native Stacked Flow (< lg) -->
+        <div class="lg:hidden space-y-2 mb-6">
+          <div class="rounded-2xl bg-warm border border-accent/40 p-4">
+            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-accent"><span>01 | ENDPOINT SENSOR DATA</span><span>REAL-TIME</span></div>
+            <div class="font-serif text-[18.5px] text-ink mt-1">Process, Privilege, File &amp; Socket Stream</div>
+            <p class="text-[12.5px] text-muted mt-1">Captures local admin token use, child processes, CLI/PowerShell, DLL loads, USB/print/clipboard/browser uploads (with Hindi/EN OCR) &amp; outbound sockets.</p>
+          </div>
+          <div class="flex justify-center" aria-hidden="true"><svg width="22" height="20" viewBox="0 0 22 20"><line x1="11" y1="1" x2="11" y2="14" stroke="#C85A32" stroke-width="2" class="flow-dash"/><path d="M 6 12 L 11 19 L 16 12 Z" fill="#C85A32"/></svg></div>
+
+          <div class="rounded-2xl bg-warm border border-hairline p-4">
+            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-accent"><span>02 | CONTEXTUAL INTELLIGENCE</span><span>ENRICHED</span></div>
+            <div class="font-serif text-[18.5px] text-ink mt-1">UEBA, Threat Intel &amp; PII-Redacted AI</div>
+            <p class="text-[12.5px] text-muted mt-1">Correlates endpoint events against user/peer baselines, CISA KEV &amp; MISP indicators, and local AI risk scoring to eliminate false positives.</p>
+          </div>
+          <div class="flex justify-center" aria-hidden="true"><svg width="22" height="20" viewBox="0 0 22 20"><line x1="11" y1="1" x2="11" y2="14" stroke="#C85A32" stroke-width="2" class="flow-dash"/><path d="M 6 12 L 11 19 L 16 12 Z" fill="#C85A32"/></svg></div>
+
+          <div class="rounded-2xl bg-warm border border-hairline p-4">
+            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-quantum"><span>03 | DEEP OBSERVABILITY</span><span>FULL LINEAGE</span></div>
+            <div class="font-serif text-[18.5px] text-ink mt-1">Identity -&gt; Process -&gt; File -&gt; Network Graph</div>
+            <p class="text-[12.5px] text-muted mt-1">Reconstructs exact parent-child process trees, lateral NDR hops, sensitive data touchpoints &amp; chronological MITRE ATT&amp;CK timelines.</p>
+          </div>
+          <div class="flex justify-center" aria-hidden="true"><svg width="22" height="20" viewBox="0 0 22 20"><line x1="11" y1="1" x2="11" y2="14" stroke="#1D4E3E" stroke-width="2" class="flow-dash"/><path d="M 6 12 L 11 19 L 16 12 Z" fill="#1D4E3E"/></svg></div>
+
+          <div class="rounded-2xl bg-quantum-soft border-2 border-quantum/35 p-4">
+            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-quantum"><span>04 | PRECISION RESTRICTION</span><span>SURGICAL</span></div>
+            <div class="font-serif text-[18.5px] text-ink mt-1">Least-Disruptive Enforcement</div>
+            <p class="text-[12.5px] text-ink mt-1">Strips excessive local admin tokens, kills only the rogue process tree, quarantines staged files, blocks USB/egress channel, or triggers human-gated 4h isolate.</p>
+          </div>
+        </div>
+
+        <!-- Desktop 4-Stage SVG Flow (lg+) -->
+        <div class="hidden lg:block bg-warm border border-hairline rounded-2xl p-5 shadow-sm mb-6">
+          <svg viewBox="0 0 1200 215" class="w-full h-auto block select-none" role="img" aria-label="Endpoint telemetry to intelligence, observability, and precision restriction control">
+            <defs>
+              <marker id="epArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C85A32" /></marker>
+              <marker id="epQArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4E3E" /></marker>
+            </defs>
+
+            <line x1="274" y1="108" x2="314" y2="108" stroke="#C85A32" stroke-width="2.2" class="flow-dash" marker-end="url(#epArr)" />
+            <line x1="574" y1="108" x2="614" y2="108" stroke="#C85A32" stroke-width="2.2" class="flow-dash" marker-end="url(#epArr)" />
+            <line x1="874" y1="108" x2="914" y2="108" stroke="#1D4E3E" stroke-width="2.4" class="flow-dash" marker-end="url(#epQArr)" />
+
+            <rect x="14" y="18" width="258" height="178" rx="16" fill="#FDF3EF" stroke="#C85A32" stroke-width="1.8" />
+            <text x="32" y="46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#C85A32">01 | ENDPOINT TELEMETRY</text>
+            <text x="32" y="74" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="600" fill="#1C1917">Granular Sensor Stream</text>
+            <text x="32" y="100" font-family="Inter, sans-serif" font-size="12" fill="#57534E">- Local admin token elevation</text>
+            <text x="32" y="120" font-family="Inter, sans-serif" font-size="12" fill="#57534E">- Process, CLI, PowerShell &amp; DLLs</text>
+            <text x="32" y="140" font-family="Inter, sans-serif" font-size="12" fill="#57534E">- USB, clipboard, print &amp; OCR</text>
+            <text x="32" y="174" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#C85A32">Sub-second kernel/user events</text>
+
+            <rect x="316" y="18" width="256" height="178" rx="16" fill="#FFFFFF" stroke="#E6DFD5" stroke-width="1.6" />
+            <text x="334" y="46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#C85A32">02 | INTELLIGENCE ENGINE</text>
+            <text x="334" y="74" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="600" fill="#1C1917">Contextual Enrichment</text>
+            <text x="334" y="100" font-family="Inter, sans-serif" font-size="12" fill="#57534E">- UEBA peer &amp; privilege baselines</text>
+            <text x="334" y="120" font-family="Inter, sans-serif" font-size="12" fill="#57534E">- MISP, OTX, EPSS &amp; CISA KEV</text>
+            <text x="334" y="140" font-family="Inter, sans-serif" font-size="12" fill="#57534E">- PII-redacted local AI scoring</text>
+            <text x="334" y="174" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#57534E">Separates admin work vs attack</text>
+
+            <rect x="616" y="18" width="256" height="178" rx="16" fill="#FFFFFF" stroke="#E6DFD5" stroke-width="1.6" />
+            <text x="634" y="46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#1D4E3E">03 | DEEP OBSERVABILITY</text>
+            <text x="634" y="74" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="600" fill="#1C1917">End-to-End Lineage</text>
+            <text x="634" y="100" font-family="Inter, sans-serif" font-size="12" fill="#57534E">- User -&gt; Admin -&gt; Process tree</text>
+            <text x="634" y="120" font-family="Inter, sans-serif" font-size="12" fill="#57534E">- Touched files &amp; East-West NDR</text>
+            <text x="634" y="140" font-family="Inter, sans-serif" font-size="12" fill="#57534E">- Live MITRE ATT&amp;CK kill-chain</text>
+            <text x="634" y="174" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4E3E">Complete forensic blast radius</text>
+
+            <rect x="916" y="18" width="270" height="178" rx="16" fill="#EEF5F1" stroke="#1D4E3E" stroke-width="2" />
+            <text x="934" y="46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#1D4E3E">04 | PRECISION RESTRICTION</text>
+            <text x="934" y="74" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="600" fill="#1C1917">Surgical Control</text>
+            <text x="934" y="100" font-family="Inter, sans-serif" font-size="12" fill="#1C1917">- Strip rogue local admin rights</text>
+            <text x="934" y="120" font-family="Inter, sans-serif" font-size="12" fill="#1C1917">- Kill single PID &amp; block USB/upload</text>
+            <text x="934" y="140" font-family="Inter, sans-serif" font-size="12" fill="#1C1917">- Human-gated 4h host isolation</text>
+            <text x="934" y="174" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#1D4E3E">Zero healthy-app disruption</text>
+          </svg>
+        </div>
+
+        <!-- Interactive 3-Scenario Endpoint Precision Switcher -->
+        <div class="bg-warm border border-hairline rounded-2xl p-5 sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <span class="font-mono text-[10.5px] font-bold text-ink">TAP AN ENDPOINT SCENARIO TO SEE PRECISION RESTRICTION IN ACTION</span>
+            <span class="font-mono text-[10.5px] text-quantum font-semibold">Least-Disruptive Containment</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-4">
+            <button type="button" onclick="selectEpScenario(0)" class="ep-sc-btn text-left rounded-xl p-3.5 border border-accent bg-accent text-white transition-colors">
+              <div class="font-mono text-[9.5px] font-bold opacity-90">SCENARIO 01</div>
+              <div class="font-serif text-[16px] mt-0.5">Unrestricted Local Admin Link</div>
             </button>
-            <button type="button" onclick="selectAlert(1)" class="alert-item w-full text-left p-4 rounded-xl border border-console-border bg-console/60">
-              <div class="font-mono text-[10px] text-[#E6A082] uppercase mb-1">Risk 81 / High | DLP + DPDP 72h</div>
-              <div class="text-[14px] font-semibold text-warm">Hindi/English OCR Match in Encrypted Archive Upload</div>
+            <button type="button" onclick="selectEpScenario(1)" class="ep-sc-btn text-left rounded-xl p-3.5 border border-hairline bg-surface text-ink hover:border-accent transition-colors">
+              <div class="font-mono text-[9.5px] font-bold text-accent">SCENARIO 02</div>
+              <div class="font-serif text-[16px] mt-0.5">Sensitive KYC USB / Web Egress</div>
             </button>
-            <button type="button" onclick="selectAlert(2)" class="alert-item w-full text-left p-4 rounded-xl border border-console-border bg-console/60">
-              <div class="font-mono text-[10px] text-[#95D5B2] uppercase mb-1">Risk 68 / Medium | UEBA + XDR</div>
-              <div class="text-[14px] font-semibold text-warm">Impossible Travel + Privileged Role Elevation</div>
+            <button type="button" onclick="selectEpScenario(2)" class="ep-sc-btn text-left rounded-xl p-3.5 border border-hairline bg-surface text-ink hover:border-accent transition-colors">
+              <div class="font-mono text-[9.5px] font-bold text-accent">SCENARIO 03</div>
+              <div class="font-serif text-[16px] mt-0.5">Fileless PowerShell C2 Beacon</div>
             </button>
           </div>
-          <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
+          <div id="ep-sc-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-[12.5px]"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02: INTERACTIVE AI TRIAGE & APPROVAL-GATE CONSOLE
+    ====================================================================== -->
+    <section id="console" class="scroll-mt-24 bg-console text-warm py-12 sm:py-18 border-b border-console-border">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="mb-6">
+          <h2 class="font-serif text-[28px] sm:text-[38px] text-warm leading-[1.1]">
+            24x7 sovereign SOC console - <em class="text-[#F4A381] italic font-normal">with human sign-off.</em>
+          </h2>
+          <p class="text-[14.5px] text-[#D6CEC5] mt-1.5">Tap any correlated incident below to preview PII-redacted local AI triage and SOAR gating.</p>
+        </div>
+
+        <div class="rounded-2xl border border-console-border bg-console-card p-5 sm:p-6 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div class="lg:col-span-5 space-y-2.5">
+            <div class="font-mono text-[10.5px] uppercase text-[#A8A096]">Correlated Incidents (Tap to Inspect)</div>
+            <button type="button" onclick="selectAlert(0)" class="alert-item w-full text-left p-3.5 rounded-xl border border-accent bg-[#2B241E]">
+              <div class="flex flex-wrap items-center justify-between gap-1 font-mono text-[10.5px] text-[#F4A381]"><span>CRITICAL | ENDPOINT + NDR</span><span>92</span></div>
+              <div class="text-[13.5px] font-medium text-warm mt-1">Local Admin Token Abuse + 60s HTTPS Beacon</div>
+            </button>
+            <button type="button" onclick="selectAlert(1)" class="alert-item w-full text-left p-3.5 rounded-xl border border-console-border bg-console/60 hover:border-accent/60">
+              <div class="flex flex-wrap items-center justify-between gap-1 font-mono text-[10.5px] text-amber-300"><span>HIGH | DLP + DPDP 72H</span><span>84</span></div>
+              <div class="text-[13.5px] font-medium text-warm mt-1">Hindi/English OCR Match on Encrypted KYC Archive</div>
+            </button>
+            <button type="button" onclick="selectAlert(2)" class="alert-item w-full text-left p-3.5 rounded-xl border border-console-border bg-console/60 hover:border-accent/60">
+              <div class="flex flex-wrap items-center justify-between gap-1 font-mono text-[10.5px] text-emerald-300"><span>HIGH | UEBA + KEV</span><span>78</span></div>
+              <div class="text-[13.5px] font-medium text-warm mt-1">Impossible Travel + Unpatched Edge KEV Probe</div>
+            </button>
+          </div>
+
+          <div class="lg:col-span-7 bg-console rounded-xl border border-console-border p-4 sm:p-5 flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between mb-2">
-                <span class="font-mono text-[10.5px] uppercase text-[#F4A381] font-semibold">AI Copilot Summary (Local Hardware)</span>
-                <span class="font-mono text-[10px] text-emerald-300 bg-emerald-500/15 px-2 py-0.5 rounded">APPROVAL GATE ENABLED</span>
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-console-border">
+                <span class="font-mono text-[10.5px] text-emerald-400">ON-PREM AI COPILOT | PII REDACTED</span>
+                <span class="font-mono text-[10.5px] text-[#A8A096]">MITRE: T1204 + T1071</span>
               </div>
-              <h3 id="triage-title" class="font-serif text-[24px] text-warm mb-4">Anomalous Kerberos Ticket + Outbound Beacon</h3>
-              <p id="triage-narrative" class="text-[14px] text-[#D6CEC5] leading-relaxed bg-console/70 border border-console-border rounded-xl p-4 mb-5">
-                Service account svc-billing-04 requested an anomalous Kerberos TGT outside its maintenance window, followed by periodic HTTPS beaconing from FIN-WKSTN-19 detected via Zeek flow analytics.
+              <h3 id="triage-title" class="font-serif text-[20px] text-warm mb-2">Local Admin Token Abuse + 60s HTTPS Beacon</h3>
+              <p id="triage-narrative" class="text-[13.5px] text-[#D6CEC5] leading-relaxed">
+                Endpoint sensor caught browser-spawned dropper inheriting local admin token on <code class="text-[#F4A381]">[REDACTED_HOST_14]</code>, followed by 60s HTTPS beaconing on Zeek NDR. Precision control killed child PID, revoked local admin token, and queued 4h host isolation for analyst approval.
               </p>
             </div>
-            <div>
-              <button type="button" onclick="document.getElementById('playbook-feedback').textContent='[APPROVAL GATE] SOAR host isolation queued for analyst sign-off (4h auto-revert safeguard).'" class="bg-accent hover:bg-accent-hover text-white text-[13px] font-medium rounded-md px-4 py-2.5">
-                Queue Host Isolation (Preview)
-              </button>
-              <div id="playbook-feedback" class="mt-3 font-mono text-[11.5px] text-[#F4A381]"></div>
+            <div class="mt-4 pt-3.5 border-t border-console-border">
+              <div class="flex flex-wrap gap-2.5">
+                <button type="button" onclick="document.getElementById('playbook-feedback').textContent = '[PRECISION GATE] Rogue child PID terminated + local admin token stripped; 4h host isolation awaiting analyst sign-off.'" class="px-4 py-2 rounded-md bg-accent hover:bg-accent-hover text-white text-[12.5px] font-medium transition-colors">
+                  Preview Precision Restriction Gate
+                </button>
+                <button type="button" onclick="openPortalModal('waitlist')" class="px-4 py-2 rounded-md border border-console-border hover:border-warm text-warm text-[12.5px] transition-colors">
+                  Join Pilot Waitlist
+                </button>
+              </div>
+              <p id="playbook-feedback" class="font-mono text-[11px] text-emerald-400 mt-2 min-h-[16px]"></p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 9 Modules Detailed Grid -->
-    <section id="modules" class="scroll-mt-24 py-16 sm:py-22 bg-warm border-b border-hairline">
+    <!-- =====================================================================
+         SECTION 03: 9 MODULES ORGANIZED BY 3 ARCHITECTURAL LAYERS (ALL IDs KEPT)
+    ====================================================================== -->
+    <section id="modules" class="scroll-mt-24 py-12 sm:py-18 border-b border-hairline bg-warm">
       <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
-        <h2 class="font-serif text-[30px] sm:text-[40px] text-ink mb-9">Audited capabilities across the XyberSec stack.</h2>
+        <div class="mb-8">
+          <h2 class="font-serif text-[28px] sm:text-[38px] text-ink leading-[1.1]">
+            Nine unified modules - <em class="text-accent italic font-normal">three clear layers.</em>
+          </h2>
+          <p class="text-[14.5px] text-muted mt-1.5">Deploy modularly via Docker Compose profiles or as a complete air-gapped SOC stack.</p>
+        </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <article id="siem" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Module 01 | SIEM</span>
-            <h3 class="font-serif text-[22px] text-ink mt-2 mb-2">SIEM &amp; Sigma Correlation</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Syslog (RFC 3164/5424), CEF, Wazuh, Zeek, Suricata, AWS CloudTrail, Azure Activity &amp; GCP Audit ingest. Statistical z-score correlation and historical rule back-testing before enabling rules.</p>
-          </article>
+        <div class="mb-7">
+          <div class="font-mono text-[11px] font-bold text-accent mb-3">LAYER 01 | LOGS, NETWORK FLOWS &amp; EXPLOITABILITY</div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <article id="siem" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-[10px] font-semibold text-accent">01 | SIEM &amp; SIGMA</span>
+                <h3 class="font-serif text-[19.5px] text-ink mt-1 mb-1.5">Log Ingest &amp; Back-Testing</h3>
+                <p class="text-[13px] text-muted leading-relaxed">Normalizes Syslog, CEF, Zeek, Suricata &amp; AWS/Azure/GCP logs; back-tests Sigma rules on history before enabling.</p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-muted">Syslog | CEF | CloudTrail | Sigma</div>
+            </article>
 
-          <article id="dlp" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Module 02 | DLP</span>
-            <h3 class="font-serif text-[22px] text-ink mt-2 mb-2">Endpoint Data Loss Prevention</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">USB, clipboard, print, SMTP, browser chat &amp; screen capture monitors. 100+ PII/financial patterns, English &amp; Hindi OCR, encrypted archive detection &amp; 72-hour DPDP breach workflow.</p>
-          </article>
+            <article id="ndr" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-[10px] font-semibold text-accent">06 | NDR FLOWS</span>
+                <h3 class="font-serif text-[19.5px] text-ink mt-1 mb-1.5">East-West Flow Analytics</h3>
+                <p class="text-[13px] text-muted leading-relaxed">Detects C2 beaconing, SMB/RDP lateral movement &amp; anomalies across unmanaged segments with rolling PCAP.</p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-muted">NetFlow v5/v9 | IPFIX | Zeek | PCAP</div>
+            </article>
 
-          <article id="ueba" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Module 03 | UEBA</span>
-            <h3 class="font-serif text-[22px] text-ink mt-2 mb-2">Behavioural &amp; Insider Analytics</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Streaming random-cut-forest anomaly detection, peer-group comparison, GeoIP impossible travel, service-account detectors, and plain-language score explanations.</p>
-          </article>
+            <article id="vuln" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-[10px] font-semibold text-accent">04 | EXPOSURE TRIAGE</span>
+                <h3 class="font-serif text-[19.5px] text-ink mt-1 mb-1.5">CVSS + EPSS + CISA KEV</h3>
+                <p class="text-[13px] text-muted leading-relaxed">Ingests Qualys, Tenable &amp; OpenVAS findings and ranks real exploit risk by EPSS, KEV status &amp; asset tier.</p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-muted">Qualys | Tenable | EPSS | KEV</div>
+            </article>
+          </div>
+        </div>
 
-          <article id="vuln" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Module 04 | Exposure</span>
-            <h3 class="font-serif text-[22px] text-ink mt-2 mb-2">Vulnerability &amp; Attack Surface</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Ingest from Greenbone/OpenVAS, Qualys &amp; Tenable. Risk scoring combining CVSS, EPSS, CISA KEV &amp; asset criticality, plus external TLS expiry and open-port checks.</p>
-          </article>
+        <div class="mb-7">
+          <div class="font-mono text-[11px] font-bold text-quantum mb-3">LAYER 02 | ENDPOINT PRECISION, BEHAVIOUR &amp; DLP</div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <article id="xdr" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-[10px] font-semibold text-quantum">05 | XDR / EDR</span>
+                <h3 class="font-serif text-[19.5px] text-ink mt-1 mb-1.5">Lineage &amp; Surgical Control</h3>
+                <p class="text-[13px] text-muted leading-relaxed">Streams process/privilege telemetry into visual blast-radius graphs; kills rogue PIDs, strips local admin &amp; co-exists with EDRs.</p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-quantum">Admin Strip | PID Kill | 4h Isolate</div>
+            </article>
 
-          <article id="xdr" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Module 05 | XDR / EDR</span>
-            <h3 class="font-serif text-[22px] text-ink mt-2 mb-2">Extended Detection &amp; Response</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Cross-telemetry incidents joining SIEM, endpoint, network, identity &amp; DLP signals with blast radius and process trees. Operates alongside CrowdStrike, SentinelOne or osquery.</p>
-          </article>
+            <article id="ueba" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-[10px] font-semibold text-quantum">03 | UEBA</span>
+                <h3 class="font-serif text-[19.5px] text-ink mt-1 mb-1.5">Insider &amp; Privilege Graph</h3>
+                <p class="text-[13px] text-muted leading-relaxed">Streaming random-cut-forest baselines catch impossible travel, local admin drift &amp; hijacked service accounts.</p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-quantum">Peer Baselines | GeoIP | Risk Graph</div>
+            </article>
 
-          <article id="ndr" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Module 06 | NDR</span>
-            <h3 class="font-serif text-[22px] text-ink mt-2 mb-2">Network Detection (NDR)</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">NetFlow v5/v9, IPFIX &amp; sFlow collection plus Zeek, Suricata &amp; Snort integration for beaconing, lateral movement, worm propagation and DDoS.</p>
-          </article>
+            <article id="dlp" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-[10px] font-semibold text-quantum">02 | ENDPOINT DLP</span>
+                <h3 class="font-serif text-[19.5px] text-ink mt-1 mb-1.5">Hindi/EN OCR &amp; Channel Lock</h3>
+                <p class="text-[13px] text-muted leading-relaxed">Inspects USB, print, clipboard &amp; browser uploads across 100+ PII patterns; restricts only the violating channel + 72h DPDP draft.</p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-quantum">100+ PII Validators | OCR | DPDP 72h</div>
+            </article>
+          </div>
+        </div>
 
-          <article id="soar" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Module 07 | SOAR</span>
-            <h3 class="font-serif text-[22px] text-ink mt-2 mb-2">SOAR &amp; Case Management</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Conditional playbooks with mandatory human approval gates on destructive steps, FortiGate/PAN-OS action profiles, and Jira, ServiceNow, Slack, Teams &amp; PagerDuty sync.</p>
-          </article>
+        <div>
+          <div class="font-mono text-[11px] font-bold text-ink mb-3">LAYER 03 | HUMAN-GATED SOAR, LOCAL AI &amp; SIGNED AUDIT</div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <article id="soar" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-[10px] font-semibold text-accent">07 | SOAR &amp; WAR-ROOM</span>
+                <h3 class="font-serif text-[19.5px] text-ink mt-1 mb-1.5">Approval-Gated Playbooks</h3>
+                <p class="text-[13px] text-muted leading-relaxed">Orchestrates FortiGate/PAN-OS blocks and two-way Jira/ServiceNow sync behind mandatory human approval gates.</p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-muted">FortiGate | PAN-OS | Jira | ServiceNow</div>
+            </article>
 
-          <article id="copilot" class="scroll-mt-24 bg-surface border border-accent/40 bg-accent-soft/25 rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Module 08 | Local AI</span>
-            <h3 class="font-serif text-[22px] text-ink mt-2 mb-2">On-Premises AI Copilot</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Alert triage, incident summaries and Sigma rule drafting running on your own hardware. Personal data is redacted before prompts; containment still passes approval gates.</p>
-          </article>
+            <article id="copilot" class="scroll-mt-24 bg-accent-soft/60 border border-accent/30 rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-[10px] font-semibold text-accent">08 | LOCAL AI COPILOT</span>
+                <h3 class="font-serif text-[19.5px] text-ink mt-1 mb-1.5">PII-Redacted On-Prem AI</h3>
+                <p class="text-[13px] text-ink leading-relaxed">Runs on your own GPU/CPU hardware; automatically redacts PII before drafting Sigma rules and close-out summaries.</p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-accent/20 font-mono text-[10.5px] text-accent font-semibold">Private Hardware | Zero Data Egress</div>
+            </article>
 
-          <article id="platform" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Module 09 | Sovereign Core</span>
-            <h3 class="font-serif text-[22px] text-ink mt-2 mb-2">Deployment &amp; Threat Intel</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Modular Docker Compose profiles, hash-chained cryptographically signed audit records, MISP / AlienVault OTX / VirusTotal / GreyNoise enrichment, and air-gap bundle support.</p>
-          </article>
+            <article id="platform" class="scroll-mt-24 bg-surface border border-hairline rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-[10px] font-semibold text-ink">09 | SOVEREIGN CORE</span>
+                <h3 class="font-serif text-[19.5px] text-ink mt-1 mb-1.5">Signed Audit &amp; Multi-Tenant</h3>
+                <p class="text-[13px] text-muted leading-relaxed">Hash-chained signed audit records, MISP/OTX/GreyNoise threat enrichment &amp; isolated multi-tenant deployment.</p>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-muted">Signed Logs | MISP | Air-Gap Ready</div>
+            </article>
+          </div>
+        </div>
+
+        <div class="mt-7 bg-surface border border-hairline rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="font-mono text-[10px] text-accent font-semibold">ARCHITECTURE PAPER</span>
+            <h3 class="font-serif text-[19px] text-ink mt-0.5">Designing a Sovereign On-Premises SOC with PII-Redacted Local AI Triage</h3>
+          </div>
+          <a href="./article.html?id=sovereign-onprem-soc-pii-redacted-triage" target="_blank" rel="noopener" class="font-mono text-[11.5px] font-semibold text-accent hover:underline shrink-0">Read paper -&gt;</a>
         </div>
       </div>
     </section>
 
-    <!-- Related Architecture Paper & Insights -->
-    <section class="py-14 bg-panel/50">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-        <div class="max-w-[760px]">
-          <h2 class="font-serif text-[26px] text-ink">Read how XyberSec unifies SIEM, DLP, UEBA &amp; PII-redacted local AI triage.</h2>
-          <p class="text-[14px] text-muted mt-1">Explore our technical architecture paper detailing sovereign on-premises telemetry retention and human-gated containment.</p>
-        </div>
-        <div class="flex flex-wrap gap-3 shrink-0">
-          <button type="button" onclick="openPortalModal('waitlist')" class="bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-3 shadow-sm transition-colors">Join Launch Waitlist</button>
-          <a href="article.html?id=sovereign-onprem-soc-pii-redacted-triage" target="_blank" rel="noopener" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[13.5px] font-medium rounded-md px-5 py-3 transition-colors">Read Full Architecture Paper</a>
+    <!-- =====================================================================
+         ARCHITECTURAL CLOSING BANNER (3-STEP XYBERSEC PILOT FLOW)
+    ====================================================================== -->
+    <section class="py-12 sm:py-16 bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1C1613] via-[#2E1D16] to-[#7C3318] border border-[#C85A32]/45 shadow-2xl p-6 sm:p-10 lg:p-12 text-warm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 font-mono text-[11px] text-[#F6AD8E] mb-4">
+                <span class="w-2 h-2 rounded-full bg-[#95D5B2]"></span>
+                <span>Launching Soon | Early-Access Design Cohort</span>
+              </div>
+              <h2 class="font-serif text-[30px] sm:text-[42px] leading-[1.07] text-[#FAF7F2]">
+                Reserve your sovereign <em class="text-[#F6AD8E] italic font-normal">XyberSec pilot slot.</em>
+              </h2>
+              <p class="text-[14.5px] text-[#E6DFD5] mt-3 max-w-[520px]">
+                Validate endpoint precision controls and modular on-premises deployment directly with our core SOC engineers.
+              </p>
+              <div class="mt-6 flex flex-wrap items-center gap-3.5">
+                <button type="button" onclick="openPortalModal('waitlist')" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-semibold rounded-lg px-6 py-3.5 shadow-lg transition-colors">
+                  Join Launch Waitlist
+                </button>
+                <a href="./contact.html" class="border border-white/35 bg-white/10 hover:bg-white hover:text-ink text-white text-[14px] font-semibold rounded-lg px-5 py-3.5 transition-colors">
+                  Contact SerenyaX
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 rounded-2xl bg-[#14100E]/70 border border-white/15 p-5 sm:p-6">
+              <div class="font-mono text-[10.5px] text-[#F6AD8E] font-semibold mb-3">EARLY-ACCESS PILOT JOURNEY</div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="rounded-xl bg-white/[0.05] border border-white/12 p-3.5">
+                  <div class="font-mono text-[10px] text-[#F6AD8E] font-bold">01 | SIZING</div>
+                  <div class="font-serif text-[16px] text-[#FAF7F2] mt-1">Endpoint &amp; EPS</div>
+                  <p class="text-[12px] text-[#D6CEC5] mt-1">Map agents, NDR sensors &amp; GPU profile.</p>
+                </div>
+                <div class="rounded-xl bg-white/[0.05] border border-white/12 p-3.5">
+                  <div class="font-mono text-[10px] text-[#F6AD8E] font-bold">02 | SANDBOX</div>
+                  <div class="font-serif text-[16px] text-[#FAF7F2] mt-1">On-Prem Bundle</div>
+                  <p class="text-[12px] text-[#D6CEC5] mt-1">Deploy Docker or air-gap lab stack.</p>
+                </div>
+                <div class="rounded-xl bg-[#1D4E3E]/45 border border-[#95D5B2]/35 p-3.5">
+                  <div class="font-mono text-[10px] text-[#95D5B2] font-bold">03 | VALIDATE</div>
+                  <div class="font-serif text-[16px] text-[#FAF7F2] mt-1">Precision Gates</div>
+                  <p class="text-[12px] text-[#E6DFD5] mt-1">Test surgical admin/PID/DLP controls.</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -171,16 +421,66 @@
   <script>
     renderDemoShell('xybersec');
 
-    const alertsData = [
-      { title: 'Anomalous Kerberos Ticket + Outbound Beacon', narrative: 'Service account svc-billing-04 requested an anomalous Kerberos TGT outside its maintenance window, followed by periodic HTTPS beaconing from FIN-WKSTN-19 detected via Zeek flow analytics.' },
-      { title: 'Hindi/English OCR Match in Encrypted Archive Upload', narrative: 'Endpoint DLP OCR detected 142 regulated KYC records across Hindi and English scanned PDFs staged inside an archive. Upload blocked and 72-hour DPDP breach draft created.' },
-      { title: 'Impossible Travel + Privileged Role Elevation', narrative: 'UEBA flagged login from an unseen autonomous system (+46 anomaly score) followed within 90 seconds by IAM role elevation; correlated into one XDR blast-radius timeline.' }
+    const epScenarios = [
+      [
+        ['01 | ENDPOINT DATA', 'Browser spawns unsigned binary inheriting standing local admin token.'],
+        ['02 | INTELLIGENCE', 'UEBA flags first-seen binary + local admin privilege anomaly (+52 risk).'],
+        ['03 | OBSERVABILITY', 'Traces Mail Link -> Browser -> Dropper PID -> LSASS read attempt.'],
+        ['04 | PRECISION CONTROL', 'Kills dropper PID, strips standing local admin right & quarantines file.']
+      ],
+      [
+        ['01 | ENDPOINT DATA', 'Endpoint sensor inspects 95 scanned PDFs copied to USB & webmail upload.'],
+        ['02 | INTELLIGENCE', 'Hindi/English OCR matches regulated PAN & customer KYC checksums.'],
+        ['03 | OBSERVABILITY', 'Maps user session, source SMB share, file hashes & upload destination.'],
+        ['04 | PRECISION CONTROL', 'Blocks only USB/upload egress (user keeps working) + drafts 72h DPDP log.']
+      ],
+      [
+        ['01 | ENDPOINT DATA', 'Encoded PowerShell script block spawns outbound socket every 60 seconds.'],
+        ['02 | INTELLIGENCE', 'Sigma + MISP match C2 jitter pattern; Local AI summarizes redacted CLI.'],
+        ['03 | OBSERVABILITY', 'Joins endpoint script tree with East-West Zeek NDR SMB probe attempts.'],
+        ['04 | PRECISION CONTROL', 'Suspends PowerShell tree + firewall-blocks C2 IP; queues 4h host isolate.']
+      ]
     ];
+
+    function selectEpScenario(idx) {
+      const steps = epScenarios[idx];
+      if (!steps) return;
+      document.getElementById('ep-sc-grid').innerHTML = steps.map(([k, v], i) => `
+        <div class="rounded-xl ${i === 3 ? 'bg-quantum-soft border-quantum/35' : 'bg-surface border-hairline'} border p-3.5">
+          <div class="font-mono text-[10px] font-bold ${i === 3 ? 'text-quantum' : 'text-accent'}">${k}</div>
+          <p class="text-[12.5px] ${i === 3 ? 'text-ink font-medium' : 'text-muted'} mt-1 leading-relaxed">${v}</p>
+        </div>
+      `).join('');
+
+      document.querySelectorAll('.ep-sc-btn').forEach((btn, i) => {
+        const active = i === idx;
+        btn.className = active
+          ? 'ep-sc-btn text-left rounded-xl p-3.5 border border-accent bg-accent text-white transition-colors'
+          : 'ep-sc-btn text-left rounded-xl p-3.5 border border-hairline bg-surface text-ink hover:border-accent transition-colors';
+        const k = btn.querySelector('div:first-child');
+        if (k) k.className = active ? 'font-mono text-[9.5px] font-bold opacity-90' : 'font-mono text-[9.5px] font-bold text-accent';
+      });
+    }
+    selectEpScenario(0);
+
+    const alertsData = [
+      {
+        title: 'Local Admin Token Abuse + 60s HTTPS Beacon',
+        text: 'Endpoint sensor caught browser-spawned dropper inheriting local admin token on [REDACTED_HOST_14], followed by 60s HTTPS beaconing on Zeek NDR. Precision control killed child PID, revoked local admin token, and queued 4h host isolation for analyst approval.'
+      },
+      {
+        title: 'Hindi/English OCR Match on Encrypted KYC Archive',
+        text: 'Endpoint DLP OCR detected regulated PAN & KYC identifiers inside scanned PDFs staged into an encrypted archive upload, blocked only the upload channel, and auto-populated the 72-hour DPDP workflow.'
+      },
+      {
+        title: 'Impossible Travel + Unpatched Edge KEV Probe',
+        text: 'UEBA flagged unseen-ASN login (+46 risk delta) correlated with active CISA KEV probe telemetry on an internet-facing gateway - elevating incident priority to P1.'
+      }
+    ];
+
     function selectAlert(i) {
-      const a = alertsData[i];
-      if (!a) return;
-      document.getElementById('triage-title').textContent = a.title;
-      document.getElementById('triage-narrative').textContent = a.narrative;
+      document.getElementById('triage-title').textContent = alertsData[i].title;
+      document.getElementById('triage-narrative').textContent = alertsData[i].text;
       document.getElementById('playbook-feedback').textContent = '';
       document.querySelectorAll('.alert-item').forEach((el, idx) => {
         el.classList.toggle('border-accent', idx === i);

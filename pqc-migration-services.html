@@ -6,7 +6,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=10" />
   <link rel="shortcut icon" href="./favicon.ico?v=10" />
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=10" />
-  <title>PQC Migration Services &amp; Cryptographic Modernisation | SerenyaX</title>
+  <title>PQC Migration Services - CBOM, Hybrid TLS &amp; ML-DSA Cutover | SerenyaX</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,193 +17,262 @@
   <script>tailwind.config = window.SERENYA_TAILWIND_CONFIG;</script>
   <link rel="stylesheet" href="./site.css?v=9" />
 </head>
-<body class="bg-warm text-ink font-sans antialiased selection:bg-quantum-soft selection:text-quantum">
+<body class="bg-warm text-ink font-sans antialiased selection:bg-accent-soft selection:text-accent">
 
   <div id="site-header"><header class="sticky top-0 z-40 w-full bg-[#FAF7F2]/95 border-b border-[#E6DFD5]"><div style="max-width:1360px;margin:0 auto;padding:0 24px;height:76px;display:flex;align-items:center;"><a href="./index.html" aria-label="SerenyaX Home" style="display:flex;align-items:center;flex-shrink:0;"><img src="./serenyax-logo.png" alt="SerenyaX" width="139" height="40" style="height:38px;width:auto;display:block;" /></a></div></header></div>
 
   <main>
-    <!-- Hero -->
-    <section class="border-b border-hairline bg-gradient-to-b from-quantum-soft via-warm to-warm">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-14 sm:py-20">
-        <div class="max-w-[920px]">
-          <h1 class="font-serif text-[36px] sm:text-[50px] lg:text-[58px] leading-[1.07] text-ink mb-5">
-            Short-lived 47-day certificates are <em class="text-accent italic font-normal">the rehearsal for quantum.</em>
-          </h1>
-          <p class="text-[17px] leading-[1.6] text-muted max-w-[800px] mb-8">
-            Compressed public TLS validity windows and NIST post-quantum transition mandates converge on the exact same certificate and key estate. Build your CycloneDX Cryptographic Bill of Materials (CBOM) with <strong class="text-ink font-medium">CertAxis CLM (Live)</strong>, automate zero-touch rotation, and execute a phased post-quantum cutover guided by SerenyaX cryptography specialists.
-          </p>
-          <div class="flex flex-wrap gap-3.5">
-            <button type="button" onclick="openPortalModal('pqc')" class="bg-accent hover:bg-accent-hover text-white text-[14.5px] font-medium rounded-md px-6 py-3.5 shadow-sm transition-colors">
-              Request PQC Readiness Assessment
-            </button>
-            <a href="certaxis-clm.html" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14.5px] font-medium rounded-md px-5 py-3.5 transition-colors">
-              Inspect CertAxis CLM Platform
-            </a>
+    <!-- =====================================================================
+         HERO: 47-DAY CERTIFICATES + POST-QUANTUM MIGRATION
+    ====================================================================== -->
+    <section class="border-b border-hairline arch-grid-bg">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-10 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7">
+            <div class="mb-3">
+              <span class="px-2.5 py-1 rounded-full bg-quantum-soft text-quantum border border-quantum/25 font-mono text-[10px] font-semibold">NIST FIPS 203 (ML-KEM) | FIPS 204 (ML-DSA) | FIPS 205</span>
+            </div>
+            <h1 class="font-serif text-[34px] sm:text-[48px] lg:text-[54px] leading-[1.06] text-ink mb-4">
+              47-day certificates are the <em class="text-quantum italic font-normal">rehearsal for quantum.</em>
+            </h1>
+            <p class="text-[15.5px] text-muted leading-relaxed max-w-[640px] mb-6">
+              Pair SerenyaX cryptography specialists with CertAxis CLM to build CycloneDX CBOMs, score Harvest-Now-Decrypt-Later risk, pilot hybrid/ML-DSA certificates, and execute safe wave cutovers.
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <button type="button" onclick="openPortalModal('pqc')" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-5 py-3 shadow-sm transition-colors">
+                Start PQC Readiness Check
+              </button>
+              <a href="./certaxis-clm.html" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14px] font-medium rounded-md px-4 py-3 transition-colors">
+                Explore CertAxis CLM
+              </a>
+            </div>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- Five Structural Cryptographic Transition Stages (Date-Free & Evergreen) -->
-    <section class="py-14 sm:py-20 border-b border-hairline bg-surface">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9">
-          <div>
-            <h2 class="font-serif text-[30px] sm:text-[38px] text-ink">Why zero-touch cryptographic agility is an immediate baseline.</h2>
-          </div>
-          <span class="px-3 py-1 rounded-full bg-accent-soft border border-accent/25 font-mono text-[11px] font-semibold text-accent self-start">Harvest-Now-Decrypt-Later Active</span>
-        </div>
-
-        <ol class="grid grid-cols-1 md:grid-cols-5 gap-5">
-          <li class="rounded-2xl border-2 border-accent bg-accent-soft/40 p-5">
-            <div class="font-mono text-[11px] font-bold text-accent uppercase">STAGE 01 | BASELINE</div>
-            <h3 class="font-serif text-[21px] text-ink mt-2 mb-1.5">Inventory &amp; ACME</h3>
-            <p class="text-[13.5px] text-muted">Discover every RSA and ECDSA key, assign application owners, and replace manual CSRs with automated enrollment.</p>
-          </li>
-          <li class="rounded-2xl border border-hairline bg-warm p-5">
-            <div class="font-mono text-[11px] font-bold text-quantum uppercase">STAGE 02 | TLS PHASE I</div>
-            <h3 class="font-serif text-[21px] text-ink mt-2 mb-1.5">100-Day TLS Cap</h3>
-            <p class="text-[13.5px] text-muted">Public TLS certificate validity compresses to 100 days - exposing fragile spreadsheet and ticket-based ops.</p>
-          </li>
-          <li class="rounded-2xl border border-quantum/40 bg-quantum-soft/60 p-5">
-            <div class="font-mono text-[11px] font-bold text-quantum uppercase">STAGE 03 | TLS PHASE II</div>
-            <h3 class="font-serif text-[21px] text-ink mt-2 mb-1.5">47-Day TLS Cap</h3>
-            <p class="text-[13.5px] text-muted">Public TLS validity compresses to 47 days, making protocol-driven ACME v2 renewal mandatory to avoid outages.</p>
-          </li>
-          <li class="rounded-2xl border border-hairline bg-warm p-5">
-            <div class="font-mono text-[11px] font-bold text-ink uppercase">STAGE 04 | DEPRECATION</div>
-            <h3 class="font-serif text-[21px] text-ink mt-2 mb-1.5">Classical Crypto Sunset</h3>
-            <p class="text-[13.5px] text-muted">Quantum-vulnerable public-key primitives (RSA, ECDSA, ECDH) transition into formal standards deprecation.</p>
-          </li>
-          <li class="rounded-2xl border border-hairline bg-warm p-5">
-            <div class="font-mono text-[11px] font-bold text-ink uppercase">STAGE 05 | ENFORCEMENT</div>
-            <h3 class="font-serif text-[21px] text-ink mt-2 mb-1.5">Full PQC Mandate</h3>
-            <p class="text-[13.5px] text-muted">Classical public-key cryptography disallowed across regulated infrastructure in favour of FIPS 203/204/205 PQC.</p>
-          </li>
-        </ol>
-
-        <p class="mt-6 text-[13px] text-muted bg-panel/70 border border-hairline rounded-xl px-4 py-3">
-          <strong class="text-ink">Strategic takeaway:</strong> Long-lived financial, healthcare, judicial, and sovereign records face Harvest-Now-Decrypt-Later collection right now - making automated certificate rotation and hybrid PQC piloting an immediate architectural priority.
-        </p>
-      </div>
-    </section>
-
-    <!-- 10 Specialist PQC Migration Services + 8-Step Process -->
-    <section id="migration-services" class="scroll-mt-24 py-14 sm:py-20 border-b border-hairline bg-warm">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
-        <h2 class="font-serif text-[30px] sm:text-[38px] text-ink mb-3">Specialist PQC engagement areas - supported by CertAxis.</h2>
-        <p class="text-[14.5px] text-muted max-w-[760px] mb-9">While CertAxis provides cryptographic inventory, CBOM export, risk scoring, and a hybrid/ML-DSA Lab CA, SerenyaX specialists deliver hands-on migration engineering across your estate:</p>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5 mb-12">
-          <div class="bg-surface border border-hairline rounded-2xl p-5"><span class="font-mono text-[11px] text-quantum font-bold">01</span><h3 class="font-serif text-[19px] text-ink mt-1 mb-1.5">PQC Readiness Assessment</h3><p class="text-[13px] text-muted">Reviews current cryptographic posture and readiness of your certificate &amp; key estate.</p></div>
-          <div class="bg-surface border border-hairline rounded-2xl p-5"><span class="font-mono text-[11px] text-quantum font-bold">02</span><h3 class="font-serif text-[19px] text-ink mt-1 mb-1.5">Crypto Discovery &amp; Inventory</h3><p class="text-[13px] text-muted">Locates certificates, keys, and algorithms across cloud, K8s &amp; network endpoints.</p></div>
-          <div class="bg-surface border border-hairline rounded-2xl p-5"><span class="font-mono text-[11px] text-quantum font-bold">03</span><h3 class="font-serif text-[19px] text-ink mt-1 mb-1.5">CBOM Development</h3><p class="text-[13px] text-muted">Builds and analyses an exportable Cryptographic Bill of Materials for in-scope assets.</p></div>
-          <div class="bg-surface border border-hairline rounded-2xl p-5"><span class="font-mono text-[11px] text-quantum font-bold">04</span><h3 class="font-serif text-[19px] text-ink mt-1 mb-1.5">Quantum-Risk Prioritisation</h3><p class="text-[13px] text-muted">Ranks assets by Harvest-Now-Decrypt-Later shelf-life risk so high-impact systems move first.</p></div>
-          <div class="bg-surface border border-hairline rounded-2xl p-5"><span class="font-mono text-[11px] text-quantum font-bold">05</span><h3 class="font-serif text-[19px] text-ink mt-1 mb-1.5">PKI &amp; CA Modernisation</h3><p class="text-[13px] text-muted">Reviews CA hierarchies and designs operations supporting rapid algorithm agility.</p></div>
-          <div class="bg-surface border border-quantum/35 bg-quantum-soft/50 rounded-2xl p-5"><span class="font-mono text-[11px] text-quantum font-bold">06</span><h3 class="font-serif text-[19px] text-ink mt-1 mb-1.5">Hybrid &amp; PQC Lab Pilot</h3><p class="text-[13px] text-muted">Tests hybrid and ML-DSA certificates in a Lab CA against your proxies, JVMs &amp; clients.</p></div>
-          <div class="bg-surface border border-hairline rounded-2xl p-5"><span class="font-mono text-[11px] text-quantum font-bold">07</span><h3 class="font-serif text-[19px] text-ink mt-1 mb-1.5">Roadmap &amp; Architecture</h3><p class="text-[13px] text-muted">Produces a phased migration roadmap and target crypto-agile architecture.</p></div>
-          <div class="bg-surface border border-hairline rounded-2xl p-5"><span class="font-mono text-[11px] text-quantum font-bold">08</span><h3 class="font-serif text-[19px] text-ink mt-1 mb-1.5">Phased Rollout Support</h3><p class="text-[13px] text-muted">Hands-on specialist support alongside your infra and app teams during cutover.</p></div>
-          <div class="bg-surface border border-hairline rounded-2xl p-5"><span class="font-mono text-[11px] text-quantum font-bold">09</span><h3 class="font-serif text-[19px] text-ink mt-1 mb-1.5">Validation &amp; Rollback</h3><p class="text-[13px] text-muted">Defines handshake telemetry checks and tested rollback procedures for every wave.</p></div>
-          <div class="bg-surface border border-hairline rounded-2xl p-5"><span class="font-mono text-[11px] text-quantum font-bold">10</span><h3 class="font-serif text-[19px] text-ink mt-1 mb-1.5">Governance &amp; Evidence</h3><p class="text-[13px] text-muted">Establishes regulator-ready audit evidence and board progress scorecards.</p></div>
-        </div>
-
-        <!-- 8-Step Process + Preparation Checklist -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          <div class="lg:col-span-8 bg-surface border border-hairline rounded-2xl p-6 sm:p-7">
-            <div class="font-mono text-[11px] uppercase tracking-[0.12em] text-quantum font-semibold mb-4">8-Step Engagement Process</div>
-            <ol class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-              <li class="border-t-2 border-quantum pt-3"><span class="font-mono text-[10.5px] text-quantum font-bold">01</span><div class="font-serif text-[19px] text-ink">Assess</div></li>
-              <li class="border-t-2 border-quantum pt-3"><span class="font-mono text-[10.5px] text-quantum font-bold">02</span><div class="font-serif text-[19px] text-ink">Discover</div></li>
-              <li class="border-t-2 border-quantum pt-3"><span class="font-mono text-[10.5px] text-quantum font-bold">03</span><div class="font-serif text-[19px] text-ink">Prioritise</div></li>
-              <li class="border-t-2 border-quantum pt-3"><span class="font-mono text-[10.5px] text-quantum font-bold">04</span><div class="font-serif text-[19px] text-ink">Pilot</div></li>
-              <li class="border-t-2 border-quantum pt-3"><span class="font-mono text-[10.5px] text-quantum font-bold">05</span><div class="font-serif text-[19px] text-ink">Plan</div></li>
-              <li class="border-t-2 border-quantum pt-3"><span class="font-mono text-[10.5px] text-quantum font-bold">06</span><div class="font-serif text-[19px] text-ink">Migrate</div></li>
-              <li class="border-t-2 border-quantum pt-3"><span class="font-mono text-[10.5px] text-quantum font-bold">07</span><div class="font-serif text-[19px] text-ink">Validate</div></li>
-              <li class="border-t-2 border-quantum pt-3"><span class="font-mono text-[10.5px] text-quantum font-bold">08</span><div class="font-serif text-[19px] text-ink">Govern</div></li>
+          <!-- 5-Step Convergence Timeline Spine (Mobile Vertical / Desktop Compact) -->
+          <div class="lg:col-span-5 bg-surface border border-hairline rounded-2xl p-5 shadow-sm">
+            <div class="font-mono text-[10.5px] font-bold text-quantum mb-3">CRYPTOGRAPHIC CONVERGENCE PATH</div>
+            <ol class="space-y-2.5 text-[13px]">
+              <li class="flex items-center justify-between rounded-xl bg-warm border border-hairline px-3.5 py-2.5"><span><strong class="font-mono text-accent mr-2">01</strong>Full CBOM &amp; Owner Baseline</span><span class="font-mono text-[10px] text-accent font-semibold">START NOW</span></li>
+              <li class="flex items-center justify-between rounded-xl bg-warm border border-hairline px-3.5 py-2.5"><span><strong class="font-mono text-ink mr-2">02</strong>100-Day Public TLS Cap</span><span class="font-mono text-[10px] text-muted">ACME v2</span></li>
+              <li class="flex items-center justify-between rounded-xl bg-accent-soft/70 border border-accent/25 px-3.5 py-2.5"><span><strong class="font-mono text-accent mr-2">03</strong>47-Day Public TLS Cap</span><span class="font-mono text-[10px] text-accent font-semibold">ZERO-TOUCH</span></li>
+              <li class="flex items-center justify-between rounded-xl bg-warm border border-hairline px-3.5 py-2.5"><span><strong class="font-mono text-ink mr-2">04</strong>RSA &amp; ECDSA Deprecation</span><span class="font-mono text-[10px] text-muted">HYBRID TLS</span></li>
+              <li class="flex items-center justify-between rounded-xl bg-quantum-soft border border-quantum/30 px-3.5 py-2.5"><span><strong class="font-mono text-quantum mr-2">05</strong>Full PQC Enforcement</span><span class="font-mono text-[10px] text-quantum font-semibold">ML-KEM / DSA</span></li>
             </ol>
           </div>
-
-          <div class="lg:col-span-4 bg-panel/75 border border-hairline rounded-2xl p-6 sm:p-7">
-            <div class="font-mono text-[11px] uppercase tracking-[0.12em] text-accent font-semibold mb-3">What to Prepare for Scoping</div>
-            <ul class="space-y-2.5 text-[13.5px] text-ink">
-              <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> Certificate authorities currently in use</li>
-              <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> Approximate host &amp; certificate estate size</li>
-              <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> Cloud, on-premises, or hybrid deployment model</li>
-              <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> Regulatory or internal compliance priorities</li>
-            </ul>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- Illustrative CBOM (Date-Free Lifecycle Windows) -->
-    <section class="py-14 sm:py-20 bg-surface">
+    <!-- =====================================================================
+         INTERACTIVE 4-PHASE PQC WORKSTREAM EXPLORER (ALL 10 SERVICES COVERED)
+    ====================================================================== -->
+    <section id="migration-services" class="scroll-mt-24 py-12 sm:py-18 border-b border-hairline bg-warm">
       <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
-        <div class="bg-warm border border-hairline rounded-2xl overflow-hidden shadow-sm">
-          <div class="px-5 py-3 bg-panel border-b border-hairline flex items-center justify-between">
-            <span class="font-mono text-[11px] uppercase font-semibold text-ink">CBOM At A Glance (Illustrative Example)</span>
-            <a href="certaxis-clm.html" class="font-mono text-[11px] font-semibold text-quantum hover:underline">Powered by CertAxis</a>
+        <div class="mb-6">
+          <h2 class="font-serif text-[28px] sm:text-[38px] text-ink leading-[1.1]">
+            Ten specialist PQC workstreams - <em class="text-quantum italic font-normal">four execution phases.</em>
+          </h2>
+          <p class="text-[14.5px] text-muted mt-1.5">Tap any phase to inspect its engineering workstreams, deliverables, and CertAxis automation tie-in.</p>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 mb-6" role="tablist" aria-label="PQC migration phases">
+          <button type="button" onclick="selectPqcPhase(0)" class="pqc-ph-btn text-left rounded-xl p-3.5 border border-accent bg-accent text-white shadow-sm transition-colors">
+            <div class="font-mono text-[10px] font-bold opacity-90">PHASE 01</div>
+            <div class="font-serif text-[16.5px] mt-0.5">Discover &amp; CBOM</div>
+          </button>
+          <button type="button" onclick="selectPqcPhase(1)" class="pqc-ph-btn text-left rounded-xl p-3.5 border border-hairline bg-surface text-ink hover:border-accent transition-colors">
+            <div class="font-mono text-[10px] font-bold text-accent">PHASE 02</div>
+            <div class="font-serif text-[16.5px] mt-0.5">Prioritize &amp; PKI</div>
+          </button>
+          <button type="button" onclick="selectPqcPhase(2)" class="pqc-ph-btn text-left rounded-xl p-3.5 border border-hairline bg-surface text-ink hover:border-accent transition-colors">
+            <div class="font-mono text-[10px] font-bold text-quantum">PHASE 03</div>
+            <div class="font-serif text-[16.5px] mt-0.5">Hybrid Lab Pilot</div>
+          </button>
+          <button type="button" onclick="selectPqcPhase(3)" class="pqc-ph-btn text-left rounded-xl p-3.5 border border-hairline bg-surface text-ink hover:border-accent transition-colors">
+            <div class="font-mono text-[10px] font-bold text-quantum">PHASE 04</div>
+            <div class="font-serif text-[16.5px] mt-0.5">Cutover &amp; Audit</div>
+          </button>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-2xl p-5 sm:p-7 shadow-sm mb-8" aria-live="polite">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-hairline">
+            <h3 id="pqc-ph-title" class="font-serif text-[21px] sm:text-[25px] text-ink"></h3>
+            <span id="pqc-ph-engine" class="px-3 py-1 rounded-full bg-quantum-soft text-quantum font-mono text-[10.5px] font-semibold"></span>
           </div>
-          <div class="table-wrap">
-            <table class="w-full min-w-[640px] text-left text-[13.5px]">
-              <thead class="font-mono text-[11px] uppercase text-eyebrow border-b border-hairline bg-surface">
-                <tr>
-                  <th class="px-5 py-3">Asset</th>
-                  <th class="px-5 py-3">Type</th>
-                  <th class="px-5 py-3">Algorithm</th>
-                  <th class="px-5 py-3">Rotation Window</th>
-                  <th class="px-5 py-3">Owner</th>
-                  <th class="px-5 py-3">Quantum Status</th>
-                </tr>
-              </thead>
-              <tbody class="divide-y divide-hairline">
-                <tr>
-                  <td class="px-5 py-3 font-mono">web-portal.example.internal</td>
-                  <td class="px-5 py-3">Leaf TLS</td>
-                  <td class="px-5 py-3">RSA-2048</td>
-                  <td class="px-5 py-3">47-Day Auto-ACME</td>
-                  <td class="px-5 py-3">Payments team</td>
-                  <td class="px-5 py-3"><span class="px-2.5 py-0.5 rounded bg-accent-soft text-accent font-mono text-[11px] font-semibold">Priority Migrate</span></td>
-                </tr>
-                <tr>
-                  <td class="px-5 py-3 font-mono">device-auth-ca</td>
-                  <td class="px-5 py-3">Sub-CA</td>
-                  <td class="px-5 py-3">ECDSA P-256</td>
-                  <td class="px-5 py-3">Multi-Tier HSM CA</td>
-                  <td class="px-5 py-3">PKI team</td>
-                  <td class="px-5 py-3"><span class="px-2.5 py-0.5 rounded bg-quantum-soft text-quantum font-mono text-[11px] font-semibold">Plan Hybrid</span></td>
-                </tr>
-                <tr>
-                  <td class="px-5 py-3 font-mono">vpn-gateway</td>
-                  <td class="px-5 py-3">Gateway Cert</td>
-                  <td class="px-5 py-3">RSA-3072</td>
-                  <td class="px-5 py-3">90-Day Policy Cycle</td>
-                  <td class="px-5 py-3">Network team</td>
-                  <td class="px-5 py-3"><span class="px-2.5 py-0.5 rounded bg-panel text-ink font-mono text-[11px] font-semibold">Scheduled</span></td>
-                </tr>
-              </tbody>
-            </table>
+          <div id="pqc-ph-cards" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+        </div>
+
+        <!-- Mobile-Friendly Sample CBOM Asset Cards (Replaces Wide Horizontal Table!) -->
+        <div class="mb-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="font-serif text-[23px] text-ink">Sample CycloneDX CBOM Priority Triage</h3>
+            <span class="font-mono text-[11px] text-muted">Mobile-first asset cards | Exportable JSON</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="bg-surface border border-accent/35 rounded-2xl p-5">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="font-mono text-[11px] font-bold text-ink">payments-api.prod</span>
+                <span class="px-2 py-0.5 rounded bg-accent-soft text-accent font-mono text-[10px] font-bold">PRIORITY MIGRATE</span>
+              </div>
+              <p class="text-[13px] text-muted">Public TLS Ingress | RSA-2048 | 47-day ACME v2</p>
+              <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-accent">High HNDL shelf-life -&gt; Hybrid TLS wave 1</div>
+            </div>
+
+            <div class="bg-surface border border-hairline rounded-2xl p-5">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="font-mono text-[11px] font-bold text-ink">core-ledger-signing</span>
+                <span class="px-2 py-0.5 rounded bg-quantum-soft text-quantum font-mono text-[10px] font-bold">PLAN ML-DSA</span>
+              </div>
+              <p class="text-[13px] text-muted">HSM Signing Key | ECDSA P-256 | PKCS#11</p>
+              <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-quantum">Long-term audit signatures -&gt; FIPS 204 Lab</div>
+            </div>
+
+            <div class="bg-surface border border-hairline rounded-2xl p-5">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="font-mono text-[11px] font-bold text-ink">k8s-mesh-internal</span>
+                <span class="px-2 py-0.5 rounded bg-panel text-ink font-mono text-[10px] font-bold">SCHEDULED</span>
+              </div>
+              <p class="text-[13px] text-muted">Service Mesh mTLS | ECDSA P-256 | 24h ARI</p>
+              <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-muted">Crypto-agile via CertAxis internal ACME</div>
+            </div>
           </div>
         </div>
 
-        <!-- Related PQC Articles & Case Study (Open Full Page in New Tab) -->
-        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5">
-          <a href="article.html?id=cbom-hybrid-mldsa-financial-pilot" target="_blank" rel="noopener" class="block bg-warm border border-hairline hover:border-quantum rounded-2xl p-6 transition-all">
-            <span class="font-mono text-[10.5px] uppercase text-quantum font-semibold">Case Study | Opens in New Tab</span>
-            <h3 class="font-serif text-[21px] text-ink mt-1.5 mb-1.5">90-Day Cryptographic Bill of Materials (CBOM) &amp; Hybrid ML-DSA Pilot</h3>
-            <span class="font-mono text-[11.5px] font-semibold text-quantum">Read full case study</span>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <a href="./article.html?id=47-day-tls-pqc-rehearsal" target="_blank" rel="noopener" class="block bg-surface border border-hairline hover:border-accent rounded-2xl p-5 transition-colors">
+            <span class="font-mono text-[10px] text-accent font-semibold">TECHNICAL PLAYBOOK</span>
+            <h3 class="font-serif text-[19px] text-ink mt-1 mb-1">47-Day TLS Mandates Are the Rehearsal for Post-Quantum Cryptography</h3>
+            <span class="font-mono text-[11px] font-semibold text-accent">Read article -&gt;</span>
           </a>
-          <a href="article.html?id=47-day-tls-pqc-rehearsal" target="_blank" rel="noopener" class="block bg-warm border border-hairline hover:border-accent rounded-2xl p-6 transition-all">
-            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Technical Article | Opens in New Tab</span>
-            <h3 class="font-serif text-[21px] text-ink mt-1.5 mb-1.5">Short-Lived 47-Day TLS Certificates Are the Dress Rehearsal for PQC</h3>
-            <span class="font-mono text-[11.5px] font-semibold text-accent">Read full article</span>
+          <a href="./article.html?id=cbom-hybrid-mldsa-financial-pilot" target="_blank" rel="noopener" class="block bg-surface border border-hairline hover:border-quantum rounded-2xl p-5 transition-colors">
+            <span class="font-mono text-[10px] text-quantum font-semibold">CASE STUDY</span>
+            <h3 class="font-serif text-[19px] text-ink mt-1 mb-1">90-Day CycloneDX CBOM &amp; Hybrid ML-DSA Pilot in Financial Services</h3>
+            <span class="font-mono text-[11px] font-semibold text-quantum">Read case study -&gt;</span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ARCHITECTURAL CLOSING BANNER
+    ====================================================================== -->
+    <section class="py-12 sm:py-16 bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1C1613] via-[#2E1D16] to-[#7C3318] border border-[#C85A32]/45 shadow-2xl p-6 sm:p-10 lg:p-12 text-warm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 font-mono text-[11px] text-[#F6AD8E] mb-4">
+                <span class="w-2 h-2 rounded-full bg-[#95D5B2]"></span>
+                <span>Applied Cryptography Practice</span>
+              </div>
+              <h2 class="font-serif text-[30px] sm:text-[42px] leading-[1.07] text-[#FAF7F2]">
+                Build your CycloneDX CBOM <em class="text-[#F6AD8E] italic font-normal">and PQC roadmap.</em>
+              </h2>
+              <p class="text-[14.5px] text-[#E6DFD5] mt-3 max-w-[520px]">
+                Bring your CA list, load-balancer inventory, and HSM specs - our cryptographers handle the rest.
+              </p>
+              <div class="mt-6 flex flex-wrap items-center gap-3.5">
+                <button type="button" onclick="openPortalModal('pqc')" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-semibold rounded-lg px-6 py-3.5 shadow-lg transition-colors">
+                  Book PQC Scoping Session
+                </button>
+                <a href="./contact.html" class="border border-white/35 bg-white/10 hover:bg-white hover:text-ink text-white text-[14px] font-semibold rounded-lg px-5 py-3.5 transition-colors">
+                  Contact SerenyaX
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 rounded-2xl bg-[#14100E]/70 border border-white/15 p-5 sm:p-6">
+              <div class="font-mono text-[10.5px] text-[#F6AD8E] font-semibold mb-3">90-DAY PQC READINESS SPRINT</div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="rounded-xl bg-white/[0.05] border border-white/12 p-3.5">
+                  <div class="font-mono text-[10px] text-[#F6AD8E] font-bold">01 | WKS 1-3</div>
+                  <div class="font-serif text-[16px] text-[#FAF7F2] mt-1">CBOM &amp; HNDL</div>
+                  <p class="text-[12px] text-[#D6CEC5] mt-1">Estate scan &amp; shelf-life triage.</p>
+                </div>
+                <div class="rounded-xl bg-white/[0.05] border border-white/12 p-3.5">
+                  <div class="font-mono text-[10px] text-[#F6AD8E] font-bold">02 | WKS 4-8</div>
+                  <div class="font-serif text-[16px] text-[#FAF7F2] mt-1">Lab CA Pilot</div>
+                  <p class="text-[12px] text-[#D6CEC5] mt-1">Hybrid &amp; ML-DSA handshake tests.</p>
+                </div>
+                <div class="rounded-xl bg-[#1D4E3E]/45 border border-[#95D5B2]/35 p-3.5">
+                  <div class="font-mono text-[10px] text-[#95D5B2] font-bold">03 | WKS 9-12</div>
+                  <div class="font-serif text-[16px] text-[#FAF7F2] mt-1">Wave Cutover</div>
+                  <p class="text-[12px] text-[#E6DFD5] mt-1">47d ACME + PQC rollout blueprint.</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <div id="site-footer"></div>
-  <script>renderDemoShell('pqc');</script>
+
+  <script>
+    renderDemoShell('pqc');
+
+    const pqcPhases = [
+      {
+        title: 'Phase 01: Readiness Audit, Multi-Estate Discovery & CycloneDX CBOM',
+        engine: 'CertAxis Agentless Scanners + CBOM Export',
+        cards: [
+          ['01 | PQC Readiness Assessment', 'Audit cryptographic governance, vendor dependencies, HSM firmware & protocol exposure.'],
+          ['02 | Crypto Discovery & Inventory', 'Scan subnets, TLS/SNI, AD CS, AWS/Azure/GCP, K8s, SSH & JKS keystores.'],
+          ['03 | CycloneDX CBOM Development', 'Normalize every certificate, key length & cipher into a live machine-readable CBOM.']
+        ]
+      },
+      {
+        title: 'Phase 02: HNDL Risk Scoring, PKI Modernisation & Crypto-Agile Architecture',
+        engine: 'NIST IR 8547 Triage + HSM Hierarchy',
+        cards: [
+          ['04 | Quantum-Risk Prioritisation', 'Rank RSA/ECC assets by Harvest-Now-Decrypt-Later data shelf-life & regulatory impact.'],
+          ['05 | PKI & CA Modernisation', 'Upgrade offline Root/Sub-CA hierarchies, PKCS#11 HSM partitions & CRL/OCSP responders.'],
+          ['07 | Roadmap & 47d Architecture', 'Design ACME v2 / EST / SCEP automation so 47-day rotation and PQC share one pipeline.']
+        ]
+      },
+      {
+        title: 'Phase 03: Isolated Hybrid X25519+ML-KEM & FIPS 204 ML-DSA Lab Pilot',
+        engine: 'CertAxis Built-In PQC Lab CA',
+        cards: [
+          ['06A | Hybrid TLS Handshake Benchmarks', 'Measure packet fragmentation, latency & MTU behavior on F5, NGINX, Envoy & CDNs.'],
+          ['06B | Application & JVM Compatibility', 'Validate OpenSSL 3.x, BouncyCastle, Go, Java & mobile client trust-store readiness.'],
+          ['06C | Dual-Cert & Fallback Rehearsal', 'Test classical/PQC dual issuance and deterministic fallback before touching prod.']
+        ]
+      },
+      {
+        title: 'Phase 04: Wave Cutover, Instant Rollback & Regulator Audit Evidence',
+        engine: '500-Host Batch Push + Signed Audit',
+        cards: [
+          ['08 | Phased Production Rollout', 'Execute canary-to-fleet migration waves across load balancers, K8s ingresses & APIs.'],
+          ['09 | Validation & Safe Rollback', 'Monitor handshake health post-push with 1-click automated rollback to classical certs.'],
+          ['10 | Governance & Board Reporting', 'Deliver CycloneDX CBOM attestations and RBI/SEBI/ISO cryptographic compliance packs.']
+        ]
+      }
+    ];
+
+    function selectPqcPhase(idx) {
+      const p = pqcPhases[idx];
+      if (!p) return;
+      document.getElementById('pqc-ph-title').textContent = p.title;
+      document.getElementById('pqc-ph-engine').textContent = p.engine;
+      document.getElementById('pqc-ph-cards').innerHTML = p.cards.map(([h, b]) => `
+        <article class="rounded-xl bg-warm border border-hairline p-4">
+          <div class="font-mono text-[10.5px] font-bold text-quantum">${h}</div>
+          <p class="text-[13px] text-muted mt-1.5 leading-relaxed">${b}</p>
+        </article>
+      `).join('');
+
+      document.querySelectorAll('.pqc-ph-btn').forEach((btn, i) => {
+        const active = i === idx;
+        btn.className = active
+          ? 'pqc-ph-btn text-left rounded-xl p-3.5 border border-accent bg-accent text-white shadow-sm transition-colors'
+          : 'pqc-ph-btn text-left rounded-xl p-3.5 border border-hairline bg-surface text-ink hover:border-accent transition-colors';
+        const k = btn.querySelector('div:first-child');
+        if (k) k.className = active ? 'font-mono text-[10px] font-bold opacity-90' : `font-mono text-[10px] font-bold ${i >= 2 ? 'text-quantum' : 'text-accent'}`;
+      });
+    }
+    selectPqcPhase(0);
+  </script>
 </body>
 </html>

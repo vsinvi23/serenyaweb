@@ -6,7 +6,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=10" />
   <link rel="shortcut icon" href="./favicon.ico?v=10" />
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=10" />
-  <title>MarkX - OMR Sheet Design, Computer-Vision Scanning &amp; Batch Evaluation | SerenyaX</title>
+  <title>MarkX OMR Assessment &amp; Evaluation Platform - Offline Vision Grading | SerenyaX</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,161 +22,229 @@
   <div id="site-header"><header class="sticky top-0 z-40 w-full bg-[#FAF7F2]/95 border-b border-[#E6DFD5]"><div style="max-width:1360px;margin:0 auto;padding:0 24px;height:76px;display:flex;align-items:center;"><a href="./index.html" aria-label="SerenyaX Home" style="display:flex;align-items:center;flex-shrink:0;"><img src="./serenyax-logo.png" alt="SerenyaX" width="139" height="40" style="height:38px;width:auto;display:block;" /></a></div></header></div>
 
   <main>
-    <!-- Hero -->
+    <!-- =====================================================================
+         HERO + MOBILE-SAFE INTERACTIVE VISION INSPECTOR
+    ====================================================================== -->
     <section class="border-b border-hairline arch-grid-bg">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-14 sm:py-20">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div class="lg:col-span-7">
-            <h1 class="font-serif text-[36px] sm:text-[50px] lg:text-[56px] leading-[1.07] text-ink mb-5">
-              Smarter OMR assessments. Faster evaluation. <em class="text-accent italic font-normal">Zero guesswork.</em>
-            </h1>
-
-            <p class="text-[17px] leading-[1.6] text-muted max-w-[700px] mb-6">
-              <strong class="text-ink font-medium">MarkX</strong> designs printable dual-sided A4 OMR answer sheets, evaluates scanned batches with computer vision and multilingual OCR, flags ambiguous bubbles for human verification, and generates instant scorecards and certificates.
-            </p>
-
-            <div class="soft-card rounded-xl p-4 mb-8 max-w-[680px]">
-              <p class="text-[13px] text-muted leading-relaxed">
-                <strong class="text-ink">Product &amp; Platform Scope:</strong> MarkX is a standalone education technology desktop application from SerenyaX (separate from XyberSec and CertAxis). Current release <code class="font-mono text-ink">0.2.0</code> runs offline on Windows (Java 11 bundled installer, local app-data storage).
-              </p>
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-10 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6">
+            <div class="mb-3">
+              <span class="px-2.5 py-1 rounded-full bg-panel border border-hairline text-ink font-mono text-[10px] font-semibold">100% Offline Windows 10/11 | Release 0.2.0</span>
             </div>
-
-            <div class="flex flex-wrap items-center gap-3.5">
-              <button type="button" onclick="openPortalModal('markx')" class="bg-accent hover:bg-accent-hover text-white text-[14.5px] font-medium rounded-md px-6 py-3 shadow-sm transition-colors">
-                Request a MarkX Demo
+            <h1 class="font-serif text-[34px] sm:text-[48px] leading-[1.06] text-ink mb-4">
+              Offline computer-vision OMR. <em class="text-accent italic font-normal">Zero guesswork.</em>
+            </h1>
+            <p class="text-[15.5px] text-muted leading-relaxed mb-6">
+              Standalone Windows desktop application (Java 11 bundled) for designing dual-sided A4 OMR sheets, grading thousands of flatbed/ADF scans offline, flagging faint marks for human review, and issuing NCC &amp; exam certificates.
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <button type="button" onclick="openPortalModal('markx')" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-5 py-3 shadow-sm transition-colors">
+                Request MarkX Trial
               </button>
-              <a href="#capabilities" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14.5px] font-medium rounded-md px-5 py-3 transition-colors">
-                Inspect Implemented Modules
+              <a href="#capabilities" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14px] font-medium rounded-md px-4 py-3 transition-colors">
+                4-Stage Vision Flow
               </a>
             </div>
           </div>
 
-          <!-- Right Visual: OMR Sheet & Vision Inspector Preview -->
-          <div class="lg:col-span-5">
-            <div class="bg-console text-warm rounded-2xl p-6 border border-console-border shadow-xl">
-              <div class="flex items-center justify-between pb-3 mb-4 border-b border-console-border font-mono text-[11px]">
-                <span class="text-[#F4A381] font-semibold">MARKX VISION ENGINE | BATCH INSPECTOR</span>
-                <span class="text-emerald-300">OTSU + 4-CORNER WARP</span>
+          <!-- Mobile-Safe Interactive Batch Inspector Card -->
+          <div class="lg:col-span-6 bg-console text-warm rounded-2xl p-5 sm:p-6 border border-console-border shadow-xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-console-border font-mono text-[10.5px]">
+              <span class="text-[#F4A381] font-semibold">MARKX VISION INSPECTOR</span>
+              <span class="text-[#95D5B2]">OTSU + 4-CORNER WARP</span>
+            </div>
+
+            <div class="space-y-2.5">
+              <button type="button" onclick="selectOmrRow(0)" class="omr-row w-full text-left rounded-xl bg-[#2B241E] border border-accent p-3.5 transition-colors">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-[13.5px] font-medium text-warm">Roll #OMR-841 | Set B (+4 / -1)</span>
+                  <span class="px-2 py-0.5 rounded bg-[#1D4E3E] text-[#95D5B2] font-mono text-[10px] font-semibold shrink-0">VALIDATED</span>
+                </div>
+                <div class="font-mono text-[11px] text-[#D6CEC5] mt-1">QR decoded + Hindi/EN OCR verified -> Score: 184 / 200</div>
+              </button>
+
+              <button type="button" onclick="selectOmrRow(1)" class="omr-row w-full text-left rounded-xl bg-console-card border border-console-border hover:border-accent/60 p-3.5 transition-colors">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-[13.5px] font-medium text-warm">Roll #OMR-842 | Q42 Faint Mark (41%)</span>
+                  <span class="px-2 py-0.5 rounded bg-accent text-white font-mono text-[10px] font-semibold shrink-0">HUMAN REVIEW</span>
+                </div>
+                <div class="font-mono text-[11px] text-[#D6CEC5] mt-1">Near-threshold fill flagged for operator verify - never guessed</div>
+              </button>
+
+              <button type="button" onclick="selectOmrRow(2)" class="omr-row w-full text-left rounded-xl bg-console-card border border-console-border hover:border-accent/60 p-3.5 transition-colors">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-[13.5px] font-medium text-warm">NCC Cadet Batch | B-Certificate Exam</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 text-warm font-mono text-[10px] font-semibold shrink-0">CERT + SMS READY</span>
+                </div>
+                <div class="font-mono text-[11px] text-[#D6CEC5] mt-1">Unit/regiment merit list, PDF certificates &amp; SMS/SMTP alerts</div>
+              </button>
+            </div>
+
+            <p id="omr-detail" class="mt-3.5 pt-3 border-t border-console-border text-[12.5px] text-[#E6DFD5]">
+              <strong class="text-[#F4A381] font-mono text-[11px]">STAGE DETAIL:</strong> 4-corner fiducial perspective correction straightens skewed ADF scans before ZXing QR &amp; 4-script Tesseract OCR validation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 01: CONNECTED 4-STAGE VISUAL OMR PIPELINE + 8 MODULES
+    ====================================================================== -->
+    <section id="capabilities" class="scroll-mt-24 py-12 sm:py-18 border-b border-hairline bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="mb-7">
+          <h2 class="font-serif text-[28px] sm:text-[38px] text-ink leading-[1.1]">
+            Sheet design to merit certificates - <em class="text-accent italic font-normal">entirely offline.</em>
+          </h2>
+          <p class="text-[14.5px] text-muted mt-1.5">Every candidate record stays on your local Windows machine - zero cloud uploads required.</p>
+        </div>
+
+        <!-- 4-Stage Visual Flow (Vertical on Mobile, 4-Col Connected Flow on Desktop) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+          <div class="bg-surface border border-hairline rounded-2xl p-5 shadow-sm">
+            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-accent mb-1.5"><span>01 | DESIGN</span><span class="hidden lg:inline">-&gt;</span></div>
+            <h3 class="font-serif text-[19.5px] text-ink">Dual-Sided A4 Studio</h3>
+            <p class="text-[13px] text-muted mt-1">Printable front &amp; back A4 layouts with MCQ, integer, matrix bubbles, QR/barcodes &amp; 4-script OCR boxes.</p>
+            <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-accent">EN | HI | MR | GU Scripts</div>
+          </div>
+
+          <div class="bg-surface border border-hairline rounded-2xl p-5 shadow-sm">
+            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-accent mb-1.5"><span>02 | VISION</span><span class="hidden lg:inline">-&gt;</span></div>
+            <h3 class="font-serif text-[19.5px] text-ink">Warp + QR/OCR Read</h3>
+            <p class="text-[13px] text-muted mt-1">Otsu adaptive thresholding &amp; 4-corner perspective warp with ZXing barcode/QR &amp; type-checked Tesseract OCR.</p>
+            <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-muted">Flatbed &amp; High-Speed ADF</div>
+          </div>
+
+          <div class="bg-surface border border-hairline rounded-2xl p-5 shadow-sm">
+            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-quantum mb-1.5"><span>03 | VERIFY &amp; SCORE</span><span class="hidden lg:inline">-&gt;</span></div>
+            <h3 class="font-serif text-[19.5px] text-ink">Human Review + Sets</h3>
+            <p class="text-[13px] text-muted mt-1">Multi-threaded batch engine flags faint/erased bubbles for operator inspection; supports Set A/B/C/D &amp; negative weights.</p>
+            <div class="mt-3 pt-2.5 border-t border-hairline font-mono text-[10.5px] text-quantum">Zero Silent Mis-Grading</div>
+          </div>
+
+          <div class="bg-accent-soft/65 border border-accent/30 rounded-2xl p-5 shadow-sm">
+            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-accent mb-1.5"><span>04 | CERTIFY</span><span>OUTCOME</span></div>
+            <h3 class="font-serif text-[19.5px] text-ink">Merit, NCC &amp; Alerts</h3>
+            <p class="text-[13px] text-ink mt-1">Instant merit lists, item analytics, NCC A/B/C certificates, SMTP/SMS broadcast &amp; signed hardware-bound licensing.</p>
+            <div class="mt-3 pt-2.5 border-t border-accent/20 font-mono text-[10.5px] text-accent font-semibold">PDF | CSV | SMTP &amp; SMS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02: 4 INSTITUTIONAL DEPLOYMENT SCENARIOS + CASE STUDY
+    ====================================================================== -->
+    <section id="use-cases" class="scroll-mt-24 py-12 sm:py-18 border-b border-hairline bg-panel/50">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <h2 class="font-serif text-[26px] sm:text-[34px] text-ink mb-6">Where MarkX runs in production</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+          <div class="bg-surface border border-hairline rounded-2xl p-4.5 p-5">
+            <div class="font-mono text-[10px] font-bold text-accent">01 | ACADEMIA</div>
+            <h3 class="font-serif text-[18.5px] text-ink mt-1">Universities &amp; Schools</h3>
+            <p class="text-[13px] text-muted mt-1">Grade semester &amp; entrance exams in-house with zero student data outsourcing.</p>
+          </div>
+          <div class="bg-surface border border-hairline rounded-2xl p-5">
+            <div class="font-mono text-[10px] font-bold text-accent">02 | TEST PREP</div>
+            <h3 class="font-serif text-[18.5px] text-ink mt-1">NEET &amp; JEE Coaching</h3>
+            <p class="text-[13px] text-muted mt-1">Matrix, integer &amp; negative-weight mocks with same-day parent SMS scorecards.</p>
+          </div>
+          <div class="bg-surface border border-hairline rounded-2xl p-5">
+            <div class="font-mono text-[10px] font-bold text-accent">03 | RECRUITMENT</div>
+            <h3 class="font-serif text-[18.5px] text-ink mt-1">Examination Boards</h3>
+            <p class="text-[13px] text-muted mt-1">Air-gapped exam-hall grading on ordinary ADF scanners with operator audit.</p>
+          </div>
+          <div class="bg-surface border border-hairline rounded-2xl p-5">
+            <div class="font-mono text-[10px] font-bold text-quantum">04 | DEFENCE YOUTH</div>
+            <h3 class="font-serif text-[18.5px] text-ink mt-1">NCC A / B / C Certs</h3>
+            <p class="text-[13px] text-muted mt-1">Dedicated cadet fields, battalion merit lists &amp; automated certificate printing.</p>
+          </div>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="font-mono text-[10px] text-accent font-semibold">FIELD CASE STUDY</span>
+            <h3 class="font-serif text-[19px] text-ink mt-0.5">Scaling Zero-Guesswork Offline Exams &amp; NCC Certification with Computer-Vision OMR</h3>
+          </div>
+          <a href="./article.html?id=pki-emv-pqc-training-markx-omr" target="_blank" rel="noopener" class="font-mono text-[11.5px] font-semibold text-accent hover:underline shrink-0">Read case study -&gt;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ARCHITECTURAL CLOSING BANNER (MARKX SCANNER BENCHMARK FLOW)
+    ====================================================================== -->
+    <section class="py-12 sm:py-16 bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1C1613] via-[#2E1D16] to-[#7C3318] border border-[#C85A32]/45 shadow-2xl p-6 sm:p-10 lg:p-12 text-warm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 font-mono text-[11px] text-[#F6AD8E] mb-4">
+                <span class="w-2 h-2 rounded-full bg-[#95D5B2]"></span>
+                <span>Offline Desktop Trial | Windows 10 &amp; 11</span>
               </div>
-              <div class="space-y-3 text-[13px]">
-                <div class="bg-console-card border border-console-border rounded-xl p-3.5 flex items-center justify-between">
-                  <div>
-                    <div class="font-mono text-[10.5px] text-[#A8A096]">CANDIDATE QR + TESSERACT OCR</div>
-                    <div class="font-semibold text-warm mt-0.5">Roll #OMR-8419 | Set B | Hindi/English Box</div>
-                  </div>
-                  <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-mono text-[10.5px]">VALIDATED</span>
+              <h2 class="font-serif text-[30px] sm:text-[42px] leading-[1.07] text-[#FAF7F2]">
+                Test MarkX on <em class="text-[#F6AD8E] italic font-normal">your own scanner hardware.</em>
+              </h2>
+              <p class="text-[14.5px] text-[#E6DFD5] mt-3 max-w-[520px]">
+                Bundled Java 11 installer with ready-to-print A4 OMR &amp; NCC templates - zero cloud setup required.
+              </p>
+              <div class="mt-6 flex flex-wrap items-center gap-3.5">
+                <button type="button" onclick="openPortalModal('markx')" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-semibold rounded-lg px-6 py-3.5 shadow-lg transition-colors">
+                  Request MarkX Trial
+                </button>
+                <a href="./contact.html" class="border border-white/35 bg-white/10 hover:bg-white hover:text-ink text-white text-[14px] font-semibold rounded-lg px-5 py-3.5 transition-colors">
+                  Contact SerenyaX
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 rounded-2xl bg-[#14100E]/70 border border-white/15 p-5 sm:p-6">
+              <div class="font-mono text-[10.5px] text-[#F6AD8E] font-semibold mb-3">3-STEP DESKTOP EVALUATION</div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="rounded-xl bg-white/[0.05] border border-white/12 p-3.5">
+                  <div class="font-mono text-[10px] text-[#F6AD8E] font-bold">01 | INSTALL</div>
+                  <div class="font-serif text-[16px] text-[#FAF7F2] mt-1">Offline Setup</div>
+                  <p class="text-[12px] text-[#D6CEC5] mt-1">Run self-contained Windows installer.</p>
                 </div>
-                <div class="bg-console-card border border-accent/50 rounded-xl p-3.5 flex items-center justify-between">
-                  <div>
-                    <div class="font-mono text-[10.5px] text-[#F4A381]">Q.042 | FILL 41% (NEAR THRESHOLD)</div>
-                    <div class="font-semibold text-warm mt-0.5">Ambiguous Bubble Flagged - Never Guessed</div>
-                  </div>
-                  <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-200 font-mono text-[10.5px]">HUMAN REVIEW</span>
+                <div class="rounded-xl bg-white/[0.05] border border-white/12 p-3.5">
+                  <div class="font-mono text-[10px] text-[#F6AD8E] font-bold">02 | PRINT &amp; SCAN</div>
+                  <div class="font-serif text-[16px] text-[#FAF7F2] mt-1">Ordinary A4</div>
+                  <p class="text-[12px] text-[#D6CEC5] mt-1">Scan sample sheets on any ADF/flatbed.</p>
                 </div>
-                <div class="bg-console-card border border-console-border rounded-xl p-3.5 flex items-center justify-between">
-                  <div>
-                    <div class="font-mono text-[10.5px] text-[#A8A096]">SCORING &amp; CERTIFICATION</div>
-                    <div class="font-semibold text-warm mt-0.5">+4 / -1 Negative Marking | NCC Cadet Cert Ready</div>
-                  </div>
-                  <span class="px-2 py-0.5 rounded bg-white/10 text-warm font-mono text-[10.5px]">EXPORT PDF</span>
+                <div class="rounded-xl bg-[#1D4E3E]/45 border border-[#95D5B2]/35 p-3.5">
+                  <div class="font-mono text-[10px] text-[#95D5B2] font-bold">03 | EXPORT</div>
+                  <div class="font-serif text-[16px] text-[#FAF7F2] mt-1">Merit &amp; Certs</div>
+                  <p class="text-[12px] text-[#E6DFD5] mt-1">Generate PDF scorecards &amp; NCC certs.</p>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8 Implemented Capabilities -->
-    <section id="capabilities" class="scroll-mt-24 py-14 sm:py-20 border-b border-hairline bg-warm">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
-        <h2 class="font-serif text-[30px] sm:text-[38px] text-ink mb-9">From blank A4 design to audited certificates - all offline on your PC.</h2>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-          <div class="bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] text-accent font-semibold uppercase">Module 01</span>
-            <h3 class="font-serif text-[20px] text-ink mt-1.5 mb-2">A4 OMR Sheet Designer</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Front &amp; back A4 canvas supporting MCQ, integer, matrix &amp; numerical groups; alpha/numeric/date fields; barcode/QR; and OCR boxes in <strong>English, Hindi, Marathi &amp; Gujarati</strong>.</p>
-          </div>
-
-          <div class="bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] text-accent font-semibold uppercase">Module 02</span>
-            <h3 class="font-serif text-[20px] text-ink mt-1.5 mb-2">Computer-Vision Scanning</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Otsu adaptive thresholding and 4-corner marker perspective correction handle skewed scans; ambiguous marks are flagged for review rather than guessed.</p>
-          </div>
-
-          <div class="bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] text-accent font-semibold uppercase">Module 03</span>
-            <h3 class="font-serif text-[20px] text-ink mt-1.5 mb-2">Barcode, QR &amp; OCR Extraction</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Automated barcode/QR decoding via ZXing and multilingual text extraction via Tesseract, strictly validated against expected field data types.</p>
-          </div>
-
-          <div class="bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] text-accent font-semibold uppercase">Module 04</span>
-            <h3 class="font-serif text-[20px] text-ink mt-1.5 mb-2">Flexible Scoring Engine</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Configurable weights for correct, incorrect, unanswered &amp; multi-bubbled responses; full negative-marking rules and multi-set answer keys (Set A/B/C/D).</p>
-          </div>
-
-          <div class="bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] text-accent font-semibold uppercase">Module 05</span>
-            <h3 class="font-serif text-[20px] text-ink mt-1.5 mb-2">Batch Eval &amp; Manual Override</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Multi-threaded high-speed batch processing paired with an operator inspection UI to override any flagged or damaged sheet entry cleanly.</p>
-          </div>
-
-          <div class="bg-surface border border-accent/35 bg-accent-soft/20 rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] text-accent font-semibold uppercase">Module 06</span>
-            <h3 class="font-serif text-[20px] text-ink mt-1.5 mb-2">Results, Reports &amp; NCC Certs</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Generates merit lists, item-wise analytics, and printable certificates - including dedicated fields for <strong>NCC Cadet Certification</strong>.</p>
-          </div>
-
-          <div class="bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] text-accent font-semibold uppercase">Module 07</span>
-            <h3 class="font-serif text-[20px] text-ink mt-1.5 mb-2">Email &amp; SMS Broadcast</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Built-in candidate &amp; parent result notification workflow directly from the desktop application once SMTP/SMS gateway credentials are configured.</p>
-          </div>
-
-          <div class="bg-surface border border-hairline rounded-2xl p-6">
-            <span class="font-mono text-[10.5px] text-accent font-semibold uppercase">Module 08</span>
-            <h3 class="font-serif text-[20px] text-ink mt-1.5 mb-2">Signed Hardware Licensing</h3>
-            <p class="text-[13.5px] text-muted leading-relaxed">Cryptographically signed, hardware-bound desktop licences managed through SerenyaX's self-hosted activation and renewal server.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Use Cases -->
-    <section id="use-cases" class="scroll-mt-24 py-14 sm:py-20 bg-panel/50">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
-        <h2 class="font-serif text-[30px] sm:text-[38px] text-ink mb-8">Built for offline exam-room reliability.</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
-          <div class="bg-surface border border-hairline rounded-xl p-6"><h3 class="font-serif text-[20px] text-ink mb-2">Universities &amp; Schools</h3><p class="text-[13.5px] text-muted">Semester objective exams, scholarship tests, and internal assessments without outsourcing student data.</p></div>
-          <div class="bg-surface border border-hairline rounded-xl p-6"><h3 class="font-serif text-[20px] text-ink mb-2">Medical &amp; JEE Coaching</h3><p class="text-[13.5px] text-muted">Weekly NEET/JEE mock tests with integer/matrix grids, negative marking, and same-day SMS scorecards.</p></div>
-          <div class="bg-surface border border-hairline rounded-xl p-6"><h3 class="font-serif text-[20px] text-ink mb-2">Testing &amp; Recruitment Centres</h3><p class="text-[13.5px] text-muted">High-volume offline batch evaluation on standard flatbed/ADF scanners with zero internet dependency.</p></div>
-          <div class="bg-surface border border-hairline rounded-xl p-6"><h3 class="font-serif text-[20px] text-ink mb-2">NCC Cadet Certification</h3><p class="text-[13.5px] text-muted">Dedicated NCC A/B/C examination grading and automated cadet certificate generation.</p></div>
-        </div>
-
-        <div class="bg-console text-warm rounded-2xl p-7 sm:p-9 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <div>
-            <h3 class="font-serif text-[26px] text-warm mb-1">Evaluate MarkX on your own scanner hardware.</h3>
-            <p class="text-[14px] text-[#D6CEC5]">Windows 10/11 installer (Java 11 bundled) with sample OMR templates included.</p>
-          </div>
-          <button type="button" onclick="openPortalModal('markx')" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-6 py-3.5 shrink-0">
-            Request MarkX Trial &amp; Demo
-          </button>
-        </div>
-
-        <div class="mt-8 bg-surface border border-hairline rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div>
-            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Related Case Study | MarkX OMR</span>
-            <h3 class="font-serif text-[21px] text-ink mt-1">Scaling Zero-Guesswork Offline Exams &amp; NCC Certification with Computer-Vision OMR</h3>
-          </div>
-          <a href="article.html?id=pki-emv-pqc-training-markx-omr" target="_blank" rel="noopener" class="font-mono text-[12px] font-semibold text-accent hover:underline shrink-0">Read full case study</a>
         </div>
       </div>
     </section>
   </main>
 
   <div id="site-footer"></div>
-  <script>renderDemoShell('markx');</script>
+
+  <script>
+    renderDemoShell('markx');
+
+    const omrDetails = [
+      '<strong class="text-[#F4A381] font-mono text-[11px]">STAGE DETAIL:</strong> 4-corner fiducial perspective correction straightens skewed ADF scans before ZXing QR &amp; 4-script Tesseract OCR validation.',
+      '<strong class="text-[#F4A381] font-mono text-[11px]">ZERO GUESSWORK:</strong> Bubbles near the Otsu fill threshold pause in a side-by-side operator inspector so faint erasures never cause silent mis-grading.',
+      '<strong class="text-[#95D5B2] font-mono text-[11px]">INSTANT CERTIFY:</strong> Generates battalion/institution merit lists, printable PDF certificates, and optional SMTP/SMS candidate notifications.'
+    ];
+    function selectOmrRow(idx) {
+      document.getElementById('omr-detail').innerHTML = omrDetails[idx];
+      document.querySelectorAll('.omr-row').forEach((el, i) => {
+        el.className = i === idx
+          ? 'omr-row w-full text-left rounded-xl bg-[#2B241E] border border-accent p-3.5 transition-colors'
+          : 'omr-row w-full text-left rounded-xl bg-console-card border border-console-border hover:border-accent/60 p-3.5 transition-colors';
+      });
+    }
+  </script>
 </body>
 </html>

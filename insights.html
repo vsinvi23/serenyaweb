@@ -23,47 +23,60 @@
   <div id="site-header"><header class="sticky top-0 z-40 w-full bg-[#FAF7F2]/95 border-b border-[#E6DFD5]"><div style="max-width:1360px;margin:0 auto;padding:0 24px;height:76px;display:flex;align-items:center;"><a href="./index.html" aria-label="SerenyaX Home" style="display:flex;align-items:center;flex-shrink:0;"><img src="./serenyax-logo.png" alt="SerenyaX" width="139" height="40" style="height:38px;width:auto;display:block;" /></a></div></header></div>
 
   <main>
-    <!-- Hero -->
+    <!-- Hero + Mobile-Friendly Topic Filter -->
     <section class="border-b border-hairline arch-grid-bg">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-14 sm:py-20">
-        <div class="max-w-[960px]">
-          <h1 class="font-serif text-[36px] sm:text-[50px] lg:text-[58px] leading-[1.06] text-ink mb-5">
-            Top-10 AI security playbooks, <em class="text-accent italic font-normal">PQC guides &amp; enterprise case studies.</em>
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-10 sm:py-16">
+        <div class="max-w-[860px]">
+          <h1 class="font-serif text-[34px] sm:text-[48px] lg:text-[54px] leading-[1.06] text-ink mb-4">
+            Engineering playbooks, <em class="text-accent italic font-normal">AI Top-10 guides &amp; case studies.</em>
           </h1>
-          <p class="text-[17px] leading-[1.6] text-muted max-w-[850px] mb-8">
-            Click any publication below to <strong class="text-ink">open the complete, full-page article in a separate browser tab</strong> - including dedicated <strong class="text-ink">LLM Top 10</strong>, <strong class="text-ink">Agentic AI Top 10</strong>, and <strong class="text-ink">MCP Security Top 10</strong> vulnerability-handling guides alongside PQC migration, exploitability assessments, sovereign AI workflows, and digitization case studies.
+          <p class="text-[15.5px] text-muted leading-relaxed mb-6">
+            Filter by topic below and tap any publication to open the full technical article in a new tab.
           </p>
 
-          <div class="flex flex-wrap gap-2" id="insight-filters" aria-label="Filter articles and case studies">
-            <button type="button" onclick="filterInsights('all')" class="ins-filter px-4 py-2 rounded-full font-mono text-[11.5px] font-semibold bg-accent text-white">All Publications</button>
-            <button type="button" onclick="filterInsights('llm-agent-mcp')" class="ins-filter px-4 py-2 rounded-full font-mono text-[11.5px] font-medium bg-surface border border-hairline text-ink hover:border-accent">LLM, Agentic &amp; MCP Top 10</button>
-            <button type="button" onclick="filterInsights('pqc')" class="ins-filter px-4 py-2 rounded-full font-mono text-[11.5px] font-medium bg-surface border border-hairline text-ink hover:border-accent">PQC &amp; Crypto-Agility</button>
-            <button type="button" onclick="filterInsights('pentest-ai')" class="ins-filter px-4 py-2 rounded-full font-mono text-[11.5px] font-medium bg-surface border border-hairline text-ink hover:border-accent">Exploitability &amp; OffSec</button>
-            <button type="button" onclick="filterInsights('ai-workflow')" class="ins-filter px-4 py-2 rounded-full font-mono text-[11.5px] font-medium bg-surface border border-hairline text-ink hover:border-accent">AI Workflows &amp; RAG</button>
-            <button type="button" onclick="filterInsights('platforms')" class="ins-filter px-4 py-2 rounded-full font-mono text-[11.5px] font-medium bg-surface border border-hairline text-ink hover:border-accent">Sovereign SOC, DMS &amp; Academy</button>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:flex lg:flex-wrap gap-2" id="insight-filters" aria-label="Filter articles and case studies">
+            <button type="button" onclick="filterInsights('all')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-semibold bg-accent text-white text-left lg:text-center">All Topics</button>
+            <button type="button" onclick="filterInsights('llm-agent-mcp')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center">LLM &amp; MCP Top 10</button>
+            <button type="button" onclick="filterInsights('pqc')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center">PQC &amp; PKI</button>
+            <button type="button" onclick="filterInsights('pentest-ai')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center">OffSec &amp; Trees</button>
+            <button type="button" onclick="filterInsights('ai-workflow')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center">AI &amp; RAG</button>
+            <button type="button" onclick="filterInsights('platforms')" class="ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center">SOC, DMS &amp; Labs</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Publications Grid - Every Card Opens Full-Page Article in New Tab! -->
-    <section class="py-14 sm:py-20 bg-warm">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 grid grid-cols-1 md:grid-cols-2 gap-6" id="insights-list"></div>
+    <!-- Scannable Publications Grid -->
+    <section class="py-12 sm:py-16 border-b border-hairline bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 grid grid-cols-1 md:grid-cols-2 gap-5" id="insights-list"></div>
     </section>
 
-    <!-- CTA -->
-    <section class="py-16 bg-console text-warm">
-      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-        <div class="max-w-[740px]">
-          <h2 class="font-serif text-[30px] sm:text-[40px] text-warm leading-tight">Want to walk through LLM, Agentic, MCP or PQC security against your stack?</h2>
-        </div>
-        <div class="flex flex-wrap gap-3 shrink-0">
-          <button type="button" onclick="openPortalModal('advisor')" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-6 py-3.5 transition-colors">
-            Schedule Technical Briefing
-          </button>
-          <a href="pentesting-security-assessment.html#sample-report" class="bg-transparent hover:bg-white/10 border border-white/35 text-warm text-[14px] font-medium rounded-md px-5 py-3.5 transition-colors">
-            Preview Sample Pentest Report
-          </a>
+    <!-- Architectural Closing Banner -->
+    <section class="py-12 sm:py-16 bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1C1613] via-[#2E1D16] to-[#7C3318] border border-[#C85A32]/45 shadow-2xl p-6 sm:p-10 lg:p-12 text-warm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 font-mono text-[11px] text-[#F6AD8E] mb-4">
+                <span class="w-2 h-2 rounded-full bg-[#95D5B2]"></span>
+                <span>SerenyaX Applied Research</span>
+              </div>
+              <h2 class="font-serif text-[30px] sm:text-[42px] leading-[1.07] text-[#FAF7F2]">
+                Walk through LLM, MCP, or PQC controls <em class="text-[#F6AD8E] italic font-normal">against your stack.</em>
+              </h2>
+              <p class="text-[14.5px] text-[#E6DFD5] mt-3 max-w-[560px]">
+                Book a 30-minute technical briefing with the authors of these playbooks.
+              </p>
+            </div>
+            <div class="lg:col-span-5 flex flex-wrap lg:justify-end gap-3.5">
+              <button type="button" onclick="openPortalModal('advisor')" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-semibold rounded-lg px-6 py-3.5 shadow-lg transition-colors">
+                Schedule Technical Briefing
+              </button>
+              <a href="./pentesting-security-assessment.html#sample-report" class="border border-white/35 bg-white/10 hover:bg-white hover:text-ink text-white text-[14px] font-semibold rounded-lg px-5 py-3.5 transition-colors">
+                5-Tab Sample Report
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -83,32 +96,22 @@
           ? 'bg-quantum-soft text-quantum'
           : (a.type === 'Case Study' ? 'bg-accent-soft text-accent' : 'bg-panel text-ink');
         return `
-        <article id="${a.id}" class="scroll-mt-28 bg-surface border border-hairline hover:border-accent/60 rounded-2xl p-6 sm:p-7 shadow-sm flex flex-col justify-between transition-all">
+        <article id="${a.id}" class="scroll-mt-28 bg-surface border border-hairline hover:border-accent/60 rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col justify-between transition-colors">
           <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 pb-3.5 mb-4 border-b border-hairline">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded font-mono text-[10px] font-semibold uppercase ${badgeCls}">${a.type}</span>
-                <span class="font-mono text-[10.5px] uppercase tracking-[0.11em] text-eyebrow font-semibold">${a.catLabel}</span>
-              </div>
-              <span class="font-mono text-[11px] text-muted">${a.readTime}</span>
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-hairline">
+              <span class="px-2.5 py-0.5 rounded font-mono text-[10px] font-semibold uppercase ${badgeCls}">${a.type}</span>
+              <span class="font-mono text-[10.5px] text-muted">${a.readTime}</span>
             </div>
-
-            <a href="article.html?id=${a.id}" target="_blank" rel="noopener" class="group block">
-              <h2 class="font-serif text-[22px] sm:text-[25px] text-ink group-hover:text-accent leading-[1.18] transition-colors mb-3">${a.title}</h2>
+            <a href="./article.html?id=${a.id}" target="_blank" rel="noopener" class="group block">
+              <h2 class="font-serif text-[20px] sm:text-[23px] text-ink group-hover:text-accent leading-[1.18] transition-colors mb-2.5">${a.title}</h2>
             </a>
-            <p class="text-[14px] text-muted leading-relaxed mb-4">${a.summary}</p>
-
-            <ul class="space-y-1.5 text-[12.5px] text-ink bg-warm border border-hairline rounded-xl p-4 mb-5">
-              ${a.takeaways.slice(0, 2).map(t => `<li class="flex items-start gap-2"><span class="text-accent font-bold">-</span><span>${t}</span></li>`).join('')}
-            </ul>
+            <p class="text-[13.5px] text-muted leading-relaxed line-clamp-3 mb-4">${a.summary}</p>
           </div>
-
-          <div class="pt-4 border-t border-hairline flex items-center justify-between gap-3">
-            <a href="article.html?id=${a.id}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-2.5 transition-colors">
-              <span>Read Full ${a.type}</span>
-              
+          <div class="pt-3.5 border-t border-hairline flex items-center justify-between gap-3">
+            <a href="./article.html?id=${a.id}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[13px] font-medium rounded-md px-4 py-2 transition-colors">
+              <span>Read Publication -&gt;</span>
             </a>
-            <span class="font-mono text-[11px] text-eyebrow">Opens in new tab</span>
+            <span class="font-mono text-[10.5px] text-eyebrow">${a.catLabel}</span>
           </div>
         </article>
       `}).join('');
@@ -116,12 +119,12 @@
 
     function filterInsights(cat) {
       renderInsights(cat);
-      const map = { all: 'All', 'llm-agent-mcp': 'LLM', pqc: 'PQC', 'pentest-ai': 'Exploitability', 'ai-workflow': 'AI Workflows', platforms: 'Sovereign' };
+      const map = { all: 'All', 'llm-agent-mcp': 'LLM', pqc: 'PQC', 'pentest-ai': 'OffSec', 'ai-workflow': 'AI &', platforms: 'SOC' };
       document.querySelectorAll('#insight-filters .ins-filter').forEach(btn => {
         const active = btn.textContent.startsWith(map[cat]);
         btn.className = active
-          ? 'ins-filter px-4 py-2 rounded-full font-mono text-[11.5px] font-semibold bg-accent text-white'
-          : 'ins-filter px-4 py-2 rounded-full font-mono text-[11.5px] font-medium bg-surface border border-hairline text-ink hover:border-accent';
+          ? 'ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-semibold bg-accent text-white text-left lg:text-center'
+          : 'ins-filter px-3.5 py-2 rounded-xl font-mono text-[11px] font-medium bg-surface border border-hairline text-ink hover:border-accent text-left lg:text-center';
       });
     }
 

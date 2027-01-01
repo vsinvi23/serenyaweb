@@ -121,6 +121,24 @@ html, body {
   box-shadow: 0 1px 6px rgba(200, 30, 30, 0.25);
 }
 
+@keyframes flowPulse {
+  from { stroke-dashoffset: 28; }
+  to { stroke-dashoffset: 0; }
+}
+
+.flow-dash {
+  stroke-dasharray: 6 6;
+  animation: flowPulse 1.3s linear infinite;
+}
+
+.flow-node-btn {
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.flow-node-btn:hover {
+  transform: translateY(-2px);
+}
+
 .table-wrap {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
