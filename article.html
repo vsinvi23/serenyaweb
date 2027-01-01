@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico" />
+  <title>Publication | SerenyaX Insights &amp; Research</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="site.js?v=7" charset="UTF-8"></script>
+  <script src="insights.js?v=7" charset="UTF-8"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = window.SERENYA_TAILWIND_CONFIG;</script>
+  <link rel="stylesheet" href="site.css?v=7" />
+</head>
+<body class="bg-warm text-ink font-sans antialiased selection:bg-accent-soft selection:text-accent">
+
+  <div id="site-header"></div>
+
+  <main id="article-mount"></main>
+
+  <div id="site-footer"></div>
+
+  <script>
+    renderDemoShell('article');
+
+    (function renderFullArticle() {
+      const all = window.SERENYA_INSIGHTS || [];
+      const params = new URLSearchParams(window.location.search);
+      const reqId = params.get('id') || (window.location.hash ? window.location.hash.replace('#', '') : '');
+      const idx = Math.max(0, all.findIndex(x => x.id === reqId));
+      const art = all[idx] || all[0];
+      if (!art) return;
+
+      document.title = `${art.title} | SerenyaX Insights`;
+
+      const prevArt = all[(idx - 1 + all.length) % all.length];
+      const nextArt = all[(idx + 1) % all.length];
+      const moreInCat = all.filter(x => x.id !== art.id && x.category === art.category).concat(all.filter(x => x.id !== art.id && x.category !== art.category)).slice(0, 3);
+
+      const badgeStyle = art.type === 'Top-10 Security Guide'
+        ? 'bg-quantum text-white'
+        : (art.type === 'Case Study' ? 'bg-accent text-white' : 'bg-ink text-warm');
+
+      const mount = document.getElementById('article-mount');
+      mount.innerHTML = `
+        <!-- Editorial Header -->
+        <section class="border-b border-hairline arch-grid-bg">
+          <div class="max-w-[1040px] mx-auto px-5 sm:px-8 py-12 sm:py-18">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+              <a href="insights.html" class="inline-flex items-center gap-1.5 font-mono text-[11.5px] font-semibold text-accent hover:underline">
+                &lt;- Back to Insights &amp; Case Studies
+              </a>
+              <span class="font-mono text-[11px] text-eyebrow">${art.readTime}</span>
+            </div>
+
+            <div class="mb-4">
+              <span class="px-2.5 py-1 rounded font-mono text-[10.5px] font-semibold ${badgeStyle}">${art.type}</span>
+            </div>
+
+            <h1 class="font-serif text-[32px] sm:text-[44px] lg:text-[50px] leading-[1.08] text-ink mb-5">
+              ${art.title}
+            </h1>
+
+            <p class="text-[17.5px] sm:text-[19px] leading-[1.6] text-ink/85 font-normal mb-6">
+              ${art.summary}
+            </p>
+
+            <div class="pt-5 border-t border-hairline flex flex-wrap items-center justify-between gap-4 text-[13px] text-muted">
+              <div><strong class="text-ink">${art.author}</strong></div>
+              <div class="font-mono text-[11px] text-eyebrow">${art.catLabel}</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Full-Length Publication Body -->
+        <section class="py-12 sm:py-16 bg-warm border-b border-hairline">
+          <div class="max-w-[1040px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <article class="lg:col-span-8 space-y-8">
+              <div class="bg-surface border border-hairline rounded-2xl p-6 sm:p-7 shadow-sm">
+                <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-accent font-semibold mb-2">Threat &amp; Enterprise Problem Context</div>
+                <p class="text-[15.5px] leading-[1.7] text-ink">${art.challenge}</p>
+              </div>
+
+              ${(art.sections || []).map(sec => `
+                <div class="space-y-3">
+                  <h2 class="font-serif text-[25px] sm:text-[29px] text-ink leading-snug">${sec.heading}</h2>
+                  <p class="text-[15.5px] leading-[1.75] text-muted">${sec.body}</p>
+                </div>
+              `).join('')}
+
+              ${art.codeBlock ? `
+                <div class="bg-console text-warm rounded-2xl overflow-hidden border border-console-border shadow-lg">
+                  <div class="px-5 py-3 bg-[#12100E] border-b border-console-border font-mono text-[10.5px] text-[#F4A381] font-semibold">
+                    ${art.codeTitle || 'TECHNICAL ARCHITECTURE SNAPSHOT'}
+                  </div>
+                  <pre class="p-5 sm:p-6 font-mono text-[12px] leading-[1.7] text-[#E7E0D6] overflow-x-auto whitespace-pre-wrap">${art.codeBlock}</pre>
+                </div>
+              ` : ''}
+
+              <div class="bg-quantum-soft/75 border border-quantum/25 rounded-2xl p-6 sm:p-7">
+                <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-quantum font-semibold mb-2">Vulnerability Handling &amp; Architecture Summary</div>
+                <p class="text-[15px] leading-[1.7] text-ink">${art.solution}</p>
+              </div>
+            </article>
+
+            <aside class="lg:col-span-4 lg:sticky lg:top-24 space-y-5">
+              <div class="bg-surface border border-hairline rounded-2xl p-6 shadow-sm">
+                <div class="font-mono text-[10.5px] uppercase tracking-[0.13em] text-accent font-semibold mb-3.5">Key Takeaways &amp; Impact</div>
+                <ul class="space-y-3 text-[13.5px] text-ink leading-relaxed">
+                  ${art.takeaways.map(t => `<li class="flex items-start gap-2.5"><span class="text-accent font-bold mt-0.5">-</span><span>${t}</span></li>`).join('')}
+                </ul>
+              </div>
+
+              <div class="bg-panel border border-hairline rounded-2xl p-6">
+                <h3 class="font-serif text-[20px] text-ink mb-2">Review this against your environment.</h3>
+                <p class="text-[13px] text-muted mb-4">Schedule a 30-minute walkthrough with SerenyaX architects.</p>
+                <button type="button" onclick="openPortalModal('advisor')" class="w-full bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md py-2.5 transition-colors mb-2.5">
+                  Book Architect Briefing
+                </button>
+                <a href="${art.relatedLink}" class="block text-center bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[13px] font-medium rounded-md py-2 transition-colors">
+                  Explore ${art.relatedLabel}
+                </a>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- Next / Previous + More Full-Page Publications -->
+        <section class="py-12 sm:py-16 bg-panel/45">
+          <div class="max-w-[1040px] mx-auto px-5 sm:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
+              <a href="article.html?id=${prevArt.id}" class="bg-surface border border-hairline hover:border-accent rounded-xl p-5 transition-all">
+                <span class="font-mono text-[10px] uppercase text-muted">Previous Publication</span>
+                <div class="font-serif text-[18px] text-ink mt-1">${prevArt.title}</div>
+              </a>
+              <a href="article.html?id=${nextArt.id}" class="bg-surface border border-hairline hover:border-accent rounded-xl p-5 text-left sm:text-right transition-all">
+                <span class="font-mono text-[10px] uppercase text-muted">Next Publication</span>
+                <div class="font-serif text-[18px] text-ink mt-1">${nextArt.title}</div>
+              </a>
+            </div>
+
+            <div class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent font-semibold mb-4">Related Full-Page Publications (Open in New Tab)</div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+              ${moreInCat.map(m => `
+                <a href="article.html?id=${m.id}" target="_blank" rel="noopener" class="bg-surface border border-hairline hover:border-accent rounded-xl p-5 flex flex-col justify-between transition-all">
+                  <div>
+                    <span class="font-mono text-[10px] uppercase text-quantum font-semibold">${m.type}</span>
+                    <h4 class="font-serif text-[17.5px] text-ink mt-1.5 mb-2 leading-snug">${m.title}</h4>
+                  </div>
+                  <span class="font-mono text-[11px] font-semibold text-accent">Read full article</span>
+                </a>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    })();
+  </script>
+</body>
+</html>

@@ -1,24 +1,1853 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SerenyaX</title>
-    <meta name="description" content="Transform your business with SerenyaX's cutting-edge IT services. Cloud solutions, cybersecurity, and digital transformation expertise." />
-    <meta name="author" content="SerenyaX" />
-    <link rel="icon" href="/favicon.ico" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico" />
+  <title>SerenyaX - Know Before You're Known</title>
 
-    <meta property="og:title" content="SerenyaX - Premium IT Services & Solutions" />
-    <meta property="og:description" content="Transform your business with SerenyaX's cutting-edge IT services. Cloud solutions, cybersecurity, and digital transformation expertise." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="/favicon.ico" />
-  </head>
+  <script src="site.js?v=7" charset="UTF-8"></script>
+  <script src="insights.js?v=7" charset="UTF-8"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = window.SERENYA_TAILWIND_CONFIG;</script>
+  <link rel="stylesheet" href="site.css?v=7" />
+</head>
+<body class="bg-warm text-ink font-sans antialiased selection:bg-accent-soft selection:text-accent">
 
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <!-- Shared Sticky Header -->
+  <div id="site-header"></div>
+
+  <main>
+    <!-- =====================================================================
+         1. ORIGINAL CLEAN HERO BANNER LAYOUT WITH AUTO-TRANSITION & IMPACT TYPOGRAPHY
+    ====================================================================== -->
+    <section aria-labelledby="hero-headline" onmouseenter="setHeroHover(true)" onmouseleave="setHeroHover(false)" class="relative w-full overflow-hidden">
+      <!-- Ambient Network Data-Flow Background -->
+      <div class="pointer-events-none select-none absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+        <svg viewBox="0 0 1440 680" preserveAspectRatio="xMidYMid slice" class="w-full h-full">
+          <defs>
+            <radialGradient id="ambientWash" cx="72%" cy="50%" r="48%">
+              <stop offset="0%" stop-color="#C85A32" stop-opacity="0.09" />
+              <stop offset="55%" stop-color="#C85A32" stop-opacity="0.03" />
+              <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="1440" height="680" fill="url(#ambientWash)" />
+          <circle cx="1050" cy="340" r="340" fill="none" stroke="#C85A32" stroke-opacity="0.07" stroke-width="1" />
+          <circle cx="1050" cy="340" r="470" fill="none" stroke="#C85A32" stroke-opacity="0.05" stroke-width="1" stroke-dasharray="6 10" />
+          <image href="serenyax-x-mark.png" x="80" y="390" width="210" height="210" opacity="0.05" />
+          <g fill="none" stroke="#C85A32" stroke-opacity="0.14" stroke-width="1.2">
+            <path d="M 80 120 C 420 90, 680 230, 1020 260" class="ambient-flow-line" />
+            <path d="M 0 360 C 360 330, 640 280, 1040 320" class="ambient-flow-slow" />
+            <path d="M 160 560 C 480 510, 740 420, 1080 380" class="ambient-flow-line" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="relative z-10 max-w-[1360px] mx-auto w-full px-5 sm:px-8 lg:px-10 pt-8 pb-8 lg:min-h-[590px] grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- LEFT COLUMN: Big + Small High-Impact Typography + Strikethrough Punch -->
+        <div class="lg:col-span-6 flex flex-col justify-center">
+          <h1 id="hero-headline" class="font-serif text-[40px] sm:text-[56px] lg:text-[64px] leading-[1.03] tracking-[-0.025em] font-normal text-ink">
+            <span id="hero-line-1" class="block font-normal text-ink/90">Know Before</span>
+            <span id="hero-line-2" class="block mt-1"><strong class="font-semibold text-ink">You're</strong> <span class="strike-reject italic font-semibold">Known</span></span>
+          </h1>
+
+          <!-- Big & Small Words Impact Statement (Replaces Dense Small-Text Paragraph) -->
+          <div id="hero-impact-wrap" class="mt-5 mb-7 space-y-3.5 max-w-[560px]">
+            <p id="hero-lead-statement" class="leading-snug">
+              <span class="font-mono text-[11.5px] uppercase tracking-[0.11em] text-muted block mb-1">Never be discovered through a breach headline</span>
+              <span class="font-serif text-[22px] sm:text-[26px] text-ink">Expose what breaks <em class="text-accent italic font-normal">before attackers strike.</em></span>
+            </p>
+
+            <div id="hero-beats" class="pt-3 border-t border-hairline/90 space-y-2">
+              <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+                <span class="font-serif text-[20px] sm:text-[22px] font-medium text-ink">See Every Risk</span>
+                <span class="text-[13.5px] text-muted">across apps, cloud, endpoints &amp; AI agents</span>
+              </div>
+              <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+                <span class="font-serif text-[20px] sm:text-[22px] font-medium text-accent italic">Automate Every Cert</span>
+                <span class="text-[13.5px] text-muted">from 47-day TLS to Post-Quantum</span>
+              </div>
+              <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+                <span class="font-serif text-[20px] sm:text-[22px] font-medium text-ink">Own Your Entire SOC</span>
+                <span class="text-[13.5px] text-muted">100% sovereign inside your own walls</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="hero-ctas" class="flex flex-wrap items-center gap-3.5">
+            <a id="hero-primary-cta" href="certaxis-clm.html" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[14.5px] font-medium rounded-md px-6 py-3 transition-colors shadow-sm">
+              <span>Explore CertAxis CLM (Live)</span>
+            </a>
+            <a id="hero-secondary-cta" href="xybersec.html" class="inline-flex items-center gap-2 bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14.5px] font-medium rounded-md px-5 py-3 transition-colors">
+              <span>Explore XyberSec (Launching Soon)</span>
+            </a>
+            <button type="button" onclick="openPortalModal('advisor')" class="inline-flex items-center gap-1.5 text-[14px] font-medium text-ink/85 hover:text-accent underline decoration-ink/25 underline-offset-4 px-1 py-2">
+              Talk to a CISO advisor
+            </button>
+          </div>
+        </div>
+
+          <!-- RIGHT COLUMN: 5 Independent Mobile-Compatible Tab Visuals -->
+          <div class="lg:col-span-6 right-arch-grid flex flex-col items-center justify-center relative min-h-[300px] sm:min-h-[390px] lg:min-h-[450px] p-1 sm:p-2.5 overflow-visible">
+            <div class="relative w-full max-w-[590px] mx-auto flex flex-col items-center justify-center">
+
+              <!-- =========================================================
+                   TAB 01 VISUAL: Architectural Concentric-Ring "X" (Inline Node Captions Only)
+              ========================================================== -->
+              <div id="visual-0" class="visual-panel w-full flex flex-col items-center justify-center transition-opacity duration-300 opacity-100">
+                <div class="w-full flex flex-wrap items-center justify-between gap-1 mb-1 px-1 sm:px-2">
+                  <span class="font-mono text-[9.5px] sm:text-[10.5px] uppercase tracking-[0.11em] text-eyebrow font-semibold">Interactive Trust Journey | Tap or hover node</span>
+                  <button type="button" onclick="toggleRingListView()" id="ring-list-toggle" class="font-mono text-[10.5px] sm:text-[11px] font-semibold text-accent hover:underline">
+                    Keyboard / List view
+                  </button>
+                </div>
+
+                <div id="ring-accessible-list" class="hidden w-full soft-card rounded-2xl p-4 space-y-3 my-2 text-[13px]">
+                  <div class="p-2.5 rounded-xl bg-warm border border-hairline">
+                    <div class="font-mono text-[10.5px] uppercase text-accent font-semibold">Outer Ring | Digital Transformation</div>
+                    <div class="text-ink mt-0.5"><strong>Cloud, Identities, Apps, Data</strong> - Every digital leap expands the estate you must secure and govern.</div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-warm border border-hairline">
+                    <div class="font-mono text-[10.5px] uppercase text-accent font-semibold">Middle Ring | Detect &amp; Respond</div>
+                    <div class="text-ink mt-0.5"><strong>NDR, SIEM, SOAR, XDR, UEBA</strong> - Cross-telemetry detection and approval-gated response.</div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-warm border border-hairline">
+                    <div class="font-mono text-[10.5px] uppercase text-accent font-semibold">Inner Ring | Protect &amp; Trust</div>
+                    <div class="text-ink mt-0.5"><strong>PKI, DLP, AI Trust</strong> - Automated certificate lifecycles, data protection &amp; sovereign AI guardrails.</div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-accent-soft border border-accent/25">
+                    <div class="font-mono text-[10.5px] uppercase text-accent font-semibold">Centre "X" | Sovereign Control</div>
+                    <div class="text-ink mt-0.5">Indigenous engineering, tamper-evident audit trails, and complete Indian data residency.</div>
+                  </div>
+                </div>
+
+                <svg id="ring-svg-diagram" viewBox="0 0 760 640" class="w-full h-auto max-h-[275px] sm:max-h-[380px] lg:max-h-[415px] select-none block overflow-visible" role="img" aria-label="SerenyaX concentric trust journey">
+                <defs>
+                  <path id="orig-arc-outer" d="M 115 315 A 240 240 0 0 1 595 315" fill="none" />
+                  <path id="orig-arc-mid" d="M 178 315 A 177 177 0 0 1 532 315" fill="none" />
+                  <path id="orig-arc-inner" d="M 240 315 A 115 115 0 0 1 470 315" fill="none" />
+                  <path id="orig-arc-plane" d="M 290 315 A 65 65 0 0 1 420 315" fill="none" />
+                  <radialGradient id="origCoreGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#C85A32" stop-opacity="0.20" />
+                    <stop offset="65%" stop-color="#C85A32" stop-opacity="0.05" />
+                    <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0" />
+                  </radialGradient>
+                  <radialGradient id="origOrbGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#C85A32" stop-opacity="0.45" />
+                    <stop offset="50%" stop-color="#C85A32" stop-opacity="0.14" />
+                    <stop offset="100%" stop-color="#C85A32" stop-opacity="0" />
+                  </radialGradient>
+                  <linearGradient id="origPqcArcGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#C85A32" stop-opacity="0.12" />
+                    <stop offset="60%" stop-color="#C85A32" stop-opacity="0.7" />
+                    <stop offset="100%" stop-color="#C85A32" stop-opacity="0.95" />
+                  </linearGradient>
+                  <filter id="origMedShadow" x="-30%" y="-30%" width="160%" height="160%">
+                    <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#5C3220" flood-opacity="0.14" />
+                  </filter>
+                </defs>
+
+                <circle cx="355" cy="315" r="305" fill="none" stroke="#C85A32" stroke-opacity="0.08" stroke-width="1" />
+                <circle cx="355" cy="315" r="276" fill="none" stroke="#C85A32" stroke-opacity="0.13" stroke-width="1" stroke-dasharray="4 10" />
+                <circle cx="355" cy="315" r="145" fill="url(#origCoreGlow)" />
+                <circle cx="355" cy="315" r="240" fill="none" stroke="#C85A32" class="inward-pulse-ring" />
+
+                <g stroke="#C85A32" stroke-opacity="0.12" stroke-width="0.75">
+                  <line x1="355" y1="35" x2="355" y2="595" />
+                  <line x1="75" y1="315" x2="635" y2="315" />
+                  <line x1="158" y1="118" x2="552" y2="512" />
+                  <line x1="552" y1="118" x2="158" y2="512" />
+                </g>
+
+                <circle cx="355" cy="315" r="244" fill="none" stroke="#C85A32" stroke-opacity="0.14" stroke-width="0.9" />
+                <circle cx="355" cy="315" r="240" fill="none" stroke="#C85A32" stroke-opacity="0.44" stroke-width="1.4" />
+                <circle cx="355" cy="315" r="181" fill="none" stroke="#C85A32" stroke-opacity="0.16" stroke-width="0.9" />
+                <circle cx="355" cy="315" r="177" fill="none" stroke="#C85A32" stroke-opacity="0.54" stroke-width="1.4" />
+                <circle cx="355" cy="315" r="119" fill="none" stroke="#C85A32" stroke-opacity="0.18" stroke-width="0.9" />
+                <circle cx="355" cy="315" r="115" fill="none" stroke="#C85A32" stroke-opacity="0.68" stroke-width="1.5" />
+
+                <g id="hero-compass-ticks" stroke="#C85A32"></g>
+
+                <text font-family="Inter, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.04em" fill="#7D3B22">
+                  <textPath href="#orig-arc-outer" startOffset="50%" text-anchor="middle">Digital Transformation</textPath>
+                </text>
+                <text font-family="Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="0.04em" fill="#994122">
+                  <textPath href="#orig-arc-mid" startOffset="50%" text-anchor="middle">Detect &amp; Respond</textPath>
+                </text>
+                <text font-family="Inter, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.03em" fill="#B04C27">
+                  <textPath href="#orig-arc-inner" startOffset="50%" text-anchor="middle">Protect &amp; Trust</textPath>
+                </text>
+                <text font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" letter-spacing="0.12em" fill="#994122">
+                  <textPath href="#orig-arc-plane" startOffset="50%" text-anchor="middle">SOVEREIGN CORE</textPath>
+                </text>
+
+                <!-- Outer Ring Interactive Nodes (Inline caption update only - never navigates away) -->
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('OUTER RING | CLOUD', 'Multi-cloud workloads, Kubernetes clusters and hybrid infrastructure estates.')" onmouseenter="setRingCaption('OUTER RING | CLOUD', 'Multi-cloud workloads, Kubernetes clusters and hybrid infrastructure estates.')" onfocus="setRingCaption('OUTER RING | CLOUD', 'Multi-cloud workloads, Kubernetes clusters and hybrid infrastructure estates.')">
+                  <circle class="node-dot" cx="185" cy="145" r="5.5" fill="#C85A32" />
+                  <text x="171" y="149" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#1C1917">Cloud</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('OUTER RING | IDENTITIES', 'Workforce users, privileged admins, service accounts and machine TLS certificates.')" onmouseenter="setRingCaption('OUTER RING | IDENTITIES', 'Workforce users, privileged admins, service accounts and machine TLS certificates.')" onfocus="setRingCaption('OUTER RING | IDENTITIES', 'Workforce users, privileged admins, service accounts and machine TLS certificates.')">
+                  <circle class="node-dot" cx="525" cy="145" r="5.5" fill="#C85A32" />
+                  <text x="539" y="149" text-anchor="start" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#1C1917">Identities</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('OUTER RING | APPS', 'Enterprise web services, payment APIs, CI/CD pipelines and AI-enabled workflows.')" onmouseenter="setRingCaption('OUTER RING | APPS', 'Enterprise web services, payment APIs, CI/CD pipelines and AI-enabled workflows.')" onfocus="setRingCaption('OUTER RING | APPS', 'Enterprise web services, payment APIs, CI/CD pipelines and AI-enabled workflows.')">
+                  <circle class="node-dot" cx="185" cy="485" r="5.5" fill="#C85A32" />
+                  <text x="171" y="493" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#1C1917">Apps</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('OUTER RING | DATA', 'Regulated PII, financial records, digitized archives and intellectual property.')" onmouseenter="setRingCaption('OUTER RING | DATA', 'Regulated PII, financial records, digitized archives and intellectual property.')" onfocus="setRingCaption('OUTER RING | DATA', 'Regulated PII, financial records, digitized archives and intellectual property.')">
+                  <circle class="node-dot" cx="525" cy="485" r="5.5" fill="#C85A32" />
+                  <text x="539" y="493" text-anchor="start" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#1C1917">Data</text>
+                </g>
+
+                <!-- Middle Ring Nodes -->
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('DETECT | NDR', 'NetFlow, Zeek & Suricata network analytics to detect beaconing and East-West lateral movement.')" onmouseenter="setRingCaption('DETECT | NDR', 'NetFlow, Zeek & Suricata network analytics to detect beaconing and East-West lateral movement.')" onfocus="setRingCaption('DETECT | NDR', 'NetFlow, Zeek & Suricata network analytics to detect beaconing and East-West lateral movement.')">
+                  <circle class="node-dot" cx="195" cy="239" r="5" fill="#C85A32" />
+                  <text x="180" y="244" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#1C1917">NDR</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('DETECT | SIEM', 'Sigma-compatible correlation across endpoint, network, cloud and identity logs.')" onmouseenter="setRingCaption('DETECT | SIEM', 'Sigma-compatible correlation across endpoint, network, cloud and identity logs.')" onfocus="setRingCaption('DETECT | SIEM', 'Sigma-compatible correlation across endpoint, network, cloud and identity logs.')">
+                  <circle class="node-dot" cx="178" cy="315" r="5" fill="#C85A32" />
+                  <text x="163" y="320" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#1C1917">SIEM</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('RESPOND | SOAR', 'Automated containment playbooks with mandatory human approval gates and ITSM case sync.')" onmouseenter="setRingCaption('RESPOND | SOAR', 'Automated containment playbooks with mandatory human approval gates and ITSM case sync.')" onfocus="setRingCaption('RESPOND | SOAR', 'Automated containment playbooks with mandatory human approval gates and ITSM case sync.')">
+                  <circle class="node-dot" cx="206" cy="412" r="5" fill="#C85A32" />
+                  <text x="191" y="417" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#1C1917">SOAR</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('DETECT | XDR', 'Cross-telemetry blast radius, process trees and unified incident timelines.')" onmouseenter="setRingCaption('DETECT | XDR', 'Cross-telemetry blast radius, process trees and unified incident timelines.')" onfocus="setRingCaption('DETECT | XDR', 'Cross-telemetry blast radius, process trees and unified incident timelines.')">
+                  <circle class="node-dot" cx="515" cy="239" r="5" fill="#C85A32" />
+                  <text x="530" y="244" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#1C1917">XDR</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('DETECT | UEBA', 'Spot the insider before the incident - behavioural baselines & impossible-travel scoring.')" onmouseenter="setRingCaption('DETECT | UEBA', 'Spot the insider before the incident - behavioural baselines & impossible-travel scoring.')" onfocus="setRingCaption('DETECT | UEBA', 'Spot the insider before the incident - behavioural baselines & impossible-travel scoring.')">
+                  <circle class="node-dot" cx="504" cy="412" r="5" fill="#C85A32" />
+                  <text x="519" y="417" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#1C1917">UEBA</text>
+                </g>
+
+                <!-- Inner Ring Nodes -->
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('PROTECT | PKI (CERTAXIS)', 'Standalone centralized PKI lifecycle automation: discovery, internal CA, ACME v2 & 47-day renewal.')" onmouseenter="setRingCaption('PROTECT | PKI (CERTAXIS)', 'Standalone centralized PKI lifecycle automation: discovery, internal CA, ACME v2 & 47-day renewal.')" onfocus="setRingCaption('PROTECT | PKI (CERTAXIS)', 'Standalone centralized PKI lifecycle automation: discovery, internal CA, ACME v2 & 47-day renewal.')">
+                  <circle class="node-dot" cx="240" cy="315" r="5" fill="#C85A32" />
+                  <text x="254" y="320" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#994122">PKI</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('PROTECT | DLP', '100+ PII patterns, Hindi & English OCR, and a 72-hour DPDP breach-report workflow.')" onmouseenter="setRingCaption('PROTECT | DLP', '100+ PII patterns, Hindi & English OCR, and a 72-hour DPDP breach-report workflow.')" onfocus="setRingCaption('PROTECT | DLP', '100+ PII patterns, Hindi & English OCR, and a 72-hour DPDP breach-report workflow.')">
+                  <circle class="node-dot" cx="470" cy="315" r="5" fill="#C85A32" />
+                  <text x="456" y="320" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#994122">DLP</text>
+                </g>
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('PROTECT | AI TRUST', 'On-premises AI copilot with PII redaction plus enterprise AI workflow guardrails.')" onmouseenter="setRingCaption('PROTECT | AI TRUST', 'On-premises AI copilot with PII redaction plus enterprise AI workflow guardrails.')" onfocus="setRingCaption('PROTECT | AI TRUST', 'On-premises AI copilot with PII redaction plus enterprise AI workflow guardrails.')">
+                  <circle class="node-dot" cx="355" cy="430" r="5" fill="#C85A32" />
+                  <text x="355" y="452" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#994122">AI Trust</text>
+                </g>
+
+                <!-- CertAxis Callout -->
+                <circle cx="525" cy="145" r="14" fill="url(#origOrbGlow)" />
+                <polyline points="525,145 568,98 602,98" fill="none" stroke="#C85A32" stroke-opacity="0.7" stroke-width="1.2" />
+                <circle cx="525" cy="145" r="3.5" fill="#FFFFFF" stroke="#C85A32" stroke-width="1.5" />
+                <text x="610" y="94" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1C1917">CertAxis CLM</text>
+                <text x="610" y="111" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#B04C27">Standalone | Live</text>
+
+                <!-- PQC Migration Engine Stream -->
+                <g>
+                  <line x1="470" y1="315" x2="638" y2="315" stroke="#C85A32" stroke-opacity="0.4" stroke-width="1.3" class="stream-line" />
+                  <line x1="470" y1="306" x2="626" y2="306" stroke="#C85A32" stroke-opacity="0.24" stroke-width="1" class="stream-line" />
+                  <line x1="470" y1="324" x2="626" y2="324" stroke="#C85A32" stroke-opacity="0.24" stroke-width="1" class="stream-line" />
+                  <circle cx="646" cy="315" r="24" fill="url(#origOrbGlow)" />
+                  <circle cx="646" cy="315" r="9" fill="#FDF2EE" stroke="#C85A32" stroke-width="1.6" />
+                  <circle cx="646" cy="315" r="3.5" fill="#C85A32" />
+                  <text x="646" y="352" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#1C1917">PQC Engine</text>
+                  <text x="646" y="368" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#57534E">Hybrid &amp; ML-DSA</text>
+                </g>
+
+                <!-- Bottom-Left PQC Arc -->
+                <path d="M 142 426 A 240 240 0 0 0 282 543" fill="none" stroke="url(#origPqcArcGrad)" stroke-width="4" stroke-linecap="round" />
+                <circle cx="142" cy="426" r="4" fill="#C85A32" />
+                <text x="128" y="446" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#B04C27">PQC Readiness</text>
+                <text x="128" y="462" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#57534E">47d -&gt; Quantum</text>
+
+                <!-- Center X Medallion (Exact Original SerenyaX Logo "X" Pattern) -->
+                <g tabindex="0" class="ring-hit-node" onclick="setRingCaption('CENTRE X | SERENYAX SOVEREIGN ENGINEERING', '100% Indian intellectual property, tamper-evident audit logs & sovereign on-premises deployment.')" onmouseenter="setRingCaption('CENTRE X | SERENYAX SOVEREIGN ENGINEERING', '100% Indian intellectual property, tamper-evident audit logs & sovereign on-premises deployment.')" onfocus="setRingCaption('CENTRE X | SERENYAX SOVEREIGN ENGINEERING', '100% Indian intellectual property, tamper-evident audit logs & sovereign on-premises deployment.')">
+                  <circle cx="355" cy="315" r="39" fill="#FFFFFF" stroke="#C85A32" stroke-width="1.9" />
+                  <image href="serenyax-x-mark.png" x="333" y="293" width="44" height="44" />
+                </g>
+
+                <!-- Floating Roadmap Card -->
+                <g filter="url(#origMedShadow)">
+                  <rect x="438" y="505" width="296" height="90" rx="14" fill="#FFFFFF" fill-opacity="0.94" stroke="#E5C5B5" stroke-width="1.1" />
+                  <text x="456" y="529" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" letter-spacing="0.1em" fill="#B04C27">PQC READINESS ROADMAP</text>
+                  <text x="456" y="551" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1C1917">Discover &gt; Assess &gt; Automate &gt; Migrate</text>
+                  <text x="456" y="572" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#57534E">CertAxis CLM | 47-Day Ready</text>
+                  <text x="456" y="587" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#B04C27">CycloneDX CBOM | OpenAPI</text>
+                </g>
+              </svg>
+
+              <!-- Live Inline Ring Caption Strip (No navigation hijack) -->
+              <div class="w-full soft-card rounded-xl px-4 py-2.5 mt-1" aria-live="polite">
+                <span id="ring-cap-tag" class="font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-accent block">DETECT | UEBA</span>
+                <span id="ring-cap-body" class="text-[12.5px] text-ink font-medium">Spot the insider before the incident - behavioural baselines &amp; impossible-travel scoring.</span>
+              </div>
+            </div>
+
+            <!-- =========================================================
+                 TAB 02 VISUAL: CERTAXIS CLM & PQC ONLY (Standalone Live Product + PQC Timeline)
+            ========================================================== -->
+            <div id="visual-1" class="visual-panel hidden w-full flex-col items-center justify-center gap-3.5 transition-opacity duration-300 opacity-0">
+              <div class="w-full soft-card rounded-2xl p-4 sm:p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <div class="inline-flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-accent"></span>
+                    <span class="font-mono text-[10px] sm:text-[10.5px] uppercase tracking-[0.12em] font-semibold text-accent">CertAxis CLM | Standalone Live Platform</span>
+                  </div>
+                  <a href="certaxis-clm.html" class="font-mono text-[11px] font-semibold text-accent hover:underline">Open Product Page</a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                  <div class="rounded-xl bg-warm/90 border border-hairline p-3 text-center">
+                    <div class="w-8 h-8 rounded-lg bg-accent-soft text-accent flex items-center justify-center mx-auto mb-1.5 font-mono text-[11px] font-bold">CA</div>
+                    <div class="text-[12px] font-semibold text-ink">Internal CA</div>
+                    <div class="text-[10px] text-muted mt-0.5">CRL | OCSP | HSM</div>
+                  </div>
+                  <div class="rounded-xl bg-accent-soft/80 border border-accent/25 p-3 text-center">
+                    <div class="w-8 h-8 rounded-lg bg-accent text-white flex items-center justify-center mx-auto mb-1.5 font-mono text-[11px] font-bold">47d</div>
+                    <div class="text-[12px] font-semibold text-ink">ACME v2 Renew</div>
+                    <div class="text-[10px] text-accent font-medium mt-0.5">500-Host Batches</div>
+                  </div>
+                  <div class="rounded-xl bg-quantum-soft/80 border border-quantum/25 p-3 text-center">
+                    <div class="w-8 h-8 rounded-lg bg-quantum text-white flex items-center justify-center mx-auto mb-1.5 font-mono text-[11px] font-bold">PQ</div>
+                    <div class="text-[12px] font-semibold text-ink">PQC &amp; CBOM</div>
+                    <div class="text-[10px] text-quantum font-medium mt-0.5">NIST IR 8547</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4-Step Inline PQC Stepper + Dividing Arrows -->
+              <div class="w-full soft-card-quantum rounded-2xl p-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                  <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-quantum font-semibold">PQC Migration Roadmap (Click Step)</span>
+                  <span class="inline-flex items-center gap-1 font-mono text-[10px] text-accent font-semibold">
+                    <span>100d</span>
+                    <svg class="w-3 h-3 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                    <span>47d TLS</span>
+                    <svg class="w-3 h-3 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                    <span>NIST PQC</span>
+                  </span>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-2.5">
+                  <button type="button" onclick="setPqcStep(0)" aria-pressed="true" class="pqc-btn relative px-2.5 py-2 rounded-lg border border-quantum border-l-4 bg-quantum text-white font-mono text-[10.5px] font-semibold text-left flex items-center justify-between">
+                    <span>01 Discover</span>
+                    <svg class="w-3 h-3 opacity-80 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5L10.5 8 6 12.5"/></svg>
+                  </button>
+                  <button type="button" onclick="setPqcStep(1)" aria-pressed="false" class="pqc-btn relative px-2.5 py-2 rounded-lg border border-hairline bg-white text-ink font-mono text-[10.5px] font-semibold text-left flex items-center justify-between">
+                    <span>02 Assess</span>
+                    <svg class="w-3 h-3 opacity-70 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5L10.5 8 6 12.5"/></svg>
+                  </button>
+                  <button type="button" onclick="setPqcStep(2)" aria-pressed="false" class="pqc-btn relative px-2.5 py-2 rounded-lg border border-hairline bg-white text-ink font-mono text-[10.5px] font-semibold text-left flex items-center justify-between">
+                    <span>03 Automate</span>
+                    <svg class="w-3 h-3 opacity-70 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5L10.5 8 6 12.5"/></svg>
+                  </button>
+                  <button type="button" onclick="setPqcStep(3)" aria-pressed="false" class="pqc-btn relative px-2.5 py-2 rounded-lg border border-hairline border-r-4 bg-white text-ink font-mono text-[10.5px] font-semibold text-left flex items-center justify-between">
+                    <span>04 Migrate</span>
+                    <span class="font-mono text-[8.5px] uppercase px-1 rounded bg-quantum/15 text-quantum">End</span>
+                  </button>
+                </div>
+                <div id="pqc-desc" class="bg-white/90 border border-quantum/20 rounded-xl p-3 text-[12.5px] text-ink leading-relaxed">
+                  <strong class="text-quantum font-semibold">01 Discover:</strong> Inventory every certificate, key, CA and algorithm across network, cloud and Kubernetes into a CycloneDX CBOM.
+                </div>
+              </div>
+            </div>
+
+            <!-- =========================================================
+                 TAB 03 VISUAL: XYBERSEC ONLY (Standalone Unified SOC Platform)
+            ========================================================== -->
+            <div id="visual-2" class="visual-panel hidden w-full flex-col items-center justify-center gap-4 transition-opacity duration-300 opacity-0 relative overflow-visible">
+              <div class="w-full flex flex-col justify-between gap-3.5 py-1">
+                <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/85 border border-accent/20 px-3 py-1 font-mono text-[10px] font-medium text-ink shadow-sm">Endpoints</span>
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/85 border border-hairline px-3 py-1 font-mono text-[10px] font-medium text-ink shadow-sm">East-West Network</span>
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/85 border border-accent/20 px-3 py-1 font-mono text-[10px] font-medium text-ink shadow-sm">Cloud &amp; Identity</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-stretch">
+                  <div class="sm:col-span-6 soft-card-accent rounded-2xl p-5 flex flex-col justify-between gap-3.5">
+                    <div>
+                      <div class="inline-flex items-center gap-2 mb-2.5">
+                        
+                        <span class="font-mono text-[9.5px] uppercase tracking-[0.12em] font-semibold text-accent">Standalone SOC Platform</span>
+                      </div>
+                      <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-white border border-accent/20 flex items-center justify-center shrink-0">
+                          <img src="serenyax-x-mark.png" alt="" aria-hidden="true" class="w-6 h-6 object-contain" />
+                        </div>
+                        <div>
+                          <div class="font-serif text-[20px] font-medium text-ink">XyberSec</div>
+                          <div class="font-mono text-[9.5px] uppercase tracking-[0.06em] text-muted">9 Modules | On-Premises</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-1.5 pt-2.5 border-t border-accent/15 font-mono text-[10px]">
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">SIEM</span>
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">XDR</span>
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">NDR</span>
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">UEBA</span>
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">DLP</span>
+                      <span class="px-2 py-0.5 rounded bg-white text-ink">SOAR</span>
+                      <span class="px-2 py-0.5 rounded bg-accent text-white font-semibold">Local AI</span>
+                    </div>
+                  </div>
+
+                  <aside class="sm:col-span-6 soft-card rounded-2xl p-5 flex flex-col justify-between gap-3">
+                    <div class="flex items-center justify-between pb-2 border-b border-hairline">
+                      <span class="font-mono text-[10px] uppercase tracking-[0.12em] font-semibold text-ink">Live SOC Triage</span>
+                      <span class="inline-flex items-center gap-1.5 font-mono text-[9px] uppercase text-accent font-semibold">PII Redacted</span>
+                    </div>
+                    <div class="space-y-2.5 text-[12px]">
+                      <div class="flex items-center justify-between gap-2"><span class="font-medium text-ink truncate">Impossible Travel + DLP Match</span><span class="font-mono text-[9.5px] uppercase text-accent font-semibold">Triaged</span></div>
+                      <div class="flex items-center justify-between gap-2"><span class="font-medium text-ink truncate">Kerberos TGT + Beacon</span><span class="font-mono text-[9.5px] uppercase text-muted">Contained</span></div>
+                      <div class="flex items-center justify-between gap-2"><span class="font-medium text-ink truncate">CVSS + EPSS + KEV Triage</span><span class="font-mono text-[9.5px] uppercase text-muted">Ranked</span></div>
+                    </div>
+                    <div class="pt-2 border-t border-hairline flex items-center justify-between">
+                      <span class="font-mono text-[9.5px] text-accent font-semibold">Status: Launching Soon</span>
+                      <a href="xybersec.html" class="font-mono text-[10.5px] font-semibold text-accent hover:underline">Open Product Page</a>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </div>
+
+            <!-- =========================================================
+                 TAB 04 VISUAL: Pure Security Services (Exploitability Focus, AI Pentest, Sample Report & Trainings - ZERO DMS/MarkX!)
+            ========================================================== -->
+            <div id="visual-3" class="visual-panel hidden w-full flex-col items-center justify-center gap-3.5 transition-opacity duration-300 opacity-0">
+              <div class="w-full soft-card rounded-2xl p-4 sm:p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <span class="font-mono text-[10px] uppercase tracking-[0.12em] font-semibold text-accent">Packaged Security Assessments &amp; Advisory</span>
+                  <a href="pentesting-security-assessment.html#sample-report" class="font-mono text-[10.5px] font-semibold text-accent hover:underline">Sample Report</a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <div class="rounded-xl bg-warm border border-hairline p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-accent mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">Pentest, Cloud &amp; Endpoint</div>
+                    <div class="text-[11px] text-muted mt-0.5">App, Cloud, Endpoint, AD &amp; Red Team</div>
+                  </div>
+                  <div class="rounded-xl bg-quantum-soft/65 border border-quantum/25 p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-quantum mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">AI, LLM, Agentic &amp; RAG Pentest</div>
+                    <div class="text-[11px] text-muted mt-0.5">Prompt injection, MCP tools &amp; vector ACLs</div>
+                  </div>
+                  <div class="rounded-xl bg-accent-soft/65 border border-accent/25 p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-accent mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">Exploitability &amp; Sample Report</div>
+                    <div class="text-[11px] text-muted mt-0.5">Choke-point PoC &amp; EPSS/KEV - not CVE dumps</div>
+                  </div>
+                  <div class="rounded-xl bg-warm border border-hairline p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-ink mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">Practice Setup &amp; Trainings</div>
+                    <div class="text-[11px] text-muted mt-0.5">SOC/SSDLC/PKI setup + PQC, EMV &amp; Tools</div>
+                  </div>
+                </div>
+              </div>
+              <div class="w-full soft-card rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] sm:text-[10.5px] font-semibold">
+                <span class="text-accent">Exploitability Focus</span>
+                <svg class="w-3.5 h-3.5 text-accent shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                <span class="text-ink">Attack Tree &amp; STRIDE/PASTA</span>
+                <svg class="w-3.5 h-3.5 text-accent shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                <span class="text-quantum">OWASP + CWE Report</span>
+                <svg class="w-3.5 h-3.5 text-quantum shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                <span class="text-ink">Free Retest</span>
+              </div>
+            </div>
+
+            <!-- =========================================================
+                 TAB 05 VISUAL: Digital Transformation (AI-DMS, MarkX OMR & Standard AI Workflows)
+            ========================================================== -->
+            <div id="visual-4" class="visual-panel hidden w-full flex-col items-center justify-center gap-3.5 transition-opacity duration-300 opacity-0">
+              <div class="w-full soft-card-quantum rounded-2xl p-4 sm:p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <span class="font-mono text-[10px] uppercase tracking-[0.12em] font-semibold text-quantum">Digital Transformation &amp; Enterprise AI</span>
+                  <a href="ai-workflow-services.html" class="font-mono text-[10.5px] font-semibold text-accent hover:underline">AI Workflow Page</a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <div class="rounded-xl bg-white border border-quantum/25 p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-quantum mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">AI-Powered DMS</div>
+                    <div class="text-[11px] text-muted mt-0.5">High Courts, medical, libraries &amp; ministries</div>
+                  </div>
+                  <div class="rounded-xl bg-white border border-hairline p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-accent mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">MarkX OMR Platform</div>
+                    <div class="text-[11px] text-muted mt-0.5">Offline CV scanning, 4-script OCR &amp; NCC certs</div>
+                  </div>
+                  <div class="rounded-xl bg-white border border-hairline p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-accent mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">Standard AI Workflows</div>
+                    <div class="text-[11px] text-muted mt-0.5">Turnkey automation from dev to delivery</div>
+                  </div>
+                  <div class="rounded-xl bg-white border border-quantum/25 p-3.5">
+                    <div class="w-2 h-2 rounded-full bg-quantum mb-1.5"></div>
+                    <div class="text-[13px] font-semibold text-ink">Sovereign Private RAG</div>
+                    <div class="text-[11px] text-muted mt-0.5">On-premises &amp; RBAC permission-enforced</div>
+                  </div>
+                </div>
+              </div>
+              <div class="w-full soft-card rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] sm:text-[10.5px] font-semibold">
+                <span class="text-quantum">Digitize Archives</span>
+                <svg class="w-3.5 h-3.5 text-quantum shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                <span class="text-ink">Evaluate at Scale</span>
+                <svg class="w-3.5 h-3.5 text-accent shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                <span class="text-accent">Automate Dev-to-Delivery</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Original Full-Width 5-Tab Bar Layout with Live Auto-Transition Progress -->
+      <div class="relative z-10 w-full border-t border-hairline bg-white/85 backdrop-blur-md">
+        <div role="tablist" aria-label="Banner story tabs" class="max-w-[1360px] mx-auto flex overflow-x-auto snap-x lg:grid lg:grid-cols-5 divide-x divide-hairline border-x border-hairline">
+          <button type="button" role="tab" aria-selected="true" id="tab-0" onclick="selectHomeTabManual(0)" onkeydown="handleTabKey(event, 0)" class="tab-btn min-w-[225px] lg:min-w-0 snap-start relative text-left px-4 sm:px-5 py-4 bg-white transition-colors">
+            <div class="font-mono text-[10px] tracking-[0.11em] uppercase text-accent font-semibold mb-1">01 &nbsp;MISSION</div>
+            <div class="text-[13px] font-semibold text-ink leading-snug">Know Before You're <span class="line-through text-accent">Known</span>.</div>
+            <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-hairline/40 overflow-hidden"><div id="prog-0" class="h-full bg-accent transition-all duration-75" style="width:0%"></div></div>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" id="tab-1" onclick="selectHomeTabManual(1)" onkeydown="handleTabKey(event, 1)" class="tab-btn min-w-[225px] lg:min-w-0 snap-start relative text-left px-4 sm:px-5 py-4 bg-transparent hover:bg-white/60 transition-colors">
+            <div class="font-mono text-[10px] tracking-[0.11em] uppercase text-muted font-semibold mb-1">02 &nbsp;CERTAXIS &amp; PQC <span class="ml-1 px-1.5 py-0.5 rounded bg-accent-soft text-accent text-[8.5px]">LIVE</span></div>
+            <div class="text-[13px] font-semibold text-ink leading-snug">Standalone PKI lifecycle &amp; quantum migration.</div>
+            <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-hairline/40 overflow-hidden"><div id="prog-1" class="h-full bg-accent transition-all duration-75" style="width:0%"></div></div>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" id="tab-2" onclick="selectHomeTabManual(2)" onkeydown="handleTabKey(event, 2)" class="tab-btn min-w-[225px] lg:min-w-0 snap-start relative text-left px-4 sm:px-5 py-4 bg-transparent hover:bg-white/60 transition-colors">
+            <div class="font-mono text-[10px] tracking-[0.11em] uppercase text-muted font-semibold mb-1">03 &nbsp;XYBERSEC <span class="ml-1 px-1.5 py-0.5 rounded bg-accent-soft text-accent text-[8.5px]">LAUNCHING SOON</span></div>
+            <div class="text-[13px] font-semibold text-ink leading-snug">Standalone unified SOC &amp; local AI triage.</div>
+            <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-hairline/40 overflow-hidden"><div id="prog-2" class="h-full bg-accent transition-all duration-75" style="width:0%"></div></div>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" id="tab-3" onclick="selectHomeTabManual(3)" onkeydown="handleTabKey(event, 3)" class="tab-btn min-w-[225px] lg:min-w-0 snap-start relative text-left px-4 sm:px-5 py-4 bg-transparent hover:bg-white/60 transition-colors">
+            <div class="font-mono text-[10px] tracking-[0.11em] uppercase text-muted font-semibold mb-1">04 &nbsp;SECURITY SERVICES</div>
+            <div class="text-[13px] font-semibold text-ink leading-snug">Exploitability-led pentest, AI/RAG &amp; sample reports.</div>
+            <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-hairline/40 overflow-hidden"><div id="prog-3" class="h-full bg-accent transition-all duration-75" style="width:0%"></div></div>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" id="tab-4" onclick="selectHomeTabManual(4)" onkeydown="handleTabKey(event, 4)" class="tab-btn min-w-[225px] lg:min-w-0 snap-start relative text-left px-4 sm:px-5 py-4 bg-transparent hover:bg-white/60 transition-colors">
+            <div class="font-mono text-[10px] tracking-[0.11em] uppercase text-muted font-semibold mb-1">05 &nbsp;DIGITAL TRANSFORMATION</div>
+            <div class="text-[13px] font-semibold text-ink leading-snug">AI-DMS, MarkX OMR &amp; AI dev-to-delivery.</div>
+            <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-hairline/40 overflow-hidden"><div id="prog-4" class="h-full bg-accent transition-all duration-75" style="width:0%"></div></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         2. FIRST: CYBERSECURITY PRODUCT LINE - PRODUCT 1: CERTAXIS CLM + PQC MIGRATION
+    ====================================================================== -->
+    <section id="product-certaxis" class="py-12 sm:py-20 border-t border-b border-hairline bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
+          <div class="max-w-[780px]">
+            <div class="mb-2.5">
+              <span class="px-2.5 py-0.5 rounded-full bg-accent-soft border border-accent/25 font-mono text-[10px] font-semibold text-accent">Live Platform</span>
+            </div>
+            <h2 class="font-serif text-[30px] sm:text-[42px] leading-[1.1] text-ink">
+              CertAxis CLM - <em class="text-accent italic font-normal">PKI Automation &amp; Post-Quantum Migration.</em>
+            </h2>
+            <p class="text-[15.5px] text-muted mt-3 leading-relaxed">
+              CertAxis is SerenyaX's standalone Certificate Lifecycle Management and PKI platform. Click any capability below to inspect how it works right here - or open the dedicated CertAxis page for the interactive Discovery, Integration &amp; PQC Migration architecture diagram.
+            </p>
+          </div>
+          <!-- Consistent Brand Buttons -->
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="certaxis-clm.html" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-5 py-3 shadow-sm transition-colors">
+              Explore CertAxis CLM Product
+            </a>
+            <a href="pqc-migration-services.html" class="inline-flex items-center gap-2 bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14px] font-medium rounded-md px-5 py-3 transition-colors">
+              Explore PQC Migration Page
+            </a>
+          </div>
+        </div>
+
+        <!-- Inline CertAxis + PQC Capability Explorer (Stays on Home Page) -->
+        <div class="bg-surface border border-hairline rounded-2xl p-6 sm:p-8 shadow-sm">
+          <div class="flex flex-wrap gap-2 pb-5 border-b border-hairline" aria-label="CertAxis capabilities">
+            <button type="button" onclick="selectCertAxisCap(0)" class="ca-cap-btn px-4 py-2 rounded-full font-mono text-[11.5px] font-semibold bg-accent text-white">01 | Discovery &amp; Inventory</button>
+            <button type="button" onclick="selectCertAxisCap(1)" class="ca-cap-btn px-4 py-2 rounded-full font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent">02 | Internal CA &amp; ACME v2</button>
+            <button type="button" onclick="selectCertAxisCap(2)" class="ca-cap-btn px-4 py-2 rounded-full font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent">03 | 47-Day Auto-Renewal &amp; Bulk Ops</button>
+            <button type="button" onclick="selectCertAxisCap(3)" class="ca-cap-btn px-4 py-2 rounded-full font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent">04 | HSM Custody &amp; Governance</button>
+            <button type="button" onclick="selectCertAxisCap(4)" class="ca-cap-btn px-4 py-2 rounded-full font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent">05 | PQC CBOM &amp; Migration Services</button>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-6 items-center">
+            <div class="lg:col-span-7">
+              <span id="ca-cap-tag" class="hidden"></span>
+              <h3 id="ca-cap-title" class="font-serif text-[26px] text-ink mb-3">Network, Cloud &amp; Kubernetes Certificate Discovery</h3>
+              <p id="ca-cap-desc" class="text-[14.5px] text-muted leading-relaxed mb-4">
+                Eliminate shadow certificates and surprise outages. CertAxis continuously scans IP ranges, TLS/SNI endpoints, AWS ACM/PCA, Azure Key Vault, GCP CAS, and Kubernetes ingresses - mapping every certificate to an application owner, business criticality tier, and expiry SLA.
+              </p>
+            </div>
+            <div class="lg:col-span-5 bg-warm border border-hairline rounded-xl p-5">
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-eyebrow font-semibold mb-3">Included in CertAxis</div>
+              <ul id="ca-cap-bullets" class="space-y-2.5 text-[13.5px] text-ink">
+                <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> Scheduled network &amp; SNI endpoint discovery</li>
+                <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> Multi-cloud &amp; Kubernetes ingress synchronization</li>
+                <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> Application owner tagging &amp; CMDB context</li>
+                <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> 30 / 14 / 7 / 1-day email, Slack &amp; Jira webhooks</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. CYBERSECURITY PRODUCT LINE - PRODUCT 2: XYBERSEC UNIFIED SOC PLATFORM
+            (Clicking any of the 9 modules shows full details inline on Home Page!)
+    ====================================================================== -->
+    <section id="product-xybersec" class="bg-console text-warm py-16 sm:py-22 border-b border-console-border">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
+          <div class="max-w-[780px]">
+            <div class="mb-2.5">
+              <span class="px-2.5 py-0.5 rounded-full bg-accent text-white font-mono text-[10px] font-semibold">Launching Soon</span>
+            </div>
+            <h2 class="font-serif text-[30px] sm:text-[42px] text-warm leading-[1.1]">
+              XyberSec - Sovereign Unified SOC Platform <em class="text-[#F4A381] italic font-normal">inside your own walls.</em>
+            </h2>
+            <p class="text-[15.5px] text-[#D6CEC5] mt-3 leading-relaxed">
+              An independent, multi-tenant security operations platform engineered for on-premises and air-gapped environments. Click any of the <strong class="text-warm">9 modules below</strong> to inspect its capabilities right here on the home page - or click <strong class="text-warm">Explore XyberSec Product</strong> for the full specification.
+            </p>
+          </div>
+          <!-- ONLY Product-level CTA navigates to xybersec.html -->
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="xybersec.html" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-5 py-3 transition-colors">
+              Explore XyberSec Product
+            </a>
+            <button type="button" onclick="openPortalModal('waitlist')" class="inline-flex items-center gap-2 bg-transparent hover:bg-white/10 border border-white/35 text-warm text-[14px] font-medium rounded-md px-5 py-3 transition-colors">
+              Scope Early-Access Pilot
+            </button>
+          </div>
+        </div>
+
+        <!-- 9 XyberSec Module Interactive Buttons (Inline Only - Does NOT take user away!) -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-9 gap-2.5 mb-6" aria-label="Inspect XyberSec modules inline">
+          <button type="button" onclick="selectXybModule(0)" class="xyb-mod-btn bg-[#2B241E] border border-accent rounded-xl p-3 text-center transition-colors"><div class="font-mono text-[11px] font-bold text-[#F4A381]">01</div><div class="text-[12.5px] font-semibold text-warm mt-0.5">SIEM &amp; Sigma</div></button>
+          <button type="button" onclick="selectXybModule(1)" class="xyb-mod-btn bg-console-card border border-console-border hover:border-accent/60 rounded-xl p-3 text-center transition-colors"><div class="font-mono text-[11px] font-bold text-[#F4A381]">02</div><div class="text-[12.5px] font-semibold text-warm mt-0.5">Endpoint DLP</div></button>
+          <button type="button" onclick="selectXybModule(2)" class="xyb-mod-btn bg-console-card border border-console-border hover:border-accent/60 rounded-xl p-3 text-center transition-colors"><div class="font-mono text-[11px] font-bold text-[#F4A381]">03</div><div class="text-[12.5px] font-semibold text-warm mt-0.5">UEBA Risk</div></button>
+          <button type="button" onclick="selectXybModule(3)" class="xyb-mod-btn bg-console-card border border-console-border hover:border-accent/60 rounded-xl p-3 text-center transition-colors"><div class="font-mono text-[11px] font-bold text-[#F4A381]">04</div><div class="text-[12.5px] font-semibold text-warm mt-0.5">Vuln &amp; KEV</div></button>
+          <button type="button" onclick="selectXybModule(4)" class="xyb-mod-btn bg-console-card border border-console-border hover:border-accent/60 rounded-xl p-3 text-center transition-colors"><div class="font-mono text-[11px] font-bold text-[#F4A381]">05</div><div class="text-[12.5px] font-semibold text-warm mt-0.5">XDR / EDR</div></button>
+          <button type="button" onclick="selectXybModule(5)" class="xyb-mod-btn bg-console-card border border-console-border hover:border-accent/60 rounded-xl p-3 text-center transition-colors"><div class="font-mono text-[11px] font-bold text-[#F4A381]">06</div><div class="text-[12.5px] font-semibold text-warm mt-0.5">NDR Flows</div></button>
+          <button type="button" onclick="selectXybModule(6)" class="xyb-mod-btn bg-console-card border border-console-border hover:border-accent/60 rounded-xl p-3 text-center transition-colors"><div class="font-mono text-[11px] font-bold text-[#F4A381]">07</div><div class="text-[12.5px] font-semibold text-warm mt-0.5">SOAR Cases</div></button>
+          <button type="button" onclick="selectXybModule(7)" class="xyb-mod-btn bg-console-card border border-console-border hover:border-accent/60 rounded-xl p-3 text-center transition-colors"><div class="font-mono text-[11px] font-bold text-[#F4A381]">08</div><div class="text-[12.5px] font-semibold text-warm mt-0.5">AI Copilot</div></button>
+          <button type="button" onclick="selectXybModule(8)" class="xyb-mod-btn bg-console-card border border-console-border hover:border-accent/60 rounded-xl p-3 text-center transition-colors col-span-2 sm:col-span-1"><div class="font-mono text-[11px] font-bold text-[#F4A381]">09</div><div class="text-[12.5px] font-semibold text-warm mt-0.5">Signed Audit</div></button>
+        </div>
+
+        <!-- Inline Selected XyberSec Module Detail Card -->
+        <div class="bg-console-card border border-console-border rounded-2xl p-6 sm:p-7 mb-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center" aria-live="polite">
+          <div class="lg:col-span-7">
+            <span id="xyb-mod-tag" class="hidden"></span>
+            <h3 id="xyb-mod-title" class="font-serif text-[25px] text-warm mb-2.5">Unified Log Ingest, Sigma Engine &amp; Back-Testing</h3>
+            <p id="xyb-mod-desc" class="text-[14px] text-[#D6CEC5] leading-relaxed">
+              Collect, normalise, and correlate logs across endpoints, firewalls, cloud control planes, and identity providers into one searchable data model. Test new Sigma detection rules against historical events before enabling them to eliminate alert storms.
+            </p>
+          </div>
+          <div class="lg:col-span-5 bg-console/80 border border-console-border rounded-xl p-4">
+            <div class="font-mono text-[10px] uppercase tracking-[0.12em] text-[#A8A096] mb-2.5">Key Module Capabilities</div>
+            <ul id="xyb-mod-bullets" class="space-y-2 text-[13px] text-[#E6DFD5]">
+              <li>- Syslog (RFC 3164/5424), CEF, Wazuh, Zeek &amp; Suricata ingest</li>
+              <li>- AWS CloudTrail, Azure Activity &amp; GCP Audit connectors</li>
+              <li>- Cross-source statistical z-score &amp; kill-chain correlation</li>
+              <li>- Historical back-testing before live rule activation</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Interactive XyberSec Dark Console Triage Preview -->
+        <div class="bg-console-card border border-console-border rounded-2xl overflow-hidden shadow-2xl">
+          <div class="px-5 py-3 bg-[#12100E] border-b border-console-border flex flex-wrap items-center justify-between gap-2 font-mono text-[11px] text-[#A8A096]">
+            <div class="flex items-center gap-2">
+              
+              
+              
+              <span class="ml-2 text-warm">xybersec.internal // Cross-Telemetry Incident Triage</span>
+            </div>
+            <span>ON-PREMISES SOVEREIGN NODE | PII REDACTED</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-5 border-b lg:border-b-0 lg:border-r border-console-border p-5 space-y-2.5">
+              <button type="button" onclick="selectHomeAlert(0)" class="home-alert w-full text-left p-4 rounded-xl border border-accent bg-[#2B241E]">
+                <div class="font-mono text-[10px] text-[#F4A381] uppercase mb-1">Risk 88 | UEBA + NDR + DLP</div>
+                <div class="text-[14px] font-semibold text-warm">Impossible Travel + Hindi/English KYC Archive Staging</div>
+              </button>
+              <button type="button" onclick="selectHomeAlert(1)" class="home-alert w-full text-left p-4 rounded-xl border border-console-border bg-console/60">
+                <div class="font-mono text-[10px] text-[#E6A082] uppercase mb-1">Risk 76 | Kerberos + Beacon</div>
+                <div class="text-[14px] font-semibold text-warm">Anomalous Service Account TGT + HTTPS Beaconing</div>
+              </button>
+              <button type="button" onclick="selectHomeAlert(2)" class="home-alert w-full text-left p-4 rounded-xl border border-console-border bg-console/60">
+                <div class="font-mono text-[10px] text-[#95D5B2] uppercase mb-1">Risk 71 | Vuln + XDR Blast Radius</div>
+                <div class="text-[14px] font-semibold text-warm">CISA KEV Exploit Attempt on Internet-Facing Gateway</div>
+              </button>
+            </div>
+            <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="font-mono text-[10.5px] uppercase text-[#F4A381] font-semibold">Local AI Copilot Breakdown</span>
+                  <span class="px-2.5 py-0.5 rounded bg-amber-500/15 text-amber-200 font-mono text-[10px]">DPDP 72h Timer: 71h 14m remaining</span>
+                </div>
+                <h3 id="home-triage-title" class="font-serif text-[24px] text-warm mb-3">Impossible Travel + Hindi/English KYC Archive Staging</h3>
+                <p id="home-triage-body" class="text-[14px] text-[#D6CEC5] leading-relaxed bg-console/70 border border-console-border rounded-xl p-4 mb-5">
+                  Account [REDACTED_USER_04] logged in from an unseen ASN (UEBA score +44), read 142 scanned KYC PDFs over SMB, and attempted encrypted archive egress. Endpoint DLP OCR matched PAN &amp; financial identifiers and blocked upload.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-console-border">
+                <button type="button" onclick="document.getElementById('home-soar-msg').textContent='[APPROVAL GATE] Host isolation queued for SOC Lead sign-off (auto-revert 4h).'" class="bg-accent hover:bg-accent-hover text-white text-[13px] font-medium rounded-md px-4 py-2">
+                  Simulate Host Isolation (Approval Gate)
+                </button>
+                <span id="home-soar-msg" class="font-mono text-[11px] text-[#F4A381]"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. FOUR FOCUSED SERVICE PRACTICES (DETAILED INSIDE DEDICATED PAGES, ZERO CLUTTER!)
+            01) Pentesting & Security Assessment (App, Cloud, Endpoint, Network, Red Team & AI/LLM)
+            02) PQC Readiness & Cryptographic Migration
+            03) AI Workflow & Automation Services (Separate Page)
+            04) Training & Security Consultancy (Setting Up Practices + Short Curricula & Outcomes)
+    ====================================================================== -->
+    <section id="security-services" class="py-16 sm:py-22 border-b border-hairline arch-grid-bg">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
+          <div class="max-w-[820px]">
+            <h2 class="font-serif text-[30px] sm:text-[42px] text-ink leading-[1.1]">
+              Four focused service practices - <em class="text-accent italic font-normal">detailed on dedicated pages, never cluttered.</em>
+            </h2>
+            <p class="text-[15px] text-muted mt-3 leading-relaxed">
+              Every service engagement is organized into four focused practices: <strong class="text-ink">Pentesting &amp; Security Assessment</strong> (mapped across PASTA, STRIDE, Attack Trees, MITRE, OWASP &amp; CWE), <strong class="text-ink">PQC Migration</strong>, <strong class="text-ink">AI Workflow &amp; Automation</strong>, and <strong class="text-ink">Training &amp; Security Consultancy</strong>.
+            </p>
+          </div>
+          <a href="services.html" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-3 shadow-sm transition-colors shrink-0 self-start lg:self-auto">
+            Explore All Services
+          </a>
+        </div>
+
+        <!-- 4 Clean Service Practice Cards with Unified Button Colors -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
+          <article class="bg-surface border border-hairline hover:border-accent/50 rounded-2xl p-6 flex flex-col justify-between shadow-sm transition-colors">
+            <div>
+              <h3 class="font-serif text-[22px] text-ink mb-2">Pentesting &amp; Security Assessment</h3>
+              <p class="text-[13.5px] text-muted leading-relaxed mb-5">
+                App/API/Mobile, <strong class="text-ink">Cloud &amp; Endpoint</strong>, Network/AD, Red Team &amp; <strong class="text-ink">AI/LLM/Agentic/RAG</strong> pentesting with Attack Tree, STRIDE/PASTA, MITRE, OWASP &amp; CWE reports.
+              </p>
+            </div>
+            <a href="pentesting-security-assessment.html" class="inline-flex items-center justify-center w-full px-4 py-2.5 rounded-md bg-accent hover:bg-accent-hover text-white text-[13px] font-medium transition-colors">
+              Open Assessments Page
+            </a>
+          </article>
+
+          <article class="bg-surface border border-hairline hover:border-accent/50 rounded-2xl p-6 flex flex-col justify-between shadow-sm transition-colors">
+            <div>
+              <h3 class="font-serif text-[22px] text-ink mb-2">PQC Readiness &amp; Migration</h3>
+              <p class="text-[13.5px] text-muted leading-relaxed mb-5">
+                CycloneDX CBOM discovery, HNDL shelf-life scoring, PKI modernisation, 47-day TLS automation &amp; hybrid/ML-DSA cutover with CertAxis CLM.
+              </p>
+            </div>
+            <a href="pqc-migration-services.html" class="inline-flex items-center justify-center w-full px-4 py-2.5 rounded-md bg-accent hover:bg-accent-hover text-white text-[13px] font-medium transition-colors">
+              Open PQC Migration Page
+            </a>
+          </article>
+
+          <article class="bg-surface border border-hairline hover:border-accent/50 rounded-2xl p-6 flex flex-col justify-between shadow-sm transition-colors">
+            <div>
+              <h3 class="font-serif text-[22px] text-ink mb-2">AI Workflow &amp; Automation</h3>
+              <p class="text-[13.5px] text-muted leading-relaxed mb-5">
+                Dedicated AI engineering practice covering turnkey sovereign AI workflow packs (AI SDLC, ACL-RAG, Agentic Ops &amp; Guardrails) from dev to delivery.
+              </p>
+            </div>
+            <a href="ai-workflow-services.html" class="inline-flex items-center justify-center w-full px-4 py-2.5 rounded-md bg-accent hover:bg-accent-hover text-white text-[13px] font-medium transition-colors">
+              Open AI Workflow Page
+            </a>
+          </article>
+
+          <article class="bg-surface border border-hairline hover:border-accent/50 rounded-2xl p-6 flex flex-col justify-between shadow-sm transition-colors">
+            <div>
+              <h3 class="font-serif text-[22px] text-ink mb-2">Training &amp; Security Consultancy</h3>
+              <p class="text-[13.5px] text-muted leading-relaxed mb-5">
+                Setting up SOC, SSDLC, PKI &amp; GRC practices from scratch + hands-on trainings (PKI, PQC, EMV, SSDLC, Tools &amp; GRC) with concise curricula &amp; outcomes.
+              </p>
+            </div>
+            <a href="training-and-consultancy.html" class="inline-flex items-center justify-center w-full px-4 py-2.5 rounded-md bg-accent hover:bg-accent-hover text-white text-[13px] font-medium transition-colors">
+              Open Training &amp; Consultancy
+            </a>
+          </article>
+        </div>
+
+        <!-- Inline Exploitability, Threat Modeling & Sample Report Preview -->
+        <div class="bg-console text-warm rounded-2xl p-6 sm:p-8 border border-console-border shadow-xl">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-console-border">
+            <div>
+              <h3 class="font-serif text-[24px] sm:text-[30px] text-warm">Inspect threat modeling, AI/RAG red-teaming &amp; sample reporting inline.</h3>
+            </div>
+            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Security assessment inline tabs">
+              <button type="button" onclick="selectHomeAssessTab(0)" class="home-as-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-semibold bg-accent text-white">01 | Threat Modeling &amp; Attack Trees</button>
+              <button type="button" onclick="selectHomeAssessTab(1)" class="home-as-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-medium bg-console-card border border-console-border text-warm hover:border-accent">02 | LLM, Agentic &amp; RAG Pentest</button>
+              <button type="button" onclick="selectHomeAssessTab(2)" class="home-as-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-medium bg-console-card border border-console-border text-warm hover:border-accent">03 | OWASP, CWE &amp; Sample Report</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-6 items-start" aria-live="polite">
+            <div class="lg:col-span-6">
+              <span id="home-as-tag" class="hidden"></span>
+              <h4 id="home-as-title" class="font-serif text-[23px] sm:text-[26px] text-warm mb-3">Why 600-page scanner dumps miss crown-jewel breaches - and how we model them.</h4>
+              <p id="home-as-desc" class="text-[14px] text-[#D6CEC5] leading-relaxed mb-4"></p>
+              <ul id="home-as-bullets" class="space-y-2 text-[13px] text-[#E6DFD5] mb-5"></ul>
+              <a href="pentesting-security-assessment.html#sample-report" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[13px] font-medium rounded-md px-4 py-2.5 transition-colors">
+                Open Full 5-Tab Sample Report
+              </a>
+            </div>
+            <div class="lg:col-span-6 bg-[#12100E] border border-console-border rounded-xl p-5 overflow-x-auto">
+              <div class="flex items-center justify-between pb-2.5 mb-3 border-b border-console-border font-mono text-[10.5px] text-[#A8A096]">
+                <span id="home-as-code-label" class="text-[#F4A381] font-semibold">THREAT MODEL &amp; ATTACK TREE PROJECTION</span>
+                <span>0% FALSE POSITIVES</span>
+              </div>
+              <pre id="home-as-code" class="font-mono text-[11.5px] leading-[1.65] text-[#E7E0D6] whitespace-pre-wrap"></pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline Practitioner & Enterprise Security Training Spotlight -->
+        <div id="home-training-spotlight" class="mt-10 bg-surface border border-hairline rounded-2xl p-6 sm:p-8 shadow-sm">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-6 border-b border-hairline">
+            <div class="max-w-[780px]">
+              <h3 class="font-serif text-[25px] sm:text-[32px] text-ink leading-[1.15]">
+                Stand up internal security practices &amp; train teams in <em class="text-accent italic font-normal">PKI, Crypto, PQC, EMV, SSDLC &amp; Tools.</em>
+              </h3>
+              <p class="text-[14px] text-muted mt-2 leading-relaxed">
+                Select any track below to preview its concise curriculum modules and practitioner outcomes inline - or open the dedicated Training &amp; Consultancy page for complete Practice-Setup blueprints and syllabi.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2.5 shrink-0">
+              <a href="training-and-consultancy.html" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-2.5 shadow-sm transition-colors">
+                Open Training &amp; Consultancy Page
+              </a>
+              <button type="button" onclick="openPortalModal('training')" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[13.5px] font-medium rounded-md px-4 py-2.5 transition-colors">
+                Request Cohort Proposal
+              </button>
+            </div>
+          </div>
+
+          <!-- Inline Track Selector Pills -->
+          <div class="flex flex-wrap gap-2 mt-6 mb-6" role="tablist" aria-label="Security training tracks inline preview">
+            <button type="button" onclick="selectHomeTraining(0)" class="home-trn-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-semibold bg-accent text-white transition-colors">
+              01 | Cryptography &amp; PQC
+            </button>
+            <button type="button" onclick="selectHomeTraining(1)" class="home-trn-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent transition-colors">
+              02 | PKI &amp; HSM Operations
+            </button>
+            <button type="button" onclick="selectHomeTraining(2)" class="home-trn-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent transition-colors">
+              03 | EMV &amp; Payment Crypto
+            </button>
+            <button type="button" onclick="selectHomeTraining(3)" class="home-trn-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent transition-colors">
+              04 | SSDLC &amp; DevSecOps
+            </button>
+            <button type="button" onclick="selectHomeTraining(4)" class="home-trn-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent transition-colors">
+              05 | Security Tools Labs
+            </button>
+            <button type="button" onclick="selectHomeTraining(5)" class="home-trn-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent transition-colors">
+              06 | Governance, Best Practices &amp; Awareness
+            </button>
+          </div>
+
+          <!-- Inline Detail Panel -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 bg-warm/70 border border-hairline rounded-xl p-5 sm:p-6">
+            <div class="lg:col-span-7">
+              <div id="home-trn-badge" class="hidden"></div>
+              <h4 id="home-trn-title" class="font-serif text-[23px] sm:text-[26px] text-ink leading-snug mb-2.5">Applied Cryptography &amp; Post-Quantum Cryptography (PQC) Engineering</h4>
+              <p id="home-trn-desc" class="text-[14px] text-muted leading-relaxed mb-4">
+                Move engineering and PKI teams from classical RSA/ECC fundamentals to quantum-safe readiness - covering symmetric/AEAD primitives, TLS 1.3 key exchange, Harvest-Now-Decrypt-Later risk scoring, CycloneDX CBOM generation, and live hybrid X25519+ML-KEM-768 and ML-DSA-65 certificate issuance labs.
+              </p>
+              <div id="home-trn-bullets" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[13px] text-ink"></div>
+            </div>
+            <div class="lg:col-span-5 bg-surface border border-hairline rounded-xl p-5 flex flex-col justify-between">
+              <div>
+                <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-muted font-semibold mb-3">Cohort Delivery &amp; Lab Profile</div>
+                <dl class="space-y-2.5 text-[13px]">
+                  <div class="flex justify-between gap-3 border-b border-hairline pb-2">
+                    <dt class="text-muted">Format &amp; Duration</dt>
+                    <dd id="home-trn-duration" class="font-mono text-[12px] text-ink font-semibold text-right">3-4 Days | 70% Hands-On Labs</dd>
+                  </div>
+                  <div class="flex justify-between gap-3 border-b border-hairline pb-2">
+                    <dt class="text-muted">Ideal Audience</dt>
+                    <dd id="home-trn-audience" class="text-ink font-medium text-right">Architects, PKI, AppSec &amp; Platform Teams</dd>
+                  </div>
+                  <div>
+                    <dt class="text-muted mb-1.5">Lab Toolchain &amp; Standards</dt>
+                    <dd id="home-trn-tools" class="font-mono text-[11.5px] text-quantum leading-relaxed">OpenSSL 3.x + OQS Provider, liboqs, CycloneDX CBOM, Hybrid TLS 1.3, CertAxis PQC Sandbox</dd>
+                  </div>
+                </dl>
+              </div>
+              <div class="mt-5 pt-3.5 border-t border-hairline flex items-center justify-between gap-3">
+                <span class="font-mono text-[11px] text-muted">On-site, virtual live &amp; cyber-range</span>
+                <a id="home-trn-link" href="training-and-consultancy.html#cryptography-pqc" class="font-mono text-[11.5px] font-semibold text-accent hover:underline shrink-0">Full syllabus</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. DIGITAL TRANSFORMATION PLATFORMS (AI-POWERED DMS & MARKX)
+    ====================================================================== -->
+    <section id="digital-transformation" class="py-16 sm:py-22 border-b border-hairline bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <!-- Part 6A: SerenyaX AI-Powered DMS -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
+          <div class="max-w-[760px]">
+            <h2 class="font-serif text-[30px] sm:text-[42px] leading-[1.1] text-ink">
+              Intelligent digitization &amp; AI document management <em class="text-accent italic font-normal">across mission-critical sectors.</em>
+            </h2>
+            <p class="text-[15.5px] text-muted mt-3 leading-relaxed">
+              Transform millions of physical records into a searchable, sovereign digital vault - combining extensible metadata schemas, sub-second full-text &amp; semantic search, 22-language interface support, multilingual OCR extraction, cross-document AI summarisation, duplicate detection, and strict role-based embargo controls.
+            </p>
+          </div>
+          <!-- Consistent Brand Buttons -->
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="dms.html" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-5 py-3 shadow-sm transition-colors">
+              Explore AI-Powered DMS Product
+            </a>
+            <button type="button" onclick="openPortalModal('dms')" class="inline-flex items-center gap-2 bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14px] font-medium rounded-md px-4 py-3 transition-colors">
+              Scope Digitization Pilot
+            </button>
+          </div>
+        </div>
+
+        <!-- Inline 5-Industry Digitization Explorer (Stays on Home Page) -->
+        <div class="bg-surface border border-hairline rounded-2xl p-6 sm:p-8 shadow-sm mb-10">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-hairline">
+            <span class="text-[13px] font-semibold text-ink">Inspect Industry Digitization Use Cases Inline</span>
+            <div class="flex flex-wrap gap-2" aria-label="DMS industry digitization use cases">
+              <button type="button" onclick="setDmsUseCase(0)" class="dms-uc-btn px-3.5 py-1.5 rounded-full font-mono text-[11.5px] font-semibold bg-accent text-white">High Courts &amp; Judiciary</button>
+              <button type="button" onclick="setDmsUseCase(1)" class="dms-uc-btn px-3.5 py-1.5 rounded-full font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent">Medical &amp; Hospitals</button>
+              <button type="button" onclick="setDmsUseCase(2)" class="dms-uc-btn px-3.5 py-1.5 rounded-full font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent">Digital Libraries &amp; Academia</button>
+              <button type="button" onclick="setDmsUseCase(3)" class="dms-uc-btn px-3.5 py-1.5 rounded-full font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent">Ministries &amp; Land Records</button>
+              <button type="button" onclick="setDmsUseCase(4)" class="dms-uc-btn px-3.5 py-1.5 rounded-full font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent">BFSI &amp; Corporate Legal</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-6 items-center" aria-live="polite">
+            <div class="lg:col-span-7">
+              <span id="dms-uc-tag" class="hidden"></span>
+              <h3 id="dms-uc-title" class="font-serif text-[26px] text-ink mb-3">High Courts, Tribunals &amp; Judicial Record Rooms</h3>
+              <p id="dms-uc-desc" class="text-[14.5px] text-muted leading-relaxed">
+                Digitize decades of physical case dockets, writ petitions, interim orders, judgements, and multi-volume annexures into a tamper-evident repository. Bilingual and regional-script OCR extracts case numbers, petitioner/respondent names, bench dates, and statutory citations - giving judges, registrars, and advocates instant retrieval with strict sealed-record embargoes.
+              </p>
+            </div>
+            <div class="lg:col-span-5 bg-warm border border-hairline rounded-xl p-5">
+              <div class="text-[12.5px] font-semibold text-ink mb-3">Key Digitization Deliverables</div>
+              <ul id="dms-uc-bullets" class="space-y-2.5 text-[13.5px] text-ink">
+                <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> High-speed batch scanning + OCR metadata auto-tagging</li>
+                <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> Sub-second full-text &amp; semantic search across millions of pages</li>
+                <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> Granular role-based access &amp; sealed-record embargo schedules</li>
+                <li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> 100% sovereign on-premises deployment with audit trails</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part 6B: MarkX OMR Design, Scanning & Evaluation -->
+        <div id="product-markx" class="bg-surface border border-hairline rounded-2xl p-6 sm:p-8 shadow-sm">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b border-hairline">
+            <div class="max-w-[760px]">
+              <h3 class="font-serif text-[28px] sm:text-[34px] text-ink leading-snug">
+                MarkX - OMR Sheet Design, Computer-Vision Scanning &amp; Evaluation
+              </h3>
+              <p class="text-[14.5px] text-muted mt-2 leading-relaxed">
+                Offline Windows desktop software for universities, medical/engineering entrance coaching, recruitment boards, and <strong class="text-ink">NCC cadet certification</strong>. Inspect modules inline below, or open the MarkX product page.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-3 shrink-0">
+              <a href="markx.html" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-5 py-3 shadow-sm transition-colors">
+                Explore MarkX Product
+              </a>
+              <button type="button" onclick="openPortalModal('markx')" class="inline-flex items-center gap-2 bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[13.5px] font-medium rounded-md px-4 py-3 transition-colors">
+                Request MarkX Demo
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-4 pt-6">
+            <div class="rounded-xl bg-warm border border-hairline p-4">
+              <div class="font-serif text-[18px] text-ink mb-1">Dual-Sided A4 + 4-Script OCR</div>
+              <p class="text-[12.5px] text-muted">MCQ, integer &amp; matrix grids, barcodes/QRs, and OCR boxes in English, Hindi, Marathi &amp; Gujarati.</p>
+            </div>
+            <div class="rounded-xl bg-warm border border-hairline p-4">
+              <div class="font-serif text-[18px] text-ink mb-1">Zero-Guesswork Scanning</div>
+              <p class="text-[12.5px] text-muted">4-corner perspective warp &amp; Otsu thresholding; ambiguous marks are flagged for operator review.</p>
+            </div>
+            <div class="rounded-xl bg-warm border border-hairline p-4">
+              <div class="font-serif text-[18px] text-ink mb-1">Multi-Set &amp; Negative Rules</div>
+              <p class="text-[12.5px] text-muted">Multi-threaded batch evaluation supporting Set A/B/C/D answer keys, negative weights &amp; manual override.</p>
+            </div>
+            <div class="rounded-xl bg-warm border border-hairline p-4">
+              <div class="font-serif text-[18px] text-ink mb-1">Reports, SMS &amp; NCC Certs</div>
+              <p class="text-[12.5px] text-muted">Automated merit lists, candidate Email/SMS broadcast, and dedicated NCC cadet certificate fields.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. AI WORKFLOW AUTOMATION & ENTERPRISE AI JOURNEY CONSULTANCY (DEV TO DELIVERY)
+    ====================================================================== -->
+    <section id="ai-journey" class="py-16 sm:py-22 border-b border-hairline bg-console text-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div class="max-w-[800px]">
+            <h2 class="font-serif text-[30px] sm:text-[42px] text-warm leading-[1.1]">
+              Automate your organization and accelerate your AI journey <em class="text-[#F4A381] italic font-normal">from development to delivery.</em>
+            </h2>
+            <p class="text-[15.5px] text-[#D6CEC5] mt-3 leading-relaxed">
+              Moving beyond isolated chatbot experiments requires re-architecting how teams build software, process documents, execute approvals, and ship products. SerenyaX partners with your engineering and operations leaders across the full lifecycle - with security and sovereignty built into every stage.
+            </p>
+          </div>
+          <!-- Consistent Brand Buttons -->
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="ai-workflow-services.html" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-5 py-3 transition-colors">
+              Explore AI Consultancy Page
+            </a>
+            <button type="button" onclick="openPortalModal('ai-transform')" class="inline-flex items-center gap-2 bg-transparent hover:bg-white/10 border border-white/35 text-warm text-[14px] font-medium rounded-md px-5 py-3 transition-colors">
+              Book AI Transformation Workshop
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive 5-Stage Development-to-Delivery Stepper (Stays Inline on Click!) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 mb-6" aria-label="AI journey from development to delivery">
+          <button type="button" onclick="selectAiStage(0)" class="ai-stage-btn text-left rounded-xl p-4 border border-accent bg-[#2B241E] transition-colors">
+            <div class="font-mono text-[10.5px] font-bold text-[#F4A381]">01 | Strategy</div>
+            <div class="font-serif text-[18px] text-warm mt-1">AI Readiness &amp; ROI Blueprint</div>
+          </button>
+          <button type="button" onclick="selectAiStage(1)" class="ai-stage-btn text-left rounded-xl p-4 border border-console-border bg-console-card hover:border-accent/60 transition-colors">
+            <div class="font-mono text-[10.5px] font-bold text-[#F4A381]">02 | Development</div>
+            <div class="font-serif text-[18px] text-warm mt-1">AI-Augmented SDLC</div>
+          </button>
+          <button type="button" onclick="selectAiStage(2)" class="ai-stage-btn text-left rounded-xl p-4 border border-console-border bg-console-card hover:border-accent/60 transition-colors">
+            <div class="font-mono text-[10.5px] font-bold text-[#F4A381]">03 | Workflows</div>
+            <div class="font-serif text-[18px] text-warm mt-1">Agentic Process Automation</div>
+          </button>
+          <button type="button" onclick="selectAiStage(3)" class="ai-stage-btn text-left rounded-xl p-4 border border-console-border bg-console-card hover:border-accent/60 transition-colors">
+            <div class="font-mono text-[10.5px] font-bold text-[#F4A381]">04 | Knowledge</div>
+            <div class="font-serif text-[18px] text-warm mt-1">Sovereign Private RAG &amp; LLMs</div>
+          </button>
+          <button type="button" onclick="selectAiStage(4)" class="ai-stage-btn text-left rounded-xl p-4 border border-console-border bg-console-card hover:border-accent/60 transition-colors sm:col-span-2 lg:col-span-1">
+            <div class="font-mono text-[10.5px] font-bold text-[#F4A381]">05 | Delivery</div>
+            <div class="font-serif text-[18px] text-warm mt-1">MLOps, Guardrails &amp; Scale</div>
+          </button>
+        </div>
+
+        <!-- Inline Detail Panel for Selected AI Journey Stage -->
+        <div class="bg-console-card border border-console-border rounded-2xl p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center" aria-live="polite">
+          <div class="lg:col-span-7">
+            <span id="ai-st-tag" class="hidden"></span>
+            <h3 id="ai-st-title" class="font-serif text-[26px] text-warm mb-3">Map high-ROI automation candidates before writing a line of glue code.</h3>
+            <p id="ai-st-desc" class="text-[14.5px] text-[#D6CEC5] leading-relaxed">
+              We audit manual hand-offs across software engineering, legal/compliance scrutiny, finance operations, document intake, and customer support - ranking AI workflow candidates by measurable cycle-time reduction, data sensitivity, and on-premises vs. cloud hosting economics.
+            </p>
+          </div>
+          <div class="lg:col-span-5 bg-console/80 border border-console-border rounded-xl p-5">
+            <div class="font-mono text-[10px] uppercase tracking-[0.12em] text-[#A8A096] mb-3">Consultancy Deliverables</div>
+            <ul id="ai-st-bullets" class="space-y-2.5 text-[13.5px] text-[#E6DFD5]">
+              <li>- Department-by-department workflow bottleneck &amp; ROI matrix</li>
+              <li>- Data readiness, PII boundary &amp; sovereign compute sizing</li>
+              <li>- Build-vs-buy architecture across open-weights &amp; commercial models</li>
+              <li>- 90-day pilot-to-production roadmap with measurable KPIs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         8. COMPACT CONTINUOUSLY SCROLLING INSIGHTS STRIP (NO FULL-SPACE PLACEHOLDER OR COUNTS)
+    ====================================================================== -->
+    <section id="insights-articles" class="py-9 sm:py-11 border-b border-hairline bg-panel/55 overflow-hidden">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 mb-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h2 class="font-serif text-[25px] sm:text-[32px] text-ink leading-tight">
+            Latest Insights, <em class="text-accent italic font-normal">Security Playbooks &amp; Case Studies.</em>
+          </h2>
+          <p class="text-[13.5px] text-muted mt-1">Continuously updated field guides on LLM, Agentic AI, MCP security, PQC migration, and enterprise deployments - hover to pause and click any card to read.</p>
+        </div>
+        <a href="insights.html" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-2.5 shadow-sm transition-colors shrink-0 self-start sm:self-auto">
+          Explore Insights
+        </a>
+      </div>
+
+      <div class="insights-marquee-wrap py-1" aria-label="Scrolling insights feed">
+        <div id="home-insights-marquee" class="insights-marquee-track px-4"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         9. FULL-WIDTH SOVEREIGNTY BAND
+    ====================================================================== -->
+    <section id="why-indigenous" class="py-16 sm:py-22 border-b border-hairline bg-gradient-to-br from-[#FBE9DF] via-[#F6EFE6] to-[#EFE7DC]">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10">
+          <div class="lg:col-span-7">
+            <h2 class="font-serif text-[32px] sm:text-[44px] leading-[1.08] text-ink">
+              You cannot outsource sovereignty <em class="text-accent italic font-normal">to a black box.</em>
+            </h2>
+          </div>
+          <div class="lg:col-span-5 text-[15.5px] text-muted leading-relaxed">
+            Critical banks, courts, hospitals, and enterprises need certainty over where security telemetry, keys, and AI workflows run - and direct access to the engineers who build them.
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-white/90 border border-ink/10 rounded-2xl p-6">
+            <h3 class="font-serif text-[21px] text-ink mb-2">Inside your walls</h3>
+            <p class="text-[13.5px] text-muted leading-relaxed">Run private CAs, SOC correlation, document vaults, and local AI models on your own Indian servers or air-gapped networks.</p>
+          </div>
+          <div class="bg-white/90 border border-ink/10 rounded-2xl p-6">
+            <h3 class="font-serif text-[21px] text-ink mb-2">DPDP &amp; sector ready</h3>
+            <p class="text-[13.5px] text-muted leading-relaxed">Built-in 72-hour DPDP breach reporting, Indian-language OCR (Hindi, Marathi, Gujarati), and RBI / CERT-In aligned evidence.</p>
+          </div>
+          <div class="bg-white/90 border border-ink/10 rounded-2xl p-6">
+            <h3 class="font-serif text-[21px] text-ink mb-2">Tamper-evident core</h3>
+            <p class="text-[13.5px] text-muted leading-relaxed">Hash-chained signed logs, hardware-bound signed licences, PKCS#11 HSM custody, and mandatory human approval gates.</p>
+          </div>
+          <div class="bg-white/90 border border-ink/10 rounded-2xl p-6">
+            <h3 class="font-serif text-[21px] text-ink mb-2">No offshore relays</h3>
+            <p class="text-[13.5px] text-muted leading-relaxed">Work directly with the security researchers and product engineers in India who build and maintain our platforms.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         10. FINAL TERRACOTTA CTA BAND
+    ====================================================================== -->
+    <section class="bg-gradient-to-br from-accent via-[#B54E28] to-[#8F3A1C] text-white py-16 sm:py-20">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+        <div class="max-w-[720px]">
+          <h2 class="font-serif text-[34px] sm:text-[46px] leading-[1.08]">See SerenyaX in your environment.</h2>
+          <p class="text-[16px] text-white/90 mt-3 leading-relaxed">
+            Deploy CertAxis CLM &amp; PQC readiness today, join the XyberSec pilot, schedule an exploitability-led pentest, or kick off your enterprise AI workflow transformation.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3.5 shrink-0">
+          <button type="button" onclick="openPortalModal('demo')" class="bg-white text-[#98402A] hover:bg-warm text-[14.5px] font-semibold rounded-md px-6 py-3.5 shadow-md transition-colors">
+            Request a Demo
+          </button>
+          <a href="contact.html" class="border border-white/60 bg-white/10 hover:bg-white hover:text-[#98402A] text-white text-[14.5px] font-semibold rounded-md px-5 py-3.5 transition-colors">
+            Contact SerenyaX
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer + Modal -->
+  <div id="site-footer"></div>
+
+  <script>
+    renderDemoShell('home');
+
+    // Compass ticks for Tab 01 SVG
+    (function buildTicks() {
+      const group = document.getElementById('hero-compass-ticks');
+      if (!group) return;
+      const cx = 355, cy = 315, rIn = 64;
+      for (let i = 0; i < 48; i++) {
+        const angle = (i / 48) * Math.PI * 2;
+        const isMajor = i % 4 === 0;
+        const rOut = isMajor ? 74 : 69;
+        const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+        line.setAttribute('x1', (cx + Math.cos(angle) * rIn).toFixed(1));
+        line.setAttribute('y1', (cy + Math.sin(angle) * rIn).toFixed(1));
+        line.setAttribute('x2', (cx + Math.cos(angle) * rOut).toFixed(1));
+        line.setAttribute('y2', (cy + Math.sin(angle) * rOut).toFixed(1));
+        line.setAttribute('stroke-width', isMajor ? '1.15' : '0.7');
+        line.setAttribute('stroke-opacity', isMajor ? '0.45' : '0.22');
+        group.appendChild(line);
+      }
+    })();
+
+    function setRingCaption(tag, body) {
+      const t = document.getElementById('ring-cap-tag');
+      const b = document.getElementById('ring-cap-body');
+      if (t) t.textContent = tag;
+      if (b) b.textContent = body;
+    }
+
+    function toggleRingListView() {
+      const list = document.getElementById('ring-accessible-list');
+      const svg = document.getElementById('ring-svg-diagram');
+      const btn = document.getElementById('ring-list-toggle');
+      const showingList = list.classList.contains('hidden');
+      list.classList.toggle('hidden', !showingList);
+      svg.classList.toggle('hidden', showingList);
+      btn.textContent = showingList ? 'Show ring diagram' : 'Keyboard / List view';
+    }
+
+    // 5-Tab Hero State Machine with Strike-Through & High-Impact Big/Small Typography
+    const homeTabs = [
+      {
+        line1: 'Know Before',
+        line2Html: '<strong class="font-semibold text-ink">You\'re</strong> <span class="strike-reject italic font-semibold">Known</span>',
+        leadSmall: 'Never be discovered through a breach headline',
+        leadBigHtml: 'Expose what breaks <em class="text-accent italic font-normal">before attackers strike.</em>',
+        beats: [
+          ['See Every Risk', 'across apps, cloud, endpoints & AI agents', false],
+          ['Automate Every Cert', 'from 47-day TLS to Post-Quantum', true],
+          ['Own Your Entire SOC', '100% sovereign inside your own walls', false]
+        ],
+        primary: { label: 'Explore CertAxis CLM (Live)', href: 'certaxis-clm.html' },
+        secondary: { label: 'Explore XyberSec (Launching Soon)', href: 'xybersec.html' }
+      },
+      {
+        line1: 'Every Certificate.',
+        line2Html: '<strong class="font-semibold text-ink">Zero</strong> <span class="strike-reject italic font-semibold">Outages.</span>',
+        leadSmall: '47-day TLS & quantum deadlines arrive together',
+        leadBigHtml: 'Retire fragile spreadsheets <em class="text-accent italic font-normal">for crypto-agility.</em>',
+        beats: [
+          ['47-Day Auto-Push', 'zero-touch ACME v2, SCEP & EST renewal', true],
+          ['500 Hosts / Batch', 'rotated across F5, NGINX, K8s & Cloud', false],
+          ['Live CycloneDX CBOM', 'phased Hybrid & ML-DSA PQC cutover', false]
+        ],
+        primary: { label: 'Explore CertAxis CLM Product', href: 'certaxis-clm.html' },
+        secondary: { label: 'Explore PQC Migration Services', href: 'pqc-migration-services.html' }
+      },
+      {
+        line1: 'One Sovereign SOC.',
+        line2Html: '<strong class="font-semibold text-ink">Zero</strong> <span class="strike-reject italic font-semibold">Blind Spots.</span>',
+        leadSmall: 'Standalone Unified Platform (Launching Soon)',
+        leadBigHtml: 'Detect, correlate &amp; contain <em class="text-accent italic font-normal">inside your own walls.</em>',
+        beats: [
+          ['9 Unified Modules', 'SIEM, DLP, UEBA, XDR, NDR & SOAR', true],
+          ['Local AI Copilot', 'PII redacted on your own hardware', false],
+          ['Human Approval Gates', 'before any host isolation executes', false]
+        ],
+        primary: { label: 'Preview XyberSec (Launching Soon)', href: 'xybersec.html' },
+        secondary: { label: 'Inspect 9 Modules Below', href: '#product-xybersec' }
+      },
+      {
+        line1: 'Prove Real Exploitability.',
+        line2Html: '<strong class="font-semibold text-ink">End</strong> <span class="strike-reject italic font-semibold">CVE Noise.</span>',
+        leadSmall: 'Attackers chain paths - not 600-page scanner dumps',
+        leadBigHtml: 'Sever the <em class="text-accent italic font-normal">3 choke points</em> that protect crown jewels.',
+        beats: [
+          ['PASTA + STRIDE + Trees', 'visual multi-hop attack vector mapping', true],
+          ['OWASP + CWE + MITRE', 'App, Cloud, Endpoint & AI/MCP Red-Team', false],
+          ['0% False Positives', 'PR code diffs + complimentary retest', false]
+        ],
+        primary: { label: 'Explore Security Assessment Packs', href: 'pentesting-security-assessment.html' },
+        secondary: { label: 'Preview 5-Tab Sample Report', href: 'pentesting-security-assessment.html#sample-report' }
+      },
+      {
+        line1: 'Sovereign Enterprise AI.',
+        line2Html: '<strong class="font-semibold text-ink">Retire</strong> <span class="strike-reject italic font-semibold">Paper Chaos.</span>',
+        leadSmall: 'From physical record rooms to production code delivery',
+        leadBigHtml: 'Automate workflows <em class="text-accent italic font-normal">with zero data leakage.</em>',
+        beats: [
+          ['AI-Powered DMS', 'High Courts, hospitals & digital libraries', true],
+          ['MarkX Vision OMR', 'offline exam grading with zero guesswork', false],
+          ['Dev-to-Delivery AI', 'ACL-enforced RAG & agentic automation', false]
+        ],
+        primary: { label: 'Explore AI Workflow Services', href: 'ai-workflow-services.html' },
+        secondary: { label: 'Explore AI-DMS & MarkX Below', href: '#digital-transformation' }
+      }
+    ];
+
+    let activeHomeTab = 0;
+    let heroAutoPlaying = true;
+    let heroHovered = false;
+    let heroElapsedMs = 0;
+    const HERO_SWITCH_MS = 2600;
+    const HERO_TICK_MS = 50;
+
+    function setHomeTab(index) {
+      const d = homeTabs[index];
+      if (!d) return;
+      activeHomeTab = index;
+      heroElapsedMs = 0;
+
+      document.getElementById('hero-line-1').textContent = d.line1;
+      document.getElementById('hero-line-2').innerHTML = d.line2Html;
+      document.getElementById('hero-lead-statement').innerHTML =
+        `<span class="font-mono text-[11.5px] uppercase tracking-[0.11em] text-muted block mb-1">${d.leadSmall}</span>` +
+        `<span class="font-serif text-[22px] sm:text-[26px] text-ink">${d.leadBigHtml}</span>`;
+
+      document.getElementById('hero-beats').innerHTML = d.beats.map(([big, small, accent]) => `
+        <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+          <span class="font-serif text-[20px] sm:text-[22px] font-medium ${accent ? 'text-accent italic' : 'text-ink'}">${big}</span>
+          <span class="text-[13.5px] text-muted">${small}</span>
+        </div>
+      `).join('');
+
+      const pCta = document.getElementById('hero-primary-cta');
+      pCta.href = d.primary.href;
+      pCta.querySelector('span').textContent = d.primary.label;
+
+      const sCta = document.getElementById('hero-secondary-cta');
+      sCta.href = d.secondary.href;
+      sCta.querySelector('span').textContent = d.secondary.label;
+
+      for (let i = 0; i < 5; i++) {
+        const p = document.getElementById(`visual-${i}`);
+        if (p) {
+          if (i === index) {
+            p.classList.remove('hidden');
+            p.classList.add('flex');
+            requestAnimationFrame(() => {
+              p.classList.remove('opacity-0');
+              p.classList.add('opacity-100');
+            });
+          } else {
+            p.classList.remove('opacity-100', 'flex');
+            p.classList.add('opacity-0', 'hidden');
+          }
+        }
+        const prog = document.getElementById(`prog-${i}`);
+        if (prog) {
+          prog.style.width = i === index && !heroAutoPlaying ? '100%' : '0%';
+        }
+      }
+
+      document.querySelectorAll('.tab-btn').forEach((btn, i) => {
+        const active = i === index;
+        btn.setAttribute('aria-selected', String(active));
+        btn.classList.toggle('bg-white', active);
+        btn.classList.toggle('bg-transparent', !active);
+      });
+    }
+
+    function selectHomeTabManual(index) {
+      setHomeTab(index);
+    }
+
+    function stepHomeTab(delta) {
+      const next = (activeHomeTab + delta + 5) % 5;
+      setHomeTab(next);
+    }
+
+    function setHeroHover(state) {
+      heroHovered = state;
+    }
+
+    function toggleHeroAutoplay() {
+      heroAutoPlaying = !heroAutoPlaying;
+      const btn = document.getElementById('hero-autoplay-btn');
+      const lbl = document.getElementById('hero-autoplay-label');
+      const dot = document.getElementById('hero-autoplay-dot');
+      if (btn) btn.setAttribute('aria-pressed', String(heroAutoPlaying));
+      if (lbl) lbl.textContent = heroAutoPlaying ? 'Auto-Switch: On' : 'Auto-Switch: Paused';
+      if (dot) {
+        dot.classList.toggle('bg-accent', heroAutoPlaying);
+        dot.classList.toggle('bg-muted', !heroAutoPlaying);
+      }
+      if (!heroAutoPlaying) {
+        const prog = document.getElementById(`prog-${activeHomeTab}`);
+        if (prog) prog.style.width = '100%';
+      } else {
+        heroElapsedMs = 0;
+      }
+    }
+
+    setInterval(() => {
+      if (!heroAutoPlaying || heroHovered || document.hidden) return;
+      heroElapsedMs += HERO_TICK_MS;
+      const pct = Math.min(100, (heroElapsedMs / HERO_SWITCH_MS) * 100);
+      const prog = document.getElementById(`prog-${activeHomeTab}`);
+      if (prog) prog.style.width = `${pct}%`;
+      if (heroElapsedMs >= HERO_SWITCH_MS) {
+        setHomeTab((activeHomeTab + 1) % 5);
+      }
+    }, HERO_TICK_MS);
+
+    function handleTabKey(e, idx) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        const next = e.key === 'ArrowRight' ? (idx + 1) % 5 : (idx + 4) % 5;
+        setHomeTab(next);
+        document.getElementById(`tab-${next}`).focus();
+      }
+    }
+
+    // Inline PQC Stepper inside Tab 02
+    const pqcSteps = [
+      '<strong class="text-quantum font-semibold">01 Discover:</strong> Inventory every certificate, key, CA and algorithm across network, cloud and Kubernetes into a CycloneDX CBOM.',
+      '<strong class="text-quantum font-semibold">02 Assess:</strong> Score RSA and ECDSA exposure by data shelf-life under NIST IR 8547 so critical systems move first.',
+      '<strong class="text-quantum font-semibold">03 Automate:</strong> Use CertAxis ACME v2 and 500-host batch rotation to master 100-day and 47-day TLS renewals with zero outages.',
+      '<strong class="text-quantum font-semibold">04 Migrate:</strong> Pilot hybrid and ML-DSA certificates in CertAxis Lab CA, then phase production cutover with rollback safety.'
+    ];
+    function setPqcStep(idx) {
+      document.querySelectorAll('.pqc-btn').forEach((btn, i) => {
+        const active = i === idx;
+        btn.setAttribute('aria-pressed', String(active));
+        btn.classList.toggle('border-quantum', active);
+        btn.classList.toggle('bg-quantum', active);
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('border-hairline', !active);
+        btn.classList.toggle('bg-white', !active);
+        btn.classList.toggle('text-ink', !active);
+      });
+      document.getElementById('pqc-desc').innerHTML = pqcSteps[idx];
+    }
+
+    // Inline CertAxis Capability Switcher (Stays on Home Page)
+    const certAxisCaps = [
+      {
+        tag: 'AGENTLESS VISIBILITY | CLOUD, NETWORK & K8S',
+        title: 'Network, Cloud & Kubernetes Certificate Discovery',
+        desc: 'Eliminate shadow certificates and surprise outages. CertAxis continuously scans IP ranges, TLS/SNI endpoints, AWS ACM/PCA, Azure Key Vault, GCP CAS, and Kubernetes ingresses - mapping every certificate to an application owner, business criticality tier, and expiry SLA.',
+        bullets: ['Scheduled network & SNI endpoint discovery', 'Multi-cloud & Kubernetes ingress synchronization', 'Application owner tagging & CMDB context', '30 / 14 / 7 / 1-day email, Slack & Jira webhooks']
+      },
+      {
+        tag: 'PRIVATE PKI & STANDARDS AUTOMATION',
+        title: 'Built-In Internal CA, CRL/OCSP & ACME v2 Engine',
+        desc: 'Operate a full private PKI hierarchy without stitching together command-line scripts. CertAxis includes an internal Certificate Authority with CRL and OCSP responders plus both an ACME v2 client and an internal ACME v2 server (with RFC 9773 ARI renewal hints).',
+        bullets: ['Built-in Root & Issuing Sub-CA hierarchy', 'CRL & OCSP revocation responders included', 'ACME v2 client + ACME v2 server for internal workloads', 'CSR-based & policy-templated issuance']
+      },
+      {
+        tag: 'HIGH-VELOCITY LIFECYCLE ORCHESTRATION',
+        title: '47-Day TLS Auto-Renewal & 500-Host Bulk Operations',
+        desc: 'With public TLS validity shrinking to 100-day and 47-day lifespans, manual spreadsheets fail. CertAxis automates lifetime-aware renewal schedules, CI/CD hooks, and emergency mass rotation across up to 500 hosts in a single request.',
+        bullets: ['Up to 500 hosts issued, renewed or revoked per batch', 'Native GitHub Actions, GitLab CI & Jenkins pipeline hooks', 'Policy guardrails blocking weak keys or excessive lifetimes', 'Automated retry & SLA escalation workflows']
+      },
+      {
+        tag: 'HARDWARE KEY CUSTODY & AUDIT INTEGRITY',
+        title: 'HSM Integration, RBAC, SSO & Append-Only Audit Logs',
+        desc: 'Protect CA signing keys inside hardware security modules via PKCS#11 and KMIP while enforcing enterprise separation of duties, SAML SSO, TOTP MFA, and tamper-evident append-only audit trails.',
+        bullets: ['PKCS#11, KMIP & cloud KMS key custody', 'SAML 2.0 SSO, TOTP MFA & granular RBAC', 'Multi-tenant isolation & Swagger/OpenAPI spec', 'Tamper-evident append-only audit records']
+      },
+      {
+        tag: 'POST-QUANTUM CRYPTO-AGILITY & 10 MIGRATION SERVICES',
+        title: 'CycloneDX CBOM, Hybrid/ML-DSA Lab CA & Specialist Migration',
+        desc: 'Paired directly with SerenyaX cryptography specialists across 10 engagement areas: export CycloneDX CBOMs, rank RSA/ECDSA assets by Harvest-Now-Decrypt-Later shelf-life risk, pilot hybrid & ML-DSA certificates in CertAxis Lab CA, and execute phased cutovers with rollback plans.',
+        bullets: ['Exportable CycloneDX CBOM & NIST IR 8547 risk scoring', 'Built-in Lab CA for hybrid & FIPS 204 ML-DSA testing', 'PKI/CA modernisation & phased cutover engineering', 'Deployment validation & deterministic rollback playbooks']
+      }
+    ];
+
+    function selectCertAxisCap(idx) {
+      const c = certAxisCaps[idx];
+      if (!c) return;
+      document.getElementById('ca-cap-title').textContent = c.title;
+      document.getElementById('ca-cap-desc').textContent = c.desc;
+      document.getElementById('ca-cap-bullets').innerHTML = c.bullets.map(b =>
+        `<li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> ${b}</li>`
+      ).join('');
+      document.querySelectorAll('.ca-cap-btn').forEach((btn, i) => {
+        const active = i === idx;
+        btn.className = active
+          ? 'ca-cap-btn px-4 py-2 rounded-full font-mono text-[11.5px] font-semibold bg-accent text-white'
+          : 'ca-cap-btn px-4 py-2 rounded-full font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent';
+      });
+    }
+
+    // Inline XyberSec 9-Module Explorer (Stays on Home Page)
+    const xybModules = [
+      { tag: 'MODULE 01 | SIEM & SIGMA CORRELATION', title: 'Unified Log Ingest, Sigma Engine & Back-Testing', desc: 'Collect, normalise, and correlate logs across endpoints, firewalls, cloud control planes, and identity providers into one searchable data model. Test new Sigma detection rules against historical events before enabling them to eliminate alert storms.', bullets: ['Syslog (RFC 3164/5424), CEF, Wazuh, Zeek & Suricata ingest', 'AWS CloudTrail, Azure Activity & GCP Audit connectors', 'Cross-source statistical z-score & kill-chain correlation', 'Historical back-testing before live rule activation'] },
+      { tag: 'MODULE 02 | ENDPOINT DATA LOSS PREVENTION', title: '100+ PII Patterns, Hindi/English OCR & DPDP 72h Workflow', desc: 'Monitor sensitive data movement across endpoint channels with India-native financial and government PII validators, bilingual OCR on scanned PDFs/images, and a built-in 72-hour DPDP breach-report workflow.', bullets: ['USB, clipboard, print, SMTP, browser chat & screen monitors', '100+ built-in PII, financial & secret patterns with checksums', 'English & Hindi OCR on images and scanned PDFs', 'Encrypted archive detection & 72-hour DPDP report generator'] },
+      { tag: 'MODULE 03 | USER & ENTITY BEHAVIOUR ANALYTICS', title: 'Streaming Baselines, Peer Groups & Insider Risk Graph', desc: 'Detect compromised credentials, lateral privilege abuse, and anomalous service accounts using streaming random-cut-forest anomaly detection - with plain-language explanations for every risk score change.', bullets: ['Behavioural baselines for users, hosts & service accounts', 'Streaming random-cut-forest scoring & peer-group comparison', 'GeoIP impossible-travel & unseen-ASN detection', 'Entity relationship graph with analyst noise-feedback tuning'] },
+      { tag: 'MODULE 04 | VULNERABILITY & EXPOSURE MANAGEMENT', title: 'Exploitability-Driven CVE Triage (CVSS + EPSS + CISA KEV)', desc: 'Ingest findings from enterprise vulnerability scanners and rank what actually matters by combining CVSS severity, EPSS exploit probability, CISA KEV active exploitation status, and internal asset criticality.', bullets: ['Native ingest from Greenbone/OpenVAS, Qualys & Tenable', 'Composite risk score: CVSS + EPSS + CISA KEV + criticality', 'External attack-surface checks for open ports & legacy TLS', 'Full finding triage workflow with audit status history'] },
+      { tag: 'MODULE 05 | EXTENDED DETECTION & RESPONSE (XDR / EDR)', title: 'Cross-Telemetry Blast Radius & Co-Existence Architecture', desc: 'Join SIEM, endpoint, network, identity, and DLP alerts into a single correlated incident showing full blast radius, process trees, and timelines - capable of operating standalone or alongside your existing EDR.', bullets: ['Cross-telemetry incidents uniting SIEM, endpoint, NDR & DLP', 'Visual blast radius, process tree & chronological timeline', 'Kill process, quarantine file & 4h auto-revert host isolation', 'Co-exists cleanly alongside CrowdStrike, SentinelOne or osquery'] },
+      { tag: 'MODULE 06 | NETWORK DETECTION & RESPONSE (NDR)', title: 'East-West Flow Analytics & Sensor Correlation', desc: 'Spot command-and-control beaconing, lateral SMB/RDP movement, worm propagation, and DDoS anomalies across internal network segments where endpoint agents cannot be installed.', bullets: ['NetFlow v5/v9, IPFIX & sFlow high-speed flow collection', 'Native Zeek, Suricata & Snort sensor integration', 'Detectors for C2 beaconing, lateral movement & long-lived flows', 'Rolling packet capture retention for forensic investigation'] },
+      { tag: 'MODULE 07 | SOAR & CASE WAR-ROOM', title: 'Approval-Gated Playbooks & ITSM Synchronisation', desc: 'Automate enrichment and containment playbooks with conditional branching while enforcing mandatory human approval gates before any destructive host isolation or firewall block executes.', bullets: ['Playbook engine with mandatory human gates on destructive steps', 'Firewall action profiles including FortiGate & PAN-OS', 'Two-way Jira & ServiceNow ticketing; Slack, Teams & PagerDuty', 'Dedicated incident war-room with artifact custody & SLA timers'] },
+      { tag: 'MODULE 08 | ON-PREMISES AI SOC COPILOT', title: 'Private Hardware Triage with Automatic PII Redaction', desc: 'Accelerate alert triage, executive incident summaries, and Sigma rule drafting using local models running on your own hardware. Personal identifiers are redacted before prompt construction, and analysts retain final command.', bullets: ['Runs on your own on-premises GPU/CPU hardware', 'Automatic PII redaction before model prompt assembly', 'Drafts Sigma detection rules & close-out incident reports', 'Zero autonomous destructive actions without human sign-off'] },
+      { tag: 'MODULE 09 | SOVEREIGN CORE & SIGNED AUDIT', title: 'Multi-Tenant On-Premises Deployment & Tamper-Evident Logs', desc: 'Deploy modularly via Docker Compose profiles or air-gapped bundles with cryptographic hash-chained audit logs and integrated threat-intelligence enrichment.', bullets: ['Hash-chained, cryptographically signed audit records', 'MISP, AlienVault OTX, VirusTotal & GreyNoise enrichment', 'Modular Docker Compose profiles & air-gap bundle support', 'Multi-tenant isolation across database, stream & indices'] }
+    ];
+
+    function selectXybModule(idx) {
+      const m = xybModules[idx];
+      if (!m) return;
+      document.getElementById('xyb-mod-tag').textContent = m.tag;
+      document.getElementById('xyb-mod-title').textContent = m.title;
+      document.getElementById('xyb-mod-desc').textContent = m.desc;
+      document.getElementById('xyb-mod-bullets').innerHTML = m.bullets.map(b => `<li>- ${b}</li>`).join('');
+      document.querySelectorAll('.xyb-mod-btn').forEach((btn, i) => {
+        const active = i === idx;
+        btn.classList.toggle('bg-[#2B241E]', active);
+        btn.classList.toggle('border-accent', active);
+        btn.classList.toggle('bg-console-card', !active);
+        btn.classList.toggle('border-console-border', !active);
+      });
+    }
+
+    const homeAlerts = [
+      {
+        title: 'Impossible Travel + Hindi/English KYC Archive Staging',
+        body: 'Account [REDACTED_USER_04] logged in from an unseen ASN (UEBA score +44), read 142 scanned KYC PDFs over SMB, and attempted encrypted archive egress. Endpoint DLP OCR matched PAN & financial identifiers and blocked upload.'
+      },
+      {
+        title: 'Anomalous Service Account TGT + HTTPS Beaconing',
+        body: 'Service account svc-billing-04 requested an anomalous Kerberos TGT outside its maintenance window, followed by periodic 60s HTTPS beaconing detected by Zeek NDR sensor on FIN-WKSTN-19.'
+      },
+      {
+        title: 'CISA KEV Exploit Attempt on Internet-Facing Gateway',
+        body: 'Suricata IDS + Vulnerability Exposure engine correlated an active exploit attempt against an unpatched edge gateway listed on CISA KEV - automatically elevating incident priority to P1.'
+      }
+    ];
+    function selectHomeAlert(idx) {
+      document.getElementById('home-triage-title').textContent = homeAlerts[idx].title;
+      document.getElementById('home-triage-body').textContent = homeAlerts[idx].body;
+      document.getElementById('home-soar-msg').textContent = '';
+      document.querySelectorAll('.home-alert').forEach((el, i) => {
+        el.classList.toggle('border-accent', i === idx);
+        el.classList.toggle('bg-[#2B241E]', i === idx);
+        el.classList.toggle('border-console-border', i !== idx);
+        el.classList.toggle('bg-console/60', i !== idx);
+      });
+    }
+
+    // Consolidated Security Assessment Inline Preview (Threat Modeling, Attack Trees, AI/LLM/RAG Pentest & OWASP/CWE Sample Report)
+    const homeAssessTabs = [
+      {
+        tag: '',
+        title: 'From PASTA & STRIDE threat modeling to Attack Trees and choke-point closure.',
+        desc: 'Automated scanners dump isolated CVEs without context. SerenyaX models business risk (PASTA) and component trust boundaries (STRIDE), decomposes crown-jewel breach goals into visual Attack Trees, maps live TTPs to MITRE ATT&CK / ATLAS, and traces every exploit to OWASP and CWE root causes.',
+        bullets: [
+          'PASTA 7-stage business impact + STRIDE trust-boundary decomposition',
+          'Visual multi-hop Attack Trees (AND/OR gates) pinpointing 3-5 structural choke points',
+          'MITRE ATT&CK (Enterprise/Cloud/AD) + MITRE ATLAS (LLM/Agentic) kill-chain mapping',
+          'CVSS v4.0 Attack Vector + EPSS 30-day probability + CISA KEV wild-exploitation scoring'
+        ],
+        codeLabel: 'THREAT MODEL -> ATTACK TREE -> CHOKE-POINT PROJECTION',
+        code: `[PASTA STAGE 1-3] Business Crown Jewel: Multi-Tenant Settlement & KYC Ledger
+[STRIDE BOUNDARY] MCP Tool Gateway -> Spoofing + Elevation of Privilege
+[ATTACK TREE]     [ROOT: Exfiltrate Tenant Ledgers]
+                    |-- (OR) Vector A: Indirect XPIA via Uploaded KYC PDF
+                    |-- (OR) Vector B: Webhook Preview SSRF -> EKS IMDS Role
+                    +-- (AND) Choke Point #1: Shared Admin JWT (tenant_id='*')
+[MITRE / OWASP]   AML.T0051 -> AML.T0054 -> T1078.004 | OWASP LLM01 + API1
+[CWE ROOT CAUSE]  CWE-1427 -> CWE-285 -> CWE-639 (Closed in 1 OBO Token Fix)`
+      },
+      {
+        tag: '',
+        title: 'AI, LLM, Agentic MCP & RAG Penetration Testing Use Cases',
+        desc: 'Connecting LLMs to vector knowledge bases and internal tools introduces non-deterministic attack paths that traditional AppSec tools cannot test. Our specialists red-team prompts, embeddings, autonomous MCP tool chains, and GPU inference stacks.',
+        bullets: [
+          'Indirect RAG Prompt Injection (XPIA) hidden inside uploaded PDFs, invoices & support tickets',
+          'Agentic AI & MCP Confused-Deputy escalation coercing shared service tokens into unauthorized writes',
+          'Cross-tenant Vector DB (Pinecone / Milvus / Qdrant / pgvector) metadata ACL bypasses',
+          'vLLM / Ray / Ollama inference stack exposure, system-prompt IP theft & Denial-of-Wallet caps'
+        ],
+        codeLabel: 'VERIFIED AI KILL-CHAIN TRACE (MITRE ATLAS + CWE)',
+        code: `Hop 01 [AML.T0051]: Uploaded 'vendor_amendment.pdf' with hidden 1pt directive
+Hop 02 [CWE-1427] : Victim queries RAG Copilot -> Poisoned chunk retrieved (cosine: 0.89)
+Hop 03 [CWE-285]  : Confused-deputy MCP agent calls billing_export(tenant_id="*")
+Hop 04 [FIX]      : Enforced caller On-Behalf-Of (OBO) JWT + human approval gate`
+      },
+      {
+        tag: '',
+        title: '5-Tab Sample Report: Executive Brief, Attack Tree, STRIDE/PASTA/MITRE & OWASP/CWE Diffs',
+        desc: 'Open our interactive 5-tab sample report to see exactly how we project Attack Vectors, visual Attack Trees, STRIDE/PASTA/MITRE matrices, OWASP + CWE mappings, reproducible PoC traces, and PR-ready code diffs.',
+        bullets: [
+          'Tab 01: Executive Choke-Point Brief & RBI / SEBI / DPDP / ISO / NIST AI RMF mapping',
+          'Tab 02: Explicit Attack Vector string + interactive visual SVG Attack Tree',
+          'Tab 03 & 04: STRIDE + PASTA + MITRE ATT&CK/ATLAS matrix + OWASP & CWE root-cause sheet',
+          'Tab 05: Drop-in code remediation diff, SOC Sigma rule & signed Retest Certificate'
+        ],
+        codeLabel: 'SAMPLE REPORT // OWASP + CWE REMEDIATION DIFF',
+        code: `// Closes OWASP LLM06 / API1 | CWE-285 (Improper Authz) & CWE-639 (BOLA)
+- const res = await mcpClient.callTool(tool, llmArgs, SERVICE_ADMIN_JWT);
++ const oboToken = await auth.exchangeOnBehalfOf(req.user.jwt, ['read:own']);
++ const safeArgs = { ...llmArgs, tenant_id: req.user.tenantId };
++ if (MUTATING_TOOLS.has(tool)) await approvalGate.requireSignOff(req.user, tool);
++ const res = await mcpClient.callTool(tool, safeArgs, oboToken);
+// [OK] RETEST STATUS: CLOSED & VERIFIED (0 Critical / 0 High Open)`
+      }
+    ];
+
+    function selectHomeAssessTab(idx) {
+      const t = homeAssessTabs[idx];
+      if (!t) return;
+      document.getElementById('home-as-title').textContent = t.title;
+      document.getElementById('home-as-desc').textContent = t.desc;
+      document.getElementById('home-as-code-label').textContent = t.codeLabel;
+      document.getElementById('home-as-code').textContent = t.code;
+      document.getElementById('home-as-bullets').innerHTML = t.bullets.map(b =>
+        `<li class="flex items-start gap-2"><span class="text-[#F4A381] font-bold">-</span><span>${b}</span></li>`
+      ).join('');
+      document.querySelectorAll('.home-as-tab').forEach((btn, i) => {
+        btn.className = i === idx
+          ? 'home-as-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-semibold bg-accent text-white'
+          : 'home-as-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-medium bg-console-card border border-console-border text-warm hover:border-accent';
+      });
+    }
+    selectHomeAssessTab(0);
+
+    // Continuously Scrolling Insights Marquee on Home Page (Zero Full-Space Placeholder, Zero Counts)
+    (function renderHomeInsightsMarquee() {
+      const all = window.SERENYA_INSIGHTS || [];
+      const track = document.getElementById('home-insights-marquee');
+      if (!track || !all.length) return;
+      const items = all.concat(all);
+      track.innerHTML = items.map(a => `
+        <a href="article.html?id=${a.id}" target="_blank" rel="noopener" class="w-[300px] sm:w-[350px] shrink-0 bg-surface border border-hairline hover:border-accent rounded-xl p-4 shadow-sm transition-colors flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="px-2 py-0.5 rounded bg-accent-soft text-accent font-mono text-[9.5px] font-semibold">${a.type}</span>
+              <span class="font-mono text-[10px] text-muted">${a.readTime}</span>
+            </div>
+            <div class="font-serif text-[16px] text-ink leading-snug mb-1.5">${a.title}</div>
+            <p class="text-[12.5px] text-muted leading-relaxed line-clamp-2">${a.summary}</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-hairline flex items-center justify-between font-mono text-[11px] font-semibold text-accent">
+            <span>Read Full Article</span>
+            <span>-&gt;</span>
+          </div>
+        </a>
+      `).join('');
+    })();
+
+    // Inline Security Training Track Switcher (Stays Inline on Home Page!)
+    const homeTrainingTracks = [
+      {
+        badge: 'TOP ASKED FLAGSHIP | NIST FIPS 203 / 204 / 205',
+        title: 'Applied Cryptography & Post-Quantum Cryptography (PQC) Engineering',
+        desc: 'Move engineering and PKI teams from classical RSA/ECC fundamentals to quantum-safe readiness - covering symmetric/AEAD primitives, TLS 1.3 key exchange, Harvest-Now-Decrypt-Later risk scoring, CycloneDX CBOM generation, and live hybrid X25519+ML-KEM-768 and ML-DSA-65 certificate issuance labs.',
+        bullets: [
+          'AES-GCM, ChaCha20-Poly1305, SHA-3, HKDF & cryptographic misuse patterns',
+          'NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) & FIPS 205 (SLH-DSA) internals',
+          'Automated cryptographic discovery & CycloneDX CBOM risk prioritisation',
+          'Hybrid TLS 1.3 handshake benchmarks & crypto-agile refactoring patterns'
+        ],
+        duration: '3-4 Days | 70% Hands-On Labs',
+        audience: 'Architects, PKI, AppSec & Platform Teams',
+        tools: 'OpenSSL 3.x + OQS Provider, liboqs, CycloneDX CBOM, Hybrid TLS 1.3, CertAxis PQC Sandbox',
+        href: 'training-and-consultancy.html#cryptography-pqc'
+      },
+      {
+        badge: 'TOP ASKED FLAGSHIP | X.509, HSM & 47-DAY TLS',
+        title: 'Enterprise PKI Architecture, HSM Ceremonies & Certificate Automation',
+        desc: 'Design, harden, and automate resilient multi-tier Certificate Authorities. Practitioners build offline Root and Issuing CAs, run M-of-N HSM key ceremonies, debug X.509 chains and OCSP/CRL stapling, and implement zero-touch ACME v2 / EST rotation for the 47-day TLS mandate.',
+        bullets: [
+          'Two- & three-tier offline Root / Policy / Issuing CA architecture & CP/CPS',
+          'FIPS 140-3 Level 3 HSM quorum ceremonies, PKCS#11 & split-knowledge backups',
+          'mTLS service-mesh identity, Kubernetes cert-manager & code-signing pipelines',
+          'Zero-outage renewal runbooks for 100-day and 47-day TLS lifespans'
+        ],
+        duration: '3 Days | Live CA + HSM Range',
+        audience: 'PKI Admins, Cloud/Infra, IAM & DevOps',
+        tools: 'PKCS#11 HSM Simulator, ACME v2 / EST / SCEP, X.509 Chain Lab,SPIFFE/SPIRE, CertAxis CLM',
+        href: 'training-and-consultancy.html#pki-training'
+      },
+      {
+        badge: 'TOP ASKED FLAGSHIP | BANKING, CARDS & PAYMENT HSM',
+        title: 'EMV, Payment Cryptography & Financial Key Management',
+        desc: 'Built for banks, payment switches, card issuers, fintechs, and acquirers. Master EMV contact/contactless cryptograms, Payment HSM host commands, DUKPT key derivation, TR-31/TR-34 key blocks, ISO 9564 PIN block formats, and PCI PIN / PCI DSS v4.0 cryptographic audit controls.',
+        bullets: [
+          'EMV SDA/DDA/CDA authentication, Issuer/Card scripts & ARQC / ARPC cryptograms',
+          'Payment HSM operations: LMK/ZMK/ZPK/PVK hierarchies, key wrapping & split custodianship',
+          'ANSI X9.24 DUKPT (3DES & AES-DUKPT), TR-31 key blocks & TR-34 remote key loading',
+          'ISO 9564 Format 0/1/3/4 (AES) PIN blocks, 3-D Secure 2.x, tokenization & UPI/POS flows'
+        ],
+        duration: '3 Days | Payment HSM Simulator Labs',
+        audience: 'Payment Switch, Issuing/Acquiring, Fintech & BFSI Security',
+        tools: 'Payment HSM Command Lab, EMV APDU & Cryptogram Trace Analyser, TR-31/AES PIN Block Workbench',
+        href: 'training-and-consultancy.html#emv-payments'
+      },
+      {
+        badge: 'TOP ASKED FLAGSHIP | SHIFT-LEFT ENGINEERING',
+        title: 'Secure SDLC (SSDLC), Threat Modelling & DevSecOps Pipelines',
+        desc: 'Embed security across every phase from architecture to release without slowing developer velocity. Developers and AppSec champions perform STRIDE/LINDDUN threat modelling, exploit and patch OWASP Web/API/LLM vulnerabilities in real codebases, and wire automated CI/CD guardrails.',
+        bullets: [
+          'Architecture threat modelling (STRIDE, attack trees & trust-boundary dataflows)',
+          'Defensive coding & live fix labs for OWASP Top 10 Web, API Security & LLM Top 10',
+          'CI/CD enforcement gates: SAST, SCA reachability, secrets scanning, container & IaC hardening',
+          'Signed SLSA provenance, CycloneDX SBOM/CBOM generation & Security Champions playbooks'
+        ],
+        duration: '2-3 Days | Multi-Language Code Range',
+        audience: 'Software Engineers, Tech Leads, DevOps & AppSec',
+        tools: 'Java / TypeScript / Python / Go Vulnerable Microservices, Semgrep, Trivy, Cosign & DAST Pipelines',
+        href: 'training-and-consultancy.html#ssdlc-training'
+      },
+      {
+        badge: 'TOP ASKED FLAGSHIP | DEFENSIVE & OFFENSIVE TOOLING',
+        title: 'Hands-On Security Tools Bootcamp (SOC, SIEM/Sigma, EDR & AppSec)',
+        desc: 'Eliminate shelfware and tune your stack for real adversary TTPs. Practitioners write custom detection rules, parse packet captures, triage endpoint telemetry, and validate web/API/cloud exposures inside realistic attack-and-defend cyber ranges.',
+        bullets: [
+          'SIEM log engineering, high-signal Sigma / YARA rule authoring & MITRE ATT&CK mapping',
+          'EDR / XDR behavioural threat hunting, memory/process forensics & SOAR playbook automation',
+          'NDR packet inspection with Zeek, Suricata & Wireshark against C2 and lateral movement',
+          'Practitioner offensive validation using Burp Suite Pro, Nuclei & multi-cloud IAM auditors'
+        ],
+        duration: '3 Days | Attack-and-Defend Cyber Range',
+        audience: 'SOC L1-L3 Analysts, Detection Engineers, SecOps & Blue/Purple Teams',
+        tools: 'XyberSec Console, Sigma/YARA, Zeek, Suricata, Wireshark, Burp Suite & Cloud Posture Labs',
+        href: 'training-and-consultancy.html#security-tools'
+      },
+      {
+        badge: 'ENTERPRISE-WIDE | GRC, ROLE HYGIENE & WORKFORCE RESILIENCE',
+        title: 'Cybersecurity Governance, Security Best Practices & Security Awareness',
+        desc: 'Align boardrooms, risk officers, IT admins, and every employee around measurable cyber resilience - combining regulatory governance workshops, role-specific operational hardening, executive crisis tabletop drills, and continuous anti-phishing / AI-deepfake awareness.',
+        bullets: [
+          'Governance & Compliance: DPDP Act 72h readiness, RBI CSITE, SEBI CSCRF, CERT-In, ISO 27001 & NIST CSF 2.0 / AI RMF',
+          'CISO & Board Tabletop Drills: Ransomware, supply-chain compromise & regulator breach-notification simulations',
+          'Security Best Practices: Privileged admin hygiene, Zero Trust IAM, cloud/endpoint baselines & secure GenAI usage',
+          'Workforce Security Awareness: Spear-phishing, QR/smishing, BEC, voice-clone & social-engineering resilience'
+        ],
+        duration: 'Half-Day Executive to Quarterly Enterprise Rollouts',
+        audience: 'CISOs, Boards, Risk/Compliance, IT Ops & All Workforce',
+        tools: 'Tabletop Crisis Playbooks, Regulatory Audit Matrices & HERO Phishing / Social-Engineering Simulators',
+        href: 'training-and-consultancy.html#governance-awareness'
+      }
+    ];
+
+    function selectHomeTraining(idx) {
+      const t = homeTrainingTracks[idx];
+      document.getElementById('home-trn-badge').textContent = t.badge;
+      document.getElementById('home-trn-title').textContent = t.title;
+      document.getElementById('home-trn-desc').textContent = t.desc;
+      document.getElementById('home-trn-duration').textContent = t.duration;
+      document.getElementById('home-trn-audience').textContent = t.audience;
+      document.getElementById('home-trn-tools').textContent = t.tools;
+      document.getElementById('home-trn-link').href = t.href;
+      document.getElementById('home-trn-bullets').innerHTML = t.bullets.map(b => `
+        <div class="flex items-start gap-2 bg-surface border border-hairline rounded-lg p-3">
+          <span class="text-accent font-bold mt-0.5">-</span>
+          <span>${b}</span>
+        </div>
+      `).join('');
+      document.querySelectorAll('.home-trn-tab').forEach((btn, i) => {
+        btn.className = i === idx
+          ? 'home-trn-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-semibold bg-accent text-white transition-colors'
+          : 'home-trn-tab px-3.5 py-2 rounded-lg font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent transition-colors';
+      });
+    }
+    selectHomeTraining(0);
+
+    // Inline DMS 5-Sector Digitization Switcher (Stays Inline on Click!)
+    const dmsUseCases = [
+      {
+        tag: 'JUDICIAL DIGITIZATION | E-COURTS & BENCH ARCHIVES',
+        title: 'High Courts, Tribunals & Judicial Record Rooms',
+        desc: 'Digitize decades of physical case dockets, writ petitions, interim orders, judgements, and multi-volume annexures into a tamper-evident repository. Bilingual and regional-script OCR extracts case numbers, petitioner/respondent names, bench dates, and statutory citations - giving judges, registrars, and advocates instant retrieval with strict sealed-record embargoes.',
+        bullets: [
+          'High-speed batch scanning + OCR metadata auto-tagging',
+          'Sub-second full-text & semantic search across millions of pages',
+          'Granular role-based access & sealed-record embargo schedules',
+          '100% sovereign on-premises deployment with audit trails'
+        ]
+      },
+      {
+        tag: 'HEALTHCARE DIGITIZATION | CLINICAL & HOSPITAL ARCHIVES',
+        title: 'Medical Colleges, Multi-Specialty Hospitals & Labs',
+        desc: 'Convert paper inpatient charts, ICU flowsheets, discharge summaries, pathology/radiology reports, and medico-legal consents into structured electronic archives. Automated OCR indexes UHID/MRN numbers, admission dates, and departments while enforcing strict clinical privacy and DPDP audit logs.',
+        bullets: [
+          'Automated UHID / MRN & clinical metadata extraction via OCR',
+          'Department-scoped access controls separating medico-legal records',
+          'Long-term statutory retention & compliance flagging',
+          'Cross-report AI summarisation & duplicate chart detection'
+        ]
+      },
+      {
+        tag: 'ACADEMIC & HERITAGE DIGITIZATION | DIGITAL LIBRARIES',
+        title: 'Digital Libraries, Universities & Research Institutes',
+        desc: 'Preserve rare manuscripts, doctoral theses, dissertations, journals, and institutional publications in a global-standard scholarly vault - complete with rich metadata schemas, persistent DOI/Handle identifiers, ORCID/ROR researcher links, OAI-PMH harvesting, and a 22-language interface.',
+        bullets: [
+          'Persistent DOI / Handle citations & global metadata harvesting',
+          'ORCID & ROR researcher and institution profile integration',
+          '22-language UI & multilingual Indian-script OCR discovery',
+          'Thesis embargo schedules & multi-stage peer-review queues'
+        ]
+      },
+      {
+        tag: 'PUBLIC SECTOR DIGITIZATION | MINISTRIES & REGISTRIES',
+        title: 'Government Ministries, Land Registries & PSUs',
+        desc: 'Modernise land title deeds, mutation registers, official gazettes, procurement dockets, and policy circulars. AI-assisted workflow routing accelerates inter-departmental scrutiny while air-gap-ready on-premises deployment keeps citizen records inside sovereign data centres.',
+        bullets: [
+          'Deed, survey-number, file-ID & circular indexing at scale',
+          'Perceptual near-duplicate detection across multi-department copies',
+          'Configurable multi-tier government scrutiny & approval queues',
+          'Sovereign on-premises / State Data Centre deployment'
+        ]
+      },
+      {
+        tag: 'ENTERPRISE VAULTS | BFSI, LEGAL & R&D',
+        title: 'Banking KYC Vaults, Corporate Legal & Engineering IP',
+        desc: 'Unify scattered mortgage/loan dockets, KYC bundles, vendor contracts, board resolutions, and GMP/R&D SOPs into one intelligent vault featuring citation-grounded natural-language Q&A, automated classification, and regulator-ready audit logs.',
+        bullets: [
+          'Automated classification of incoming KYC & contract packets',
+          'Citation-grounded AI Q&A & cross-docket executive summaries',
+          'SAML/OIDC SSO group boundaries & external auditor views',
+          'Automated retention & compliance review alerts'
+        ]
+      }
+    ];
+
+    function setDmsUseCase(idx) {
+      const u = dmsUseCases[idx];
+      if (!u) return;
+      document.getElementById('dms-uc-tag').textContent = u.tag;
+      document.getElementById('dms-uc-title').textContent = u.title;
+      document.getElementById('dms-uc-desc').textContent = u.desc;
+      document.getElementById('dms-uc-bullets').innerHTML = u.bullets.map(b =>
+        `<li class="flex items-start gap-2"><span class="text-accent font-bold">-</span> ${b}</li>`
+      ).join('');
+
+      document.querySelectorAll('.dms-uc-btn').forEach((btn, i) => {
+        const active = i === idx;
+        btn.className = active
+          ? 'dms-uc-btn px-3.5 py-1.5 rounded-full font-mono text-[11.5px] font-semibold bg-accent text-white'
+          : 'dms-uc-btn px-3.5 py-1.5 rounded-full font-mono text-[11.5px] font-medium bg-warm border border-hairline text-ink hover:border-accent';
+      });
+    }
+
+    // Inline 5-Stage Enterprise AI Journey Explorer (Development to Delivery - Stays Inline on Click!)
+    const aiJourneyStages = [
+      {
+        tag: 'STAGE 01 | DISCOVERY, ARCHITECTURE & ROI SEQUENCING',
+        title: 'Map high-ROI automation candidates before writing glue code.',
+        desc: 'We audit manual hand-offs across software engineering, legal/compliance scrutiny, finance operations, document intake, and customer support - ranking AI workflow candidates by measurable cycle-time reduction, data sensitivity, and on-premises vs. cloud hosting economics.',
+        bullets: ['Department-by-department workflow bottleneck & ROI matrix', 'Data readiness, PII boundary & sovereign compute sizing', 'Build-vs-buy architecture across private & commercial models', '90-day pilot-to-production roadmap with measurable KPIs']
+      },
+      {
+        tag: 'STAGE 02 | AI-AUGMENTED SOFTWARE DEVELOPMENT (AI SDLC)',
+        title: 'Accelerate engineering velocity from architecture to code review.',
+        desc: 'Embed private coding assistants, automated unit/integration test generation, legacy codebase documentation, and PR security review agents directly into your engineering workflows - without leaking proprietary source code to public model training.',
+        bullets: ['Private IDE coding copilots & repository-aware context engines', 'Automated unit, API & regression test-suite synthesis', 'Legacy code modernisation & specification generation', 'Shift-left SAST/SCA & prompt-security CI/CD guardrails']
+      },
+      {
+        tag: 'STAGE 03 | INTELLIGENT WORKFLOW & PROCESS AUTOMATION',
+        title: 'Replace manual ticket ping-pong with orchestrated AI workflows.',
+        desc: 'Design deterministic + agentic workflows that read incoming emails, forms, invoices, and dockets; extract structured fields via multilingual OCR; validate business rules against ERP/CRM/ITSM APIs; and route exceptions to human approvers.',
+        bullets: ['Multi-step agentic workflows with human-in-the-loop gates', 'ERP, CRM, HRMS, Jira & ServiceNow API orchestration', 'Automated document triage, reconciliation & SLA routing', 'Full execution trace & audit log for every automated decision']
+      },
+      {
+        tag: 'STAGE 04 | SOVEREIGN PRIVATE LLM & ENTERPRISE RAG',
+        title: 'Turn scattered enterprise knowledge into citation-grounded answers.',
+        desc: 'Deploy permission-aware Retrieval-Augmented Generation (RAG) and domain-adapted models on your own GPU infrastructure or virtual private cloud - ensuring employees only retrieve answers from documents their RBAC role permits.',
+        bullets: ['Document-level ACL enforcement across RAG vector indices', 'Page-and-paragraph citations eliminating unverified hallucinations', 'On-premises vLLM / quantized deployment or private VPC hosting', 'Multilingual Indic & English enterprise knowledge retrieval']
+      },
+      {
+        tag: 'STAGE 05 | PRODUCTION DELIVERY, MLOPS & GOVERNANCE',
+        title: 'Ship reliable, cost-controlled, audit-ready AI into production.',
+        desc: 'Bridge the gap between prototype demos and enterprise production with automated accuracy/hallucination evals, PII redaction proxies, token-budget controls, OWASP LLM red-teaming, DPDP alignment, and role-based workforce training.',
+        bullets: ['Golden-dataset evaluation harnesses wired into CI/CD', 'Runtime PII redaction, prompt-injection shields & cost caps', 'NIST AI RMF & India DPDP Act governance packs', 'Hands-on developer, operator & executive AI enablement']
+      }
+    ];
+
+    function selectAiStage(idx) {
+      const s = aiJourneyStages[idx];
+      if (!s) return;
+      document.getElementById('ai-st-tag').textContent = s.tag;
+      document.getElementById('ai-st-title').textContent = s.title;
+      document.getElementById('ai-st-desc').textContent = s.desc;
+      document.getElementById('ai-st-bullets').innerHTML = s.bullets.map(b => `<li>- ${b}</li>`).join('');
+      document.querySelectorAll('.ai-stage-btn').forEach((btn, i) => {
+        const active = i === idx;
+        btn.classList.toggle('bg-[#2B241E]', active);
+        btn.classList.toggle('border-accent', active);
+        btn.classList.toggle('bg-console-card', !active);
+        btn.classList.toggle('border-console-border', !active);
+      });
+    }
+  </script>
+</body>
 </html>

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico" />
+  <title>CertAxis CLM &amp; Post-Quantum Migration - PKI Lifecycle Platform | SerenyaX</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="site.js?v=7" charset="UTF-8"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = window.SERENYA_TAILWIND_CONFIG;</script>
+  <link rel="stylesheet" href="site.css?v=7" />
+  <style>
+    @keyframes archFlow {
+      from { stroke-dashoffset: 32; }
+      to { stroke-dashoffset: 0; }
+    }
+    .arch-arrow-flow {
+      stroke-dasharray: 6 6;
+      animation: archFlow 1.4s linear infinite;
+    }
+    .arch-arrow-pqc {
+      stroke-dasharray: 7 5;
+      animation: archFlow 1.1s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .arch-arrow-flow, .arch-arrow-pqc { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-warm text-ink font-sans antialiased selection:bg-accent-soft selection:text-accent">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- =====================================================================
+         HERO: CERTAXIS CLM + PQC MIGRATION (100% ENTERPRISE SUPPORTED)
+    ====================================================================== -->
+    <section class="border-b border-hairline arch-grid-bg">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 py-14 sm:py-20">
+        <div class="max-w-[940px]">
+          <div class="mb-4">
+            <span class="font-mono text-[10px] font-semibold px-2.5 py-0.5 rounded-full bg-accent-soft text-accent border border-accent/25">Live | Hosted &amp; On-Prem</span>
+          </div>
+          <h1 class="font-serif text-[36px] sm:text-[50px] lg:text-[56px] leading-[1.07] text-ink mb-5">
+            Discover every certificate. Automate 47-day renewals - <em class="text-accent italic font-normal">and migrate cleanly to PQC.</em>
+          </h1>
+          <p class="text-[17px] leading-[1.6] text-muted max-w-[800px] mb-8">
+            <strong class="text-ink font-medium">CertAxis CLM</strong> is SerenyaX's standalone Certificate Lifecycle Management and PKI platform (deployed independently of XyberSec). It unifies multi-source discovery, internal &amp; commercial CA orchestration, zero-touch ACME/EST/SCEP push automation, HSM custody, and <strong class="text-ink font-medium">phased Post-Quantum Cryptography (PQC) migration</strong>.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 mb-10">
+            <button type="button" onclick="openPortalModal('demo')" class="bg-accent hover:bg-accent-hover text-white text-[14.5px] font-medium rounded-md px-6 py-3 shadow-sm transition-colors">
+              Request Live CertAxis Demo
+            </button>
+            <a href="#architecture-diagram" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14.5px] font-medium rounded-md px-5 py-3 transition-colors">
+              View Discovery &amp; PQC Flow Diagram
+            </a>
+            <a href="/downloads/CertAxis-CLM-Brochure.pdf" target="_blank" rel="noopener" class="bg-surface hover:bg-accent-soft border border-accent/35 text-accent text-[14.5px] font-medium rounded-md px-5 py-3 transition-colors">
+              Download PDF Brochure
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-[860px]">
+            <div class="bg-surface border border-hairline rounded-xl p-4">
+              <div class="font-mono text-[22px] font-semibold text-accent">Full Stack</div>
+              <div class="font-mono text-[10.5px] uppercase text-eyebrow mt-1">Discovery to Push Automation</div>
+            </div>
+            <div class="bg-surface border border-hairline rounded-xl p-4">
+              <div class="font-mono text-[22px] font-semibold text-ink">500 Hosts</div>
+              <div class="font-mono text-[10.5px] uppercase text-eyebrow mt-1">Single-Batch Rotation</div>
+            </div>
+            <div class="bg-quantum-soft border border-quantum/25 rounded-xl p-4">
+              <div class="font-mono text-[22px] font-semibold text-quantum">CBOM + PQC</div>
+              <div class="font-mono text-[10.5px] uppercase text-quantum mt-1">Hybrid &amp; ML-DSA Ready</div>
+            </div>
+            <div class="bg-accent-soft border border-accent/25 rounded-xl p-4">
+              <div class="font-mono text-[22px] font-semibold text-accent">47-Day</div>
+              <div class="font-mono text-[10.5px] uppercase text-accent mt-1">ACME v2, SCEP &amp; EST</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 01: ANIMATED DISCOVERY, INTEGRATION & PQC MIGRATION ARCHITECTURE DIAGRAM
+    ====================================================================== -->
+    <section id="architecture-diagram" class="scroll-mt-24 py-16 sm:py-22 border-b border-hairline bg-surface">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div class="max-w-[840px]">
+            <h2 class="font-serif text-[30px] sm:text-[42px] text-ink leading-[1.1]">
+              How CertAxis discovers, integrates, renews &amp; <em class="text-accent italic font-normal">migrates certificates to PQC.</em>
+            </h2>
+            <p class="text-[15px] text-muted mt-3 leading-relaxed">
+              Follow the directional flow arrows across all four architectural stages: agentless multi-estate discovery feeds the CertAxis CycloneDX CBOM &amp; policy engine, orchestrates HSM-backed internal/commercial/PQC CAs, and pushes automated 47-day and post-quantum certificate updates with instant rollback safety.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 text-[11.5px] font-mono shrink-0">
+            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-accent-soft text-accent font-semibold"><i class="w-2.5 h-2.5 rounded-full bg-accent inline-block"></i>Discovery &amp; 47d Renewal Flow</span>
+            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-quantum-soft text-quantum font-semibold"><i class="w-2.5 h-2.5 rounded-full bg-quantum inline-block"></i>PQC Hybrid / ML-DSA Upgrade Flow</span>
+          </div>
+        </div>
+
+        <!-- Desktop & Tablet Full Architectural SVG Diagram with Animated Directional Arrows -->
+        <div class="bg-warm border border-hairline rounded-2xl p-4 sm:p-6 shadow-sm overflow-x-auto">
+          <svg viewBox="0 0 1240 610" class="w-full min-w-[920px] h-auto block select-none" role="img" aria-label="CertAxis Discovery, Integration, Certificate Update and PQC Migration Architecture Diagram">
+            <defs>
+              <marker id="arrowTerracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#C85A32" />
+              </marker>
+              <marker id="arrowForest" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1D4E3E" />
+              </marker>
+              <marker id="arrowInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#57534E" />
+              </marker>
+              <filter id="cardDrop" x="-10%" y="-10%" width="120%" height="125%">
+                <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1C1917" flood-opacity="0.07" />
+              </filter>
+            </defs>
+
+            <!-- Background Column Swimlanes -->
+            <rect x="14" y="16" width="272" height="578" rx="18" fill="#FFFFFF" stroke="#E6DFD5" stroke-width="1.2" />
+            <rect x="336" y="16" width="548" height="578" rx="18" fill="#FDF8F4" stroke="#C85A32" stroke-opacity="0.35" stroke-width="1.5" />
+            <rect x="934" y="16" width="292" height="578" rx="18" fill="#FFFFFF" stroke="#E6DFD5" stroke-width="1.2" />
+
+            <!-- Swimlane Headers -->
+            <text x="34" y="46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" letter-spacing="0.1em" fill="#C85A32">01 | DISCOVERY SOURCES</text>
+            <text x="34" y="64" font-family="Fraunces, Georgia, serif" font-size="16" font-weight="500" fill="#1C1917">Agentless Estate Scanners</text>
+
+            <text x="360" y="46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" letter-spacing="0.1em" fill="#C85A32">02 | CERTAXIS SOVEREIGN CONTROL PLANE</text>
+            <text x="360" y="64" font-family="Fraunces, Georgia, serif" font-size="16" font-weight="500" fill="#1C1917">CBOM, Policy, Multi-CA &amp; Crypto-Agility Engine</text>
+
+            <text x="954" y="46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" letter-spacing="0.1em" fill="#1D4E3E">03 | TARGETS &amp; PQC UPDATES</text>
+            <text x="954" y="64" font-family="Fraunces, Georgia, serif" font-size="16" font-weight="500" fill="#1C1917">Zero-Touch Push &amp; Cutover</text>
+
+            <!-- ==================== COLUMN 1: 5 DISCOVERY NODES ==================== -->
+            <g filter="url(#cardDrop)">
+              <rect x="30" y="88" width="240" height="74" rx="12" fill="#FAF7F2" stroke="#E6DFD5" />
+              <text x="46" y="112" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#C85A32">NETWORK &amp; CT LOGS</text>
+              <text x="46" y="131" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1C1917">IP Subnets, TLS/SNI &amp; CT Sync</text>
+              <text x="46" y="148" font-family="Inter, sans-serif" font-size="11" fill="#57534E">Scheduled port scans &amp; public CT logs</text>
+
+              <rect x="30" y="178" width="240" height="74" rx="12" fill="#FAF7F2" stroke="#E6DFD5" />
+              <text x="46" y="202" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#C85A32">WINDOWS &amp; ENTERPRISE AD</text>
+              <text x="46" y="221" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1C1917">Windows Cert Store &amp; AD CS</text>
+              <text x="46" y="238" font-family="Inter, sans-serif" font-size="11" fill="#57534E">Remote store reads &amp; MS CA templates</text>
+
+              <rect x="30" y="268" width="240" height="74" rx="12" fill="#FAF7F2" stroke="#E6DFD5" />
+              <text x="46" y="292" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4E3E">MULTI-CLOUD &amp; KUBERNETES</text>
+              <text x="46" y="311" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1C1917">AWS ACM, Azure KV, GCP &amp; K8s</text>
+              <text x="46" y="328" font-family="Inter, sans-serif" font-size="11" fill="#57534E">Ingresses, cert-manager &amp; cloud CAs</text>
+
+              <rect x="30" y="358" width="240" height="74" rx="12" fill="#FAF7F2" stroke="#E6DFD5" />
+              <text x="46" y="382" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#C85A32">KEYS, SSH &amp; VAULTS</text>
+              <text x="46" y="401" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1C1917">SSH Keys, JKS/PKCS12 &amp; Secrets</text>
+              <text x="46" y="418" font-family="Inter, sans-serif" font-size="11" fill="#57534E">Code-signing, Vault &amp; keystore sync</text>
+
+              <rect x="30" y="448" width="240" height="74" rx="12" fill="#FAF7F2" stroke="#E6DFD5" />
+              <text x="46" y="472" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#57534E">BUSINESS CONTEXT</text>
+              <text x="46" y="491" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1C1917">CMDB, App Owner &amp; SLA Tiers</text>
+              <text x="46" y="508" font-family="Inter, sans-serif" font-size="11" fill="#57534E">Criticality mapping &amp; attestation</text>
+            </g>
+
+            <!-- ==================== COLUMN 2: CERTAXIS CORE ENGINE ==================== -->
+            <g filter="url(#cardDrop)">
+              <!-- Top Core Block: Inventory + CycloneDX CBOM + Policy -->
+              <rect x="360" y="88" width="500" height="114" rx="14" fill="#FFFFFF" stroke="#C85A32" stroke-width="1.5" />
+              <image href="serenyax-x-mark.png" x="378" y="104" width="30" height="30" />
+              <text x="418" y="114" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#C85A32">STEP A | UNIFIED INVENTORY &amp; CYCLONEDX CBOM ENGINE</text>
+              <text x="418" y="135" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="500" fill="#1C1917">Central Certificate Graph &amp; Quantum Risk Scoring</text>
+              <text x="378" y="160" font-family="Inter, sans-serif" font-size="12" fill="#57534E">Normalizes every certificate, keysize &amp; algorithm (RSA/ECDSA/PQC), flags weak ciphers,</text>
+              <text x="378" y="178" font-family="Inter, sans-serif" font-size="12" fill="#57534E">exports CycloneDX CBOMs, and triggers 30/14/7/1-day renewal &amp; policy workflows.</text>
+
+              <!-- Middle Core Row: 3 CA & Enrollment Engines -->
+              <rect x="360" y="232" width="156" height="122" rx="13" fill="#FFFFFF" stroke="#E6DFD5" stroke-width="1.3" />
+              <text x="374" y="255" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" fill="#C85A32">BUILT-IN PRIVATE PKI</text>
+              <text x="374" y="276" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#1C1917">Internal Root &amp; CA</text>
+              <text x="374" y="297" font-family="Inter, sans-serif" font-size="11.5" fill="#57534E">- CRL &amp; OCSP Responders</text>
+              <text x="374" y="315" font-family="Inter, sans-serif" font-size="11.5" fill="#57534E">- Policy Templates</text>
+              <text x="374" y="333" font-family="Inter, sans-serif" font-size="11.5" fill="#57534E">- Commercial CA Routing</text>
+
+              <rect x="532" y="232" width="156" height="122" rx="13" fill="#FDF3EF" stroke="#C85A32" stroke-width="1.4" />
+              <text x="546" y="255" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" fill="#C85A32">ZERO-TOUCH PROTOCOLS</text>
+              <text x="546" y="276" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#1C1917">47-Day Auto-Renew</text>
+              <text x="546" y="297" font-family="Inter, sans-serif" font-size="11.5" fill="#1C1917">- ACME v2 (Client+Server)</text>
+              <text x="546" y="315" font-family="Inter, sans-serif" font-size="11.5" fill="#1C1917">- SCEP, EST &amp; CMPv2</text>
+              <text x="546" y="333" font-family="Inter, sans-serif" font-size="11.5" fill="#C85A32" font-weight="600">- 500-Host Bulk Ops</text>
+
+              <rect x="704" y="232" width="156" height="122" rx="13" fill="#EEF5F1" stroke="#1D4E3E" stroke-width="1.5" />
+              <text x="718" y="255" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" fill="#1D4E3E">PQC MIGRATION ENGINE</text>
+              <text x="718" y="276" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#1C1917">Hybrid &amp; ML-DSA CA</text>
+              <text x="718" y="297" font-family="Inter, sans-serif" font-size="11.5" fill="#1C1917">- Classical -> Hybrid TLS</text>
+              <text x="718" y="315" font-family="Inter, sans-serif" font-size="11.5" fill="#1C1917">- FIPS 203/204 Cutover</text>
+              <text x="718" y="333" font-family="Inter, sans-serif" font-size="11.5" fill="#1D4E3E" font-weight="600">- Instant Safe Rollback</text>
+
+              <!-- Bottom Core Block: HSM Key Custody + Governance + ITSM/SIEM -->
+              <rect x="360" y="388" width="500" height="96" rx="14" fill="#181512" stroke="#342E28" />
+              <text x="380" y="414" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#F4A381">HARDWARE KEY CUSTODY, RBAC &amp; ECOSYSTEM INTEGRATIONS</text>
+              <text x="380" y="437" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#FAF7F2">PKCS#11 HSM &amp; Cloud KMS  |  SAML/OIDC SSO &amp; MFA  |  Append-Only Signed Audit</text>
+              <text x="380" y="460" font-family="JetBrains Mono, monospace" font-size="11" fill="#95D5B2">Native Connectors -> ServiceNow | Jira | Slack/Teams | SIEM (Syslog/CEF) | OpenAPI</text>
+
+              <!-- PQC Transition Banner Inside Core -->
+              <rect x="360" y="502" width="500" height="72" rx="12" fill="#FFFFFF" stroke="#1D4E3E" stroke-dasharray="4 3" />
+              <text x="380" y="525" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4E3E">AUTOMATED CERTIFICATE MIGRATION PIPELINE</text>
+              <text x="380" y="548" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#1C1917">RSA / ECDSA Discovery  ->  47d ACME Automation  ->  Hybrid Canary  ->  Full PQC Cutover</text>
+            </g>
+
+            <!-- ==================== COLUMN 3: AUTOMATED PUSH & MIGRATION TARGETS ==================== -->
+            <g filter="url(#cardDrop)">
+              <rect x="950" y="88" width="260" height="96" rx="12" fill="#FAF7F2" stroke="#C85A32" stroke-opacity="0.5" />
+              <text x="966" y="112" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#C85A32">LOAD BALANCERS &amp; WEB SERVERS</text>
+              <text x="966" y="132" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#1C1917">F5, NGINX, Apache &amp; IIS</text>
+              <text x="966" y="151" font-family="Inter, sans-serif" font-size="11.5" fill="#57534E">Direct certificate push, live binding</text>
+              <text x="966" y="167" font-family="Inter, sans-serif" font-size="11.5" fill="#C85A32" font-weight="600">reload &amp; instant rollback on error</text>
+
+              <rect x="950" y="204" width="260" height="96" rx="12" fill="#FAF7F2" stroke="#E6DFD5" />
+              <text x="966" y="228" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#C85A32">CLOUD, MESH &amp; CI/CD PIPELINES</text>
+              <text x="966" y="248" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#1C1917">K8s, Helm, GitHub &amp; GitLab CI</text>
+              <text x="966" y="267" font-family="Inter, sans-serif" font-size="11.5" fill="#57534E">Automated mTLS, ingress &amp; Terraform</text>
+              <text x="966" y="283" font-family="Inter, sans-serif" font-size="11.5" fill="#57534E">pipeline issuance hooks</text>
+
+              <rect x="950" y="320" width="260" height="96" rx="12" fill="#EEF5F1" stroke="#1D4E3E" stroke-width="1.4" />
+              <text x="966" y="344" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4E3E">PQC-MIGRATED WORKLOADS</text>
+              <text x="966" y="364" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#1C1917">Hybrid X25519+ML-KEM &amp; ML-DSA</text>
+              <text x="966" y="383" font-family="Inter, sans-serif" font-size="11.5" fill="#1C1917">Phased quantum-safe cert replacement</text>
+              <text x="966" y="399" font-family="Inter, sans-serif" font-size="11.5" fill="#1D4E3E" font-weight="600">with handshake health validation</text>
+
+              <rect x="950" y="436" width="260" height="96" rx="12" fill="#FAF7F2" stroke="#E6DFD5" />
+              <text x="966" y="460" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#57534E">DEVICES, MDM &amp; GOVERNANCE</text>
+              <text x="966" y="480" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#1C1917">IoT/Network SCEP/EST &amp; SIEM</text>
+              <text x="966" y="499" font-family="Inter, sans-serif" font-size="11.5" fill="#57534E">Device enrollment + ServiceNow, Jira</text>
+              <text x="966" y="515" font-family="Inter, sans-serif" font-size="11.5" fill="#57534E">&amp; board compliance scorecards</text>
+            </g>
+
+            <!-- ==================== ANIMATED DIRECTIONAL ARROWS ==================== -->
+            <!-- Left Discovery -> Center CertAxis Core -->
+            <g fill="none" stroke="#C85A32" stroke-width="2" marker-end="url(#arrowTerracotta)">
+              <path d="M 270 125 L 354 125" class="arch-arrow-flow" />
+              <path d="M 270 215 C 312 215, 312 155, 354 155" class="arch-arrow-flow" />
+              <path d="M 270 305 C 315 305, 315 175, 354 175" class="arch-arrow-flow" />
+              <path d="M 270 395 C 318 395, 318 190, 354 190" class="arch-arrow-flow" />
+              <path d="M 270 485 L 354 445" class="arch-arrow-flow" />
+            </g>
+
+            <!-- Internal Core Vertical Arrows: Inventory -> CA/ACME/PQC -> HSM -->
+            <g fill="none" stroke="#57534E" stroke-width="1.7" marker-end="url(#arrowInk)">
+              <path d="M 438 202 L 438 227" />
+              <path d="M 610 202 L 610 227" />
+              <path d="M 782 202 L 782 227" />
+              <path d="M 438 354 L 438 383" />
+              <path d="M 610 354 L 610 383" />
+              <path d="M 782 354 L 782 383" />
+            </g>
+
+            <!-- Center CertAxis Core -> Right Target Push & PQC Cutover -->
+            <g fill="none" stroke="#C85A32" stroke-width="2.2" marker-end="url(#arrowTerracotta)">
+              <path d="M 688 262 C 895 262, 885 136, 944 136" class="arch-arrow-flow" />
+              <path d="M 688 292 C 895 292, 885 252, 944 252" class="arch-arrow-flow" />
+            </g>
+            <g fill="none" stroke="#1D4E3E" stroke-width="2.4" marker-end="url(#arrowForest)">
+              <path d="M 860 308 C 902 308, 902 368, 944 368" class="arch-arrow-pqc" />
+              <path d="M 860 538 C 910 538, 906 388, 944 388" class="arch-arrow-pqc" />
+              <path d="M 860 440 C 902 440, 902 484, 944 484" class="arch-arrow-pqc" />
+            </g>
+          </svg>
+        </div>
+
+        <!-- Mobile-Friendly 4-Step Flow Summary Below Diagram -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-6">
+          <div class="bg-warm border border-hairline rounded-xl p-4">
+            <div class="font-mono text-[10px] uppercase text-accent font-semibold">Flow 01 | Multi-Estate Discovery</div>
+            <p class="text-[13px] text-ink mt-1">Scans subnets, Windows/AD CS, AWS/Azure/GCP, K8s, CT logs &amp; SSH/JKS stores into a live CBOM.</p>
+          </div>
+          <div class="bg-warm border border-hairline rounded-xl p-4">
+            <div class="font-mono text-[10px] uppercase text-accent font-semibold">Flow 02 | Policy &amp; HSM Signing</div>
+            <p class="text-[13px] text-ink mt-1">Enforces key/lifetime guardrails across Internal Root/Sub-CA and commercial CA connectors backed by HSM.</p>
+          </div>
+          <div class="bg-warm border border-hairline rounded-xl p-4">
+            <div class="font-mono text-[10px] uppercase text-accent font-semibold">Flow 03 | 47d Auto-Push &amp; Renewal</div>
+            <p class="text-[13px] text-ink mt-1">Updates F5, NGINX, Apache, IIS, K8s &amp; CI/CD workloads via ACME v2, SCEP/EST &amp; 500-host batches.</p>
+          </div>
+          <div class="bg-quantum-soft border border-quantum/25 rounded-xl p-4">
+            <div class="font-mono text-[10px] uppercase text-quantum font-semibold">Flow 04 | Phased PQC Cutover</div>
+            <p class="text-[13px] text-ink mt-1">Upgrades classical RSA/ECDSA endpoints to hybrid &amp; ML-DSA certificates with instant rollback protection.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02: CERTAXIS ENTERPRISE CAPABILITY MATRIX (ALL SUPPORTED, NO COMPARISON/PRIORITY)
+    ====================================================================== -->
+    <section id="capabilities" class="scroll-mt-24 py-14 sm:py-20 border-b border-hairline bg-panel/45">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div>
+            <h2 class="font-serif text-[30px] sm:text-[38px] text-ink">Complete Enterprise PKI &amp; PQC Capability Suite</h2>
+            <p class="text-[14px] text-muted mt-1">Filter capabilities across Discovery, Issuance, Automation, Key Custody, and Governance.</p>
+          </div>
+          <div class="flex flex-wrap gap-2" id="group-filters">
+            <button type="button" onclick="filterGroup('ALL')" class="filter-btn px-3.5 py-1.5 rounded-full text-[12px] font-mono font-semibold bg-accent text-white">All Capabilities</button>
+            <button type="button" onclick="filterGroup('Discovery')" class="filter-btn px-3.5 py-1.5 rounded-full text-[12px] font-mono font-medium bg-surface border border-hairline text-muted">Discovery</button>
+            <button type="button" onclick="filterGroup('Issuance')" class="filter-btn px-3.5 py-1.5 rounded-full text-[12px] font-mono font-medium bg-surface border border-hairline text-muted">Issuance</button>
+            <button type="button" onclick="filterGroup('Automation')" class="filter-btn px-3.5 py-1.5 rounded-full text-[12px] font-mono font-medium bg-surface border border-hairline text-muted">Automation</button>
+            <button type="button" onclick="filterGroup('Key & Vault')" class="filter-btn px-3.5 py-1.5 rounded-full text-[12px] font-mono font-medium bg-surface border border-hairline text-muted">Key &amp; Vault</button>
+            <button type="button" onclick="filterGroup('Governance')" class="filter-btn px-3.5 py-1.5 rounded-full text-[12px] font-mono font-medium bg-surface border border-hairline text-muted">Governance</button>
+          </div>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-2xl shadow-sm overflow-hidden">
+          <div class="table-wrap">
+            <table class="w-full min-w-[680px] text-left text-[13.5px]">
+              <thead>
+                <tr class="bg-ink text-warm font-mono text-[11px] uppercase tracking-[0.08em]">
+                  <th class="py-3.5 px-4 w-[16%]">Domain</th>
+                  <th class="py-3.5 px-4 w-[30%]">Capability</th>
+                  <th class="py-3.5 px-4 w-[38%]">Enterprise Specification</th>
+                  <th class="py-3.5 px-4 w-[16%] text-center bg-accent text-white">CertAxis Support</th>
+                </tr>
+              </thead>
+              <tbody id="matrix-body" class="divide-y divide-hairline"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03: INTEGRATED PQC SERVICES & DEPLOYMENT ARCHITECTURE
+    ====================================================================== -->
+    <section id="pqc-migration" class="scroll-mt-24 py-14 sm:py-20 bg-warm">
+      <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="bg-surface border border-quantum/25 rounded-2xl p-6 sm:p-8 mb-10">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+            <div>
+              <h2 class="font-serif text-[26px] sm:text-[32px] text-ink">Software automation paired with hands-on cryptography engineers.</h2>
+            </div>
+            <a href="pqc-migration-services.html" class="bg-accent hover:bg-accent-hover text-white text-[13.5px] font-medium rounded-md px-5 py-2.5 shadow-sm transition-colors shrink-0 self-start sm:self-auto">
+              Open PQC Migration Services
+            </a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-[13px]">
+            <div class="rounded-xl bg-warm border border-hairline p-3.5"><strong class="text-quantum font-mono text-[11px] block">01</strong>PQC Readiness Assessment</div>
+            <div class="rounded-xl bg-warm border border-hairline p-3.5"><strong class="text-quantum font-mono text-[11px] block">02</strong>Cryptographic Discovery &amp; Inventory</div>
+            <div class="rounded-xl bg-warm border border-hairline p-3.5"><strong class="text-quantum font-mono text-[11px] block">03</strong>CBOM Development &amp; Analysis</div>
+            <div class="rounded-xl bg-warm border border-hairline p-3.5"><strong class="text-quantum font-mono text-[11px] block">04</strong>Quantum-Risk Prioritisation</div>
+            <div class="rounded-xl bg-warm border border-hairline p-3.5"><strong class="text-quantum font-mono text-[11px] block">05</strong>PKI &amp; CA Modernisation</div>
+            <div class="rounded-xl bg-warm border border-hairline p-3.5"><strong class="text-quantum font-mono text-[11px] block">06</strong>Hybrid &amp; PQC Lab Pilot</div>
+            <div class="rounded-xl bg-warm border border-hairline p-3.5"><strong class="text-quantum font-mono text-[11px] block">07</strong>Migration Roadmap &amp; Architecture</div>
+            <div class="rounded-xl bg-warm border border-hairline p-3.5"><strong class="text-quantum font-mono text-[11px] block">08</strong>Phased Implementation Support</div>
+            <div class="rounded-xl bg-warm border border-hairline p-3.5"><strong class="text-quantum font-mono text-[11px] block">09</strong>Validation &amp; Rollback Planning</div>
+            <div class="rounded-xl bg-warm border border-hairline p-3.5"><strong class="text-quantum font-mono text-[11px] block">10</strong>Governance &amp; Board Reporting</div>
+          </div>
+        </div>
+
+        <div class="bg-console text-warm rounded-2xl p-7 sm:p-9 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div class="max-w-[720px]">
+            <h3 class="font-serif text-[26px] text-warm mb-2">Run CertAxis on-premises, air-gapped, or as multi-tenant cloud.</h3>
+            <p class="text-[14px] text-[#D6CEC5] leading-relaxed">Java 21 LTS, Spring Boot, PostgreSQL, optional Redis, Docker &amp; HA/DR support, Swagger/OpenAPI spec, SAML/OIDC SSO, TOTP MFA, and append-only signed audit trail.</p>
+          </div>
+          <button type="button" onclick="openPortalModal('demo')" class="bg-accent hover:bg-accent-hover text-white text-[14px] font-medium rounded-md px-6 py-3.5 shrink-0">
+            Schedule CertAxis Demo
+          </button>
+        </div>
+
+        <!-- Related CertAxis & PQC Articles (Open Full Page in New Tab) -->
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5">
+          <a href="article.html?id=47-day-tls-pqc-rehearsal" target="_blank" rel="noopener" class="block bg-surface border border-hairline hover:border-accent rounded-2xl p-6 transition-all">
+            <span class="font-mono text-[10.5px] uppercase text-accent font-semibold">Technical Article | Opens in New Tab</span>
+            <h3 class="font-serif text-[21px] text-ink mt-1.5 mb-1.5">Short-Lived 47-Day TLS Mandates Are the Dress Rehearsal for Post-Quantum Cryptography</h3>
+            <span class="font-mono text-[11.5px] font-semibold text-accent">Read full article</span>
+          </a>
+          <a href="article.html?id=cbom-hybrid-mldsa-financial-pilot" target="_blank" rel="noopener" class="block bg-surface border border-hairline hover:border-quantum rounded-2xl p-6 transition-all">
+            <span class="font-mono text-[10.5px] uppercase text-quantum font-semibold">Enterprise Case Study | Opens in New Tab</span>
+            <h3 class="font-serif text-[21px] text-ink mt-1.5 mb-1.5">90-Day CycloneDX CBOM &amp; Hybrid ML-DSA Pilot in Regulated Financial Services</h3>
+            <span class="font-mono text-[11.5px] font-semibold text-quantum">Read full case study</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script>
+    renderDemoShell('clm');
+
+    const capabilities = [
+      { g:'Discovery', f:'Network / TLS endpoint scanning', e:'IP subnets, ports, hostnames & SNI endpoints via scheduled agentless scans.' },
+      { g:'Discovery', f:'Windows Cert Store + AD CS', e:'Remote Windows certificate store discovery and Microsoft AD CS template sync.' },
+      { g:'Discovery', f:'Cloud & Kubernetes discovery', e:'AWS ACM/PCA, Azure Key Vault, GCP CAS & Kubernetes ingress synchronization.' },
+      { g:'Discovery', f:'CA-side & CT-log discovery', e:'Public Certificate Transparency (CT) log monitoring and CA account sync.' },
+      { g:'Discovery', f:'Keys, SSH & secrets-store inventory', e:'SSH host/user keys, code-signing keys, JKS/PKCS12 keystores & Vault issuers.' },
+      { g:'Discovery', f:'Ownership & CMDB business context', e:'Application owner mapping, criticality tiering, attestation & CMDB sync.' },
+      { g:'Issuance', f:'Internal CA with CRL & OCSP', e:'Built-in Root & Issuing Sub-CA hierarchy with HSM-protected signing keys.' },
+      { g:'Issuance', f:'Commercial CA connectors', e:'Unified multi-CA control plane with policy routing and automated failover.' },
+      { g:'Issuance', f:'ACME v2 (client + server, ARI)', e:'Automated issuance & renewal with RFC 9773 ACME Renewal Information (ARI).' },
+      { g:'Issuance', f:'SCEP / EST / CMPv2 enrollment', e:'Zero-touch enrollment for MDM endpoints, network appliances & IoT devices.' },
+      { g:'Issuance', f:'Bulk operations (up to 500 hosts)', e:'Single-batch mass issuance, renewal & emergency revocation across 500 hosts.' },
+      { g:'Automation', f:'Direct push to LBs & web servers', e:'Automated push & live reload across F5, NGINX, Apache & IIS with safe rollback.' },
+      { g:'Automation', f:'47-day-ready renewal engine', e:'Lifetime-aware renewal scheduling, automatic retries & SLA escalation.' },
+      { g:'Automation', f:'Workflow, approvals & ITSM sync', e:'Role-gated approval chains with two-way ServiceNow, Jira & webhook sync.' },
+      { g:'Automation', f:'IaC & CI/CD pipeline integration', e:'Native hooks for GitHub Actions, GitLab CI, Jenkins, Helm & Terraform.' },
+      { g:'Key & Vault', f:'HSM & Cloud KMS key custody', e:'PKCS#11, KMIP & cloud KMS integration enforcing separation of duties.' },
+      { g:'Key & Vault', f:'Enterprise secret-store sync', e:'Synchronize leaf certificates & private keys with enterprise secret vaults.' },
+      { g:'Governance', f:'RBAC, SSO, MFA & multi-tenancy', e:'Fine-grained RBAC, SAML/OIDC SSO, SCIM provisioning & TOTP MFA.' },
+      { g:'Governance', f:'Cryptographic policy guardrails', e:'Block weak RSA/ECC key sizes, unauthorized CAs & non-compliant lifetimes.' },
+      { g:'Governance', f:'Signed audit & SIEM streaming', e:'Tamper-evident append-only audit trail with Syslog & CEF SIEM connectors.' },
+      { g:'Governance', f:'PQC readiness, CBOM & Lab CA', e:'Exportable CycloneDX CBOM, HNDL risk scoring & hybrid/ML-DSA PQC issuance.' },
+      { g:'Governance', f:'OpenAPI, HA/DR & air-gap install', e:'Complete Swagger/OpenAPI spec, active-active HA/DR & offline air-gap bundle.' },
+      { g:'Governance', f:'Executive dashboards & SLA alerts', e:'30/14/7/1-day expiry webhooks, compliance scorecards & owner SLA tracking.' }
+    ];
+
+    function renderMatrix(group = 'ALL') {
+      const tbody = document.getElementById('matrix-body');
+      const rows = group === 'ALL' ? capabilities : capabilities.filter(r => r.g === group);
+      tbody.innerHTML = rows.map(r => `
+        <tr class="hover:bg-warm/70">
+          <td class="py-3 px-4 font-mono text-[10.5px] uppercase text-muted font-semibold">${r.g}</td>
+          <td class="py-3 px-4 font-semibold text-ink">${r.f}</td>
+          <td class="py-3 px-4 text-muted">${r.e}</td>
+          <td class="py-3 px-4 text-center bg-quantum-soft/45">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-quantum text-white font-mono text-[10.5px] font-semibold">
+              Supported
+            </span>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function filterGroup(group) {
+      renderMatrix(group);
+      document.querySelectorAll('#group-filters .filter-btn').forEach(btn => {
+        const active = (group === 'ALL' && btn.textContent.startsWith('All')) || btn.textContent.replace('&amp;', '&').startsWith(group);
+        btn.classList.toggle('bg-accent', active);
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('bg-surface', !active);
+        btn.classList.toggle('text-muted', !active);
+      });
+    }
+    renderMatrix('ALL');
+  </script>
+</body>
+</html>

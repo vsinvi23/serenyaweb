@@ -1,4 +1,9 @@
 # =========================
+# Default UTF-8 Charset
+# =========================
+AddDefaultCharset UTF-8
+
+# =========================
 # Force HTTPS (Port 443)
 # =========================
 RewriteEngine On
@@ -6,14 +11,17 @@ RewriteCond %{HTTPS} !=on
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # =========================
-# React SPA Routing
+# Multi-Page HTML Routing & Fallback
 # =========================
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
   RewriteRule ^index\.html$ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
   RewriteRule . /index.html [L]
 </IfModule>
 
